@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -3946,7 +3946,7 @@ def _campo_trova(chiavi, dati, layouts, sp_txt=None, fs_list=None):
             return fs, layout, ris
     return None
 
-def disegna_tastiera(conteggi_totali, conteggi_goal, tasto_selezionato=None, expected=None):
+def disegna_tastiera(conteggi_totali, conteggi_goal, tasto_selezionato=None, expected=None, dpi=150):
     """Disegna il campo con i 23 microsettori (stessa heat map a 4 livelli di frequenza tiri):
     in ogni settore la percentuale e (goal/tiri). Il 7m è sempre il più scuro se ha tiri. Il tasto (o i
     tasti) selezionato viene evidenziato con un contorno scuro. Nomi: minuscoli; quelli di ali e 6 metri
@@ -3979,7 +3979,13 @@ def disegna_tastiera(conteggi_totali, conteggi_goal, tasto_selezionato=None, exp
                 livello[k] = 'rosso' if p >= e else 'arancio' if p >= e - 5 else 'giallo' if p >= e - 10 else 'verde'
     dati = {k: (conteggi_goal.get(k, 0), conteggi_totali.get(k, 0)) for k in livello}
 
-    fig = plt.figure(figsize=(9.5, 6.502), dpi=150)
+    # v121: figura "libera" (non gestita da pyplot, quindi indipendente da backend e da altre sessioni) e
+    # salvata SEMPRE alla stessa risoluzione con cui è disegnata: salvando a una risoluzione diversa le
+    # scritte venivano spostate (mappa a schermo sbagliata, PDF a posto).
+    from matplotlib.figure import Figure as _MFigure
+    from matplotlib.backends.backend_agg import FigureCanvasAgg as _MCanvas
+    fig = _MFigure(figsize=(9.5, 6.502), dpi=dpi)
+    _MCanvas(fig)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(-2, 711); ax.set_ylim(486, -2); ax.axis('off')
     fig.patch.set_facecolor('white')
@@ -4081,9 +4087,9 @@ def disegna_tastiera(conteggi_totali, conteggi_goal, tasto_selezionato=None, exp
 @st.cache_data(show_spinner=False)
 def _campo_png_bytes_interno(tot_items, goal_items, selezionati, versione_grafica):
     """PNG (bytes) del campo, in cache: serve come sfondo della pulsantiera cliccabile."""
-    fig = disegna_tastiera(dict(tot_items), dict(goal_items), tasto_selezionato=list(selezionati))
+    fig = disegna_tastiera(dict(tot_items), dict(goal_items), tasto_selezionato=list(selezionati), dpi=110)
     buf = io.BytesIO()
-    fig.savefig(buf, format='png', dpi=110, facecolor='white')
+    fig.savefig(buf, format='png', dpi=fig.dpi, facecolor='white')
     plt.close(fig)
     return buf.getvalue()
 
@@ -10095,9 +10101,9 @@ def _dati_expected_per_df(df):
 
 @st.cache_data(show_spinner=False)
 def _campo_expected_png_interno(tot_items, goal_items, expected_items, versione_grafica):
-    fig = disegna_tastiera(dict(tot_items), dict(goal_items), expected=dict(expected_items))
+    fig = disegna_tastiera(dict(tot_items), dict(goal_items), expected=dict(expected_items), dpi=110)
     buf = io.BytesIO()
-    fig.savefig(buf, format='png', dpi=110, facecolor='white', bbox_inches='tight')
+    fig.savefig(buf, format='png', dpi=fig.dpi, facecolor='white', bbox_inches='tight')
     plt.close(fig)
     return buf.getvalue()
 
