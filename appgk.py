@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -5912,7 +5912,7 @@ def _elementi_pdf_extra_stagione(df_tiri, lista_partite, stili, identita_portier
     return el
 
 def genera_pdf_stagione(titolo_report, righe_gpi_stagione, df_storico, dati_portieri, df_blocchi, df_stagione_totale, fig_blocchi, logo_squadra_b64=None, mappe_extra=None,
-                         df_squadra_generale=None, nome_squadra=None, df_tiro_portiere=None):
+                         df_squadra_generale=None, nome_squadra=None, df_tiro_portiere=None, radar_extra=None):
     """Costruisce il PDF del report stagionale (portiere singolo o squadra) e lo restituisce come bytes.
     Stessa identità grafica (logo, colori, footer) del report di partita singola.
     logo_squadra_b64: se fornito, il logo della squadra compare in copertina accanto al logo
@@ -6047,6 +6047,25 @@ def genera_pdf_stagione(titolo_report, righe_gpi_stagione, df_storico, dati_port
                 primo = False
             else:
                 elementi.append(KeepTogether([blocco_mappa, Spacer(1, 0.3 * cm)]))
+        elementi.append(_separatore())
+
+    # v122: radar Save % / Efficiency % salvati dall'utente (uno per pagina, affiancati)
+    if radar_extra:
+        elementi.append(PageBreak())
+        for i_rd, rd in enumerate(radar_extra):
+            if i_rd > 0:
+                elementi.append(PageBreak())
+            _imgs = []
+            for png in rd['png']:
+                _w, _h = PILImage.open(io.BytesIO(png)).size
+                _wc, _hc = _dimensioni_adattate(_w, _h, 12.8, 14.0)
+                _imgs.append(RLImage(io.BytesIO(png), width=_wc * cm, height=_hc * cm))
+            _tab = Table([_imgs], colWidths=[13.2 * cm, 13.2 * cm])
+            _tab.setStyle(TableStyle([('ALIGN', (0, 0), (-1, -1), 'CENTER'), ('VALIGN', (0, 0), (-1, -1), 'MIDDLE')]))
+            elementi.append(Paragraph(f"Goalkeeper Radar - {rd['titolo']}".replace('&', '&amp;'), sezione_stile))
+            elementi.append(Paragraph(str(rd['descrizione']).replace('&', '&amp;'), stili['Normal']))
+            elementi.append(Spacer(1, 0.2 * cm))
+            elementi.append(_tab)
         elementi.append(_separatore())
 
     # Team Overall (solo report per squadra): mappa generale + tutte le tabelle, tutti i portieri insieme.
@@ -11130,13 +11149,16 @@ def _filtra_partite_radar(prefix, elenco):
         return [m for m in elenco if f"{m['nome']} ({m['data']})" in scelte]
     return elenco
 
-def sezione_radar(prefix, elenco_partite, ruolo):
+def sezione_radar(prefix, elenco_partite, ruolo, chiave_pdf=None):
     """Sezione completa (filtri + soggetto + confronto + due radar). ruolo: 'gk' (db portieri) o 'tir' (db tiratori)."""
     col_id = 'PORTIERE_ID' if ruolo == 'gk' else 'TIRATORE_ID'
     nome_ruolo = "Goalkeeper" if ruolo == 'gk' else "Player"
     nomi_metriche = ("Save %", "Efficiency %") if ruolo == 'gk' else ("Goal %", "Goal % on target")
     st.caption("Axes: Total, Passive, Money Time, 9m, 6m, 7m, BT, RW, LW, FB. The numbers next to each axis follow the legend order; "
                "in the table, the number in brackets is the shots the % is based on. 'n/a' = no shots.")
+    _msg_salvato = st.session_state.pop(f"{prefix}_msg_salvato", None)
+    if _msg_salvato:
+        st.success(_msg_salvato)
     partite = _filtra_partite_radar(prefix, elenco_partite)
     if not partite:
         st.info("No matches in this selection.")
@@ -11196,6 +11218,31 @@ def sezione_radar(prefix, elenco_partite, ruolo):
             plt.close(fig)
             with st.expander(f"Values — {nomi_metriche[i]}"):
                 st.dataframe(tabella_valori_radar(serie), use_container_width=True, hide_index=True)
+    if chiave_pdf:
+        # v122: i due radar, così come li ha personalizzati l'utente, si possono accodare al PDF stagionale
+        _modo = st.session_state.get(f"{prefix}_modo", "All Data & All Time")
+        if _modo == "Championship":
+            _modo = f"Championship: {st.session_state.get(f'{prefix}_camp', '')}"
+        elif _modo == "Date Range":
+            _modo = f"Date range: {st.session_state.get(f'{prefix}_d1', '')} to {st.session_state.get(f'{prefix}_d2', '')}"
+        elif _modo == "Custom Match Selection":
+            _modo = f"{len({(m['nome'], str(m['data'])) for m in partite})} selected match(es)"
+        _tit = f"{soggetto} vs {nome_conf}"
+        _desc = f"{_modo} - {contesto_lbl.lower()} - {n_part} match(es)"
+        if st.button("💾 Save these radars for the Season PDF", key=f"{prefix}_salva_pdf"):
+            _png = []
+            for i in range(2):
+                serie = [{'nome': soggetto, 'valori': v_sogg[i], 'colore': '#1f77b4'},
+                         {'nome': nome_conf, 'valori': v_conf[i], 'colore': '#ff7f0e'}]
+                fig = disegna_radar(serie, nomi_metriche[i])
+                buf = io.BytesIO()
+                fig.savefig(buf, format='png', dpi=150, bbox_inches='tight', facecolor='white')
+                plt.close(fig)
+                _png.append(buf.getvalue())
+            _arch = st.session_state.setdefault('radar_extra_pdf_stagione', {})
+            _arch.setdefault(chiave_pdf, []).append({'titolo': _tit, 'descrizione': _desc, 'png': _png})
+            st.session_state[f"{prefix}_msg_salvato"] = f"Radars '{_tit}' saved — they are queued for the Season PDF (see the export section above)."
+            st.rerun()
 
 
 # ============================================================
@@ -13779,6 +13826,16 @@ with tab3:
                         mappe_stagione_correnti.pop(i)
                         st.rerun()
 
+            radar_stagione_correnti = st.session_state.get('radar_extra_pdf_stagione', {}).get(titolo_report, [])
+            if radar_stagione_correnti:
+                st.markdown("**Radars queued for this PDF:**")
+                for i, rd in enumerate(radar_stagione_correnti):
+                    col_rd1, col_rd2 = st.columns([5, 1])
+                    col_rd1.caption(f"{rd['titolo']} — {rd['descrizione']}")
+                    if col_rd2.button("🗑️", key=f"del_radar_stagione_{i}"):
+                        radar_stagione_correnti.pop(i)
+                        st.rerun()
+
             if st.button("📄 Generate Season PDF"):
                 with st.spinner("Generating PDF..."):
                     try:
@@ -13797,6 +13854,7 @@ with tab3:
                             fig_blocchi=fig_blocchi_stagione,
                             logo_squadra_b64=logo_squadra_gk,
                             mappe_extra=mappe_stagione_correnti,
+                            radar_extra=radar_stagione_correnti,
                             df_squadra_generale=(df_stagione_totale if modalita == "Team" else None),
                             nome_squadra=(squadra_scelta if modalita == "Team" else None),
                             df_tiro_portiere=df_tp_stagione_pdf
@@ -13816,7 +13874,7 @@ with tab3:
         # v113: radar Save % / Efficiency % (portiere o squadra, contro la media o contro un altro)
         st.markdown("---")
         st.subheader("🕸️ Goalkeeper Radar — Save % and Efficiency %")
-        sezione_radar("sr_radar", db_sorgente_sr, 'gk')
+        sezione_radar("sr_radar", db_sorgente_sr, 'gk', chiave_pdf=(titolo_report or None))
 
         # v117: utilizzo dei portieri (quota dei tiri subiti dalla squadra), squadra o portiere singolo
         st.markdown("---")
