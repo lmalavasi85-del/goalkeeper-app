@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -7961,6 +7961,111 @@ def elabora_foto_giocatore(file_caricato, lato_max=220, qualita_jpeg=78):
 def foto_base64_a_bytes(foto_b64):
     return base64.b64decode(foto_b64)
 
+
+# ============================================================
+# v124 — PACCHETTO ROSTER (importazione in blocco): scheda anagrafica (nome completo, numero,
+# data di nascita, altezza, peso, ruolo), foto e link "Personal clips" di TUTTI i giocatori di una
+# squadra in un colpo solo. Il pacchetto (.zip con roster.json + cartella photos, oppure solo
+# .json) viene preparato con Claude in chat a partire dal PDF del roster, dalle foto e dai link.
+# ============================================================
+def _token_nome_pacchetto(testo):
+    import unicodedata
+    t = unicodedata.normalize('NFKD', str(testo or ''))
+    t = ''.join(c for c in t if not unicodedata.combining(c)).lower()
+    t = t.replace('ı', 'i').replace('ł', 'l').replace('đ', 'd').replace('ø', 'o')
+    t = re.sub(r'\[g\]', ' ', t)
+    return [x for x in re.split(r'[^a-z]+', t) if x]
+
+def leggi_pacchetto_roster(nome_file, contenuto):
+    """Restituisce (lista_voci, {nome_file_foto: bytes}). Ogni voce è un dict con 'nome', 'cognome'
+    (oppure 'giocatore'), e facoltativi 'numero_maglia', 'data_nascita', 'altezza', 'peso', 'ruolo',
+    'link_clip', 'foto'. Accetta .zip (roster.json + foto) o .json."""
+    import zipfile
+    foto = {}
+    if str(nome_file).lower().endswith('.zip'):
+        with zipfile.ZipFile(io.BytesIO(contenuto)) as z:
+            nomi = z.namelist()
+            nome_json = next((n for n in nomi if n.lower().endswith('roster.json')), None)
+            if not nome_json:
+                raise ValueError("The zip has no roster.json inside.")
+            dati = json.loads(z.read(nome_json).decode('utf-8'))
+            for n in nomi:
+                if n.lower().endswith(('.jpg', '.jpeg', '.png')) and not n.endswith('/'):
+                    foto[os.path.basename(n)] = z.read(n)
+    else:
+        dati = json.loads(contenuto.decode('utf-8'))
+    voci = dati.get('giocatori', dati) if isinstance(dati, dict) else dati
+    if not isinstance(voci, list):
+        raise ValueError("Unrecognised file: expected a list of players.")
+    return voci, foto
+
+def _nome_voce_pacchetto(voce):
+    if voce.get('giocatore'):
+        return str(voce['giocatore']).strip()
+    return f"{voce.get('nome', '')} {voce.get('cognome', '')}".strip()
+
+def abbina_voci_pacchetto(voci, nomi_app):
+    """Per ogni voce restituisce il nome del giocatore dell'app a cui corrisponde (None se non c'è un
+    abbinamento certo). Confronto senza accenti né maiuscole né numeri di maglia."""
+    tok_app = {n: set(_token_nome_pacchetto(n)) for n in nomi_app}
+    risultato = []
+    usati = set()
+    for v in voci:
+        tok_v = set(_token_nome_pacchetto(_nome_voce_pacchetto(v)))
+        tok_cogn = set(_token_nome_pacchetto(v.get('cognome', '')))
+        esatti = [n for n, t in tok_app.items() if t and t == tok_v and n not in usati]
+        scelto = None
+        if len(esatti) == 1:
+            scelto = esatti[0]
+        else:
+            contenuti = [n for n, t in tok_app.items() if t and n not in usati and (t <= tok_v or tok_v <= t)]
+            if len(contenuti) == 1:
+                scelto = contenuti[0]
+            elif tok_cogn:
+                per_cognome = [n for n, t in tok_app.items() if n not in usati and tok_cogn <= t]
+                if len(per_cognome) == 1:
+                    scelto = per_cognome[0]
+        if scelto:
+            usati.add(scelto)
+        risultato.append(scelto)
+    return risultato
+
+def applica_pacchetto_roster(voci, foto, assegnazioni, sostituisci=False):
+    """Scrive anagrafica, foto e link nell'app. assegnazioni: lista (stessa lunghezza di voci) con il
+    nome giocatore dell'app o None (salta). Con sostituisci=False i campi già compilati nell'app
+    restano com'erano. Restituisce (n_schede, n_foto)."""
+    n_schede = n_foto = 0
+    for v, nome_app in zip(voci, assegnazioni):
+        if not nome_app:
+            continue
+        attuale = dict(st.session_state['anagrafica_giocatori'].get(nome_app, {}))
+        nuovo = {
+            'nome_completo': f"{v.get('nome', '')} {v.get('cognome', '')}".strip() or str(v.get('giocatore', '')),
+            'numero_maglia': str(v.get('numero_maglia', '') or ''), 'data_nascita': str(v.get('data_nascita', '') or ''),
+            'altezza': str(v.get('altezza', '') or ''), 'peso': str(v.get('peso', '') or ''),
+            'ruolo': str(v.get('ruolo', '') or ''), 'link_clip': str(v.get('link_clip', '') or ''),
+        }
+        for k, val in nuovo.items():
+            if val and (sostituisci or not attuale.get(k)):
+                attuale[k] = val
+            else:
+                attuale.setdefault(k, '')
+        if any(attuale.values()):
+            st.session_state['anagrafica_giocatori'][nome_app] = attuale
+            n_schede += 1
+        nome_foto = v.get('foto')
+        if nome_foto and os.path.basename(str(nome_foto)) in foto:
+            if sostituisci or not st.session_state['foto_giocatori'].get(nome_app):
+                st.session_state['foto_giocatori'][nome_app] = elabora_foto_giocatore(io.BytesIO(foto[os.path.basename(str(nome_foto))]))
+                n_foto += 1
+        # I campi di testo del profilo di questo giocatore devono rileggere i nuovi valori.
+        for pref in ('prof_nome_', 'prof_maglia_', 'prof_nascita_', 'prof_altezza_', 'prof_peso_', 'prof_ruolo_', 'prof_clip_'):
+            st.session_state.pop(f"{pref}{nome_app}", None)
+    salva_anagrafica_su_disco(st.session_state['anagrafica_giocatori'])
+    if n_foto:
+        salva_foto_su_disco(st.session_state['foto_giocatori'])
+    return n_schede, n_foto
+
 @st.cache_resource
 def _ottieni_worksheet_foto():
     import gspread
@@ -14440,6 +14545,45 @@ with tab4:
                                 descrizione_scope_giocatore[_g_multi] = f"{_desc_g} — {len(_lista_g)} match(es)"
                                 if not _lista_g:
                                     st.warning(f"No matches with {_g_multi}'s shots in this selection: he will not appear below.")
+                if modalita_tir == "Team":
+                    with st.expander("📦 Import roster pack — data, photos and clip links for the whole team in one go"):
+                        st.caption("Upload the pack prepared with Claude (a .zip with roster.json and the photos, or just the "
+                                   ".json). The app matches each player by name, shows you the result, and fills in full name, "
+                                   "jersey number, date of birth, height, weight, role, photo and Personal clips link for everyone.")
+                        pacchetto_f = st.file_uploader("Roster pack (.zip or .json)", type=['zip', 'json'], key=f"pacchetto_roster_{chiave_roster_ctx}")
+                        if pacchetto_f is not None:
+                            try:
+                                _voci_p, _foto_p = leggi_pacchetto_roster(pacchetto_f.name, pacchetto_f.getvalue())
+                            except Exception as _e_p:
+                                st.error(f"Could not read the pack: {_e_p}")
+                                _voci_p, _foto_p = [], {}
+                            if _voci_p:
+                                _abbinati_p = abbina_voci_pacchetto(_voci_p, list(giocatori_da_mostrare))
+                                _opz_p = ["— skip —"] + list(giocatori_da_mostrare)
+                                _righe_p = pd.DataFrame([{
+                                    'Pack player': _nome_voce_pacchetto(v),
+                                    'Assign to (app name)': (_abbinati_p[i] or "— skip —"),
+                                    'No.': v.get('numero_maglia', ''), 'Height': v.get('altezza', ''), 'Weight': v.get('peso', ''),
+                                    'Role': v.get('ruolo', ''), 'Photo': '✅' if v.get('foto') and os.path.basename(str(v.get('foto'))) in _foto_p else '—',
+                                    'Clip link': '✅' if v.get('link_clip') else '—',
+                                } for i, v in enumerate(_voci_p)])
+                                st.caption(f"{sum(1 for a in _abbinati_p if a)} of {len(_voci_p)} players matched automatically. "
+                                           f"Fix the 'Assign to' column where needed (or leave '— skip —').")
+                                _mod_p = st.data_editor(
+                                    _righe_p, hide_index=True, use_container_width=True, key=f"pacchetto_tab_{chiave_roster_ctx}",
+                                    disabled=[c for c in _righe_p.columns if c != 'Assign to (app name)'],
+                                    column_config={'Assign to (app name)': st.column_config.SelectboxColumn(options=_opz_p, required=True)}
+                                )
+                                _sostituisci_p = st.checkbox("Replace data already present in the app (otherwise only empty fields are filled)",
+                                                              value=False, key=f"pacchetto_sost_{chiave_roster_ctx}")
+                                if st.button("✅ Apply the pack", key=f"pacchetto_applica_{chiave_roster_ctx}"):
+                                    _assegn_p = [None if a == "— skip —" else a for a in _mod_p['Assign to (app name)'].tolist()]
+                                    if len({a for a in _assegn_p if a}) < len([a for a in _assegn_p if a]):
+                                        st.error("The same app player is assigned to two pack players: fix the 'Assign to' column.")
+                                    else:
+                                        _ns, _nf = applica_pacchetto_roster(_voci_p, _foto_p, _assegn_p, _sostituisci_p)
+                                        st.success(f"Done: {_ns} player profile(s) and {_nf} photo(s) saved.")
+                                        st.rerun()
                 if modalita_tir == "Team":
                     st.caption("Untick a player below to leave them out of the team PDF export (e.g. injured, "
                                "not called up) — everyone is included by default.")
