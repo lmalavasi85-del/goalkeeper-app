@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -8081,6 +8081,102 @@ def applica_pacchetto_roster(voci, foto, assegnazioni, sostituisci=False):
         salva_foto_su_disco(st.session_state['foto_giocatori'])
     return n_schede, n_foto
 
+# ============================================================
+# v127: NOTE DEL COACH IN BLOCCO DA UN PDF (o .txt) — un'intestazione per giocatore, poi il testo
+# ============================================================
+LIMITE_NOTA_COACH = 1000
+
+def estrai_testo_note_coach(nome_file, contenuto):
+    """Testo di un PDF (con testo selezionabile) o di un .txt. Un PDF scansionato (solo immagini) dà testo vuoto."""
+    if str(nome_file).lower().endswith('.pdf'):
+        from pypdf import PdfReader
+        lettore = PdfReader(io.BytesIO(contenuto))
+        return '\n'.join((pagina.extract_text() or '') for pagina in lettore.pages)
+    for codifica in ('utf-8-sig', 'cp1252', 'latin-1'):
+        try:
+            return contenuto.decode(codifica)
+        except Exception:
+            continue
+    return ''
+
+def _intestazione_giocatore_note(riga, tok_app, tok_ammessi):
+    """Se la riga è l'intestazione di un giocatore (es. 'Yildiz', '22 - Yildiz Eyüp Arda', 'Yildiz (22): testo...')
+    restituisce (nome_app, resto_della_riga); altrimenti None. Contano solo le parole che sono il nome del
+    giocatore: una frase che nomina un giocatore in mezzo ad altre parole NON è un'intestazione."""
+    pulita = re.sub(r'^[\s#•·▪●■\-–—*]+', '', riga.strip())
+    pulita = re.sub(r'^\d+\s*[.)\-–—:]?\s+', '', pulita) if re.match(r'^\d+\s*[.)\-–—:]?\s+\D', pulita) else pulita
+    parti = re.split(r'\s*[:：]\s*|\s+[–—-]\s+', pulita, maxsplit=1)
+    testa = parti[0]
+    resto = parti[1].strip() if len(parti) > 1 else ''
+    testa_senza_numeri = re.sub(r'\(?\s*(n\.?|#)?\s*\d+\s*\)?', ' ', testa)
+    tok = _token_nome_pacchetto(testa_senza_numeri)
+    if not tok or len(tok) > 6:
+        return None
+    insieme = set(tok) - {'gk'}
+    if not insieme:
+        return None
+    candidati = [n for n in tok_app if insieme <= tok_ammessi[n] and insieme & tok_app[n]]
+    if len(candidati) > 1:
+        esatti = [n for n in candidati if insieme == tok_app[n]]
+        candidati = esatti if len(esatti) == 1 else []
+    if len(candidati) != 1:
+        return None
+    return candidati[0], resto
+
+def _unisci_righe_nota(righe):
+    """Ricompone i paragrafi spezzati dal PDF; gli elenchi puntati restano su righe separate."""
+    paragrafi, corrente = [], ''
+    for r in righe:
+        r = r.strip()
+        if not r:
+            if corrente:
+                paragrafi.append(corrente)
+                corrente = ''
+            continue
+        punto = re.match(r'^([•·▪●■*]|[-–—]\s|\d+[.)]\s)\s*', r)
+        if punto:
+            if corrente:
+                paragrafi.append(corrente)
+            corrente = '• ' + r[punto.end():].strip()
+        elif corrente.endswith('-') and not corrente.endswith(' -'):
+            corrente = corrente[:-1] + r
+        else:
+            corrente = (corrente + ' ' + r).strip()
+    if corrente:
+        paragrafi.append(corrente)
+    return '\n'.join(paragrafi)
+
+def dividi_note_per_giocatore(testo, nomi_app, anagrafica):
+    """Dal testo del PDF: lista di (nome_app, nota) nell'ordine in cui compaiono. Ogni giocatore comincia
+    alla riga con il suo nome (o nome completo, con eventuale numero di maglia) e finisce alla successiva."""
+    tok_app = {n: set(_token_nome_pacchetto(n)) for n in nomi_app}
+    tok_ammessi = {}
+    for n in nomi_app:
+        completo = (anagrafica.get(n, {}) or {}).get('nome_completo', '')
+        tok_ammessi[n] = tok_app[n] | set(_token_nome_pacchetto(completo)) | {'gk'}
+    sezioni, ordine, corrente = {}, [], None
+    for riga in str(testo or '').replace('\r', '').split('\n'):
+        trovato = _intestazione_giocatore_note(riga, tok_app, tok_ammessi) if riga.strip() else None
+        if trovato:
+            corrente = trovato[0]
+            if corrente not in sezioni:
+                sezioni[corrente] = []
+                ordine.append(corrente)
+            if trovato[1]:
+                sezioni[corrente].append(trovato[1])
+        elif corrente is not None:
+            sezioni[corrente].append(riga)
+    return [(n, _unisci_righe_nota(sezioni[n])) for n in ordine if _unisci_righe_nota(sezioni[n])]
+
+def tronca_nota_coach(testo, limite=LIMITE_NOTA_COACH):
+    """Taglia a fine frase (o a fine riga) entro il limite di caratteri delle note."""
+    testo = str(testo or '').strip()
+    if len(testo) <= limite:
+        return testo
+    taglio = testo[:limite]
+    fine = max(taglio.rfind('. '), taglio.rfind('\n'), taglio.rfind('.') if taglio.endswith('.') else -1)
+    return (taglio[:fine + 1] if fine > limite * 0.6 else taglio).rstrip()
+
 @st.cache_resource
 def _ottieni_worksheet_foto():
     import gspread
@@ -14637,6 +14733,69 @@ with tab4:
                                         st.success(f"Done: {_ns} player profile(s) and {_nf} photo(s) saved.")
                                         st.rerun()
                 if modalita_tir == "Team":
+                    with st.expander("📝 Import coach notes from a PDF — all the shooting trends in one go"):
+                        st.caption("Upload a PDF (or .txt) with the trends. Write each player on his own line — surname, or "
+                                   "full name, optionally with the jersey number (e.g. \"Yildiz\", \"22 - Yildiz\" or "
+                                   "\"Yildiz: ...\") — and under it his notes, until the next player. The app finds the "
+                                   "players, shows you the notes to check or edit, and saves them into the Coach notes of "
+                                   "each player. Max 1000 characters per player. The PDF needs selectable text (not a scan).")
+                        pdf_note_f = st.file_uploader("PDF or text file with the trends", type=['pdf', 'txt'], key=f"pdf_note_coach_{chiave_roster_ctx}")
+                        if pdf_note_f is not None:
+                            try:
+                                _testo_n = estrai_testo_note_coach(pdf_note_f.name, pdf_note_f.getvalue())
+                            except Exception as _e_n:
+                                st.error(f"Could not read the file: {_e_n}")
+                                _testo_n = ''
+                            if not _testo_n.strip():
+                                st.warning("No text found in the file. If it is a scanned PDF, the app cannot read it: "
+                                           "export it again from the original document, or send it to Claude to convert it.")
+                            else:
+                                _sez_n = dividi_note_per_giocatore(_testo_n, list(giocatori_da_mostrare), st.session_state['anagrafica_giocatori'])
+                                if not _sez_n:
+                                    st.warning("I did not find any player of this team in the file. Each player must start on a "
+                                               "line with his name (surname is enough). Players available here: "
+                                               + ", ".join(giocatori_da_mostrare))
+                                else:
+                                    _opz_n = list(giocatori_da_mostrare)
+                                    _righe_n = pd.DataFrame([{
+                                        'Apply': True, 'Player': n, 'Note': t, 'Characters': len(t)
+                                    } for n, t in _sez_n])
+                                    _senza = [n for n in giocatori_da_mostrare if n not in {a for a, _ in _sez_n}]
+                                    st.caption(f"Found notes for {len(_sez_n)} of {len(giocatori_da_mostrare)} players."
+                                               + (f" Not found in the file: {', '.join(_senza)}." if _senza else ""))
+                                    _mod_n = st.data_editor(
+                                        _righe_n, hide_index=True, use_container_width=True, key=f"note_coach_tab_{chiave_roster_ctx}_{pdf_note_f.name}",
+                                        disabled=['Characters'],
+                                        column_config={'Apply': st.column_config.CheckboxColumn(width="small"),
+                                                       'Player': st.column_config.SelectboxColumn(options=_opz_n, required=True),
+                                                       'Note': st.column_config.TextColumn(width="large"),
+                                                       'Characters': st.column_config.NumberColumn(width="small")})
+                                    _lunghe = [r['Player'] for _, r in _mod_n.iterrows() if r['Apply'] and len(str(r['Note'])) > LIMITE_NOTA_COACH]
+                                    if _lunghe:
+                                        st.warning(f"Over {LIMITE_NOTA_COACH} characters (they will be cut at the end of a sentence): " + ", ".join(_lunghe))
+                                    _modo_n = st.radio("Players who already have a note:",
+                                                       ["Keep the existing note (fill only empty ones)", "Replace it", "Add the new text after it"],
+                                                       key=f"note_coach_modo_{chiave_roster_ctx}")
+                                    if st.button("✅ Save these notes", key=f"note_coach_applica_{chiave_roster_ctx}"):
+                                        _scelti = [(r['Player'], str(r['Note'])) for _, r in _mod_n.iterrows() if r['Apply'] and str(r['Note']).strip()]
+                                        if len({n for n, _ in _scelti}) < len(_scelti):
+                                            st.error("The same player appears twice: fix the 'Player' column.")
+                                        else:
+                                            _n_sc = _n_salt = 0
+                                            for _nome_n, _testo_nuovo in _scelti:
+                                                _vecchia = st.session_state['note_tiratori'].get(_nome_n, '').strip()
+                                                if _vecchia and _modo_n.startswith("Keep"):
+                                                    _n_salt += 1
+                                                    continue
+                                                if _vecchia and _modo_n.startswith("Add"):
+                                                    _testo_nuovo = _vecchia + "\n" + _testo_nuovo
+                                                st.session_state['note_tiratori'][_nome_n] = tronca_nota_coach(_testo_nuovo)
+                                                _n_sc += 1
+                                            st.session_state['note_ver'] = st.session_state.get('note_ver', 0) + 1
+                                            salva_note_su_disco(st.session_state['note_tiratori'])
+                                            st.success(f"Done: {_n_sc} note(s) saved" + (f", {_n_salt} skipped (already had a note)." if _n_salt else "."))
+                                            st.rerun()
+                if modalita_tir == "Team":
                     st.caption("Untick a player below to leave them out of the team PDF export (e.g. injured, "
                                "not called up) — everyone is included by default.")
                     if st.button("☑️ Include the Entire Roster in the PDF", key=f"include_roster_intero_{chiave_roster_ctx}"):
@@ -14757,7 +14916,7 @@ with tab4:
                         st.markdown("**Coach notes** (use `**bold**`, `__underline__`, `==highlight==` — max 1000 characters)")
                         nota_attuale = st.session_state['note_tiratori'].get(nome_giocatore, '')
                         nota_nuova = st.text_area("Notes", value=nota_attuale, max_chars=1000,
-                                                   key=f"nota_{nome_giocatore}", label_visibility="collapsed")
+                                                   key=f"nota_{nome_giocatore}_v{st.session_state.get('note_ver', 0)}", label_visibility="collapsed")
                         if nota_nuova != nota_attuale:
                             st.session_state['note_tiratori'][nome_giocatore] = nota_nuova
                             salva_note_su_disco(st.session_state['note_tiratori'])
