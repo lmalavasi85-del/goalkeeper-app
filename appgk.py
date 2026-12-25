@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -2223,10 +2223,25 @@ def costruisci_mappa_alias(gruppi_alias):
     for gruppo in gruppi_alias:
         if len(gruppo) < 2:
             continue
+        # v126: un gruppo con un elemento che inizia per "→" è una CORREZIONE DI GRAFIA: tutti gli altri
+        # nomi del gruppo vengono mostrati con il nome corretto (senza " = ").
+        corretto = next((n[1:].strip() for n in gruppo if str(n).startswith('→')), None)
+        if corretto:
+            for nome in gruppo:
+                if not str(nome).startswith('→'):
+                    mappa[nome] = corretto
+            continue
         etichetta_canonica = ' = '.join(gruppo)
         for nome in gruppo:
             mappa[nome] = etichetta_canonica
     return mappa
+
+def descrivi_gruppo_alias(gruppo):
+    """Testo leggibile di un gruppo di alias: 'A = B' oppure, per una correzione di grafia, 'A → B'."""
+    corretto = next((n[1:].strip() for n in gruppo if str(n).startswith('→')), None)
+    if corretto:
+        return ' , '.join(n for n in gruppo if not str(n).startswith('→')).replace(' , ', ', ') + ' → ' + corretto
+    return ' = '.join(gruppo)
 
 def applica_alias_a_colonna(df, colonna, mappa_alias):
     """Rimappa in-place i valori di una colonna identità (PORTIERE_ID/TIRATORE_ID) secondo
@@ -12090,11 +12105,48 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
                     st.success(f"Linked: {etichetta_canonica_nuova}")
                     st.rerun()
 
+        with st.expander("✏️ Correct a name spelling (typo)"):
+            st.caption("For a name typed wrongly (e.g. \"Erdogna\" instead of \"Erdogan\"): the app will show the correct "
+                       "spelling everywhere, keep all the stats, and move the profile data, photo and notes to the "
+                       "corrected name. Nothing is changed in your VideoCoach files.")
+            _nome_errato = st.selectbox("Name to correct:", ["— choose —"] + nomi_disponibili_alias, key="nome_errato_grafia")
+            _nome_giusto = st.text_input("Correct spelling:", key="nome_giusto_grafia")
+            if st.button("✏️ Correct this name", key="btn_correggi_grafia"):
+                _giusto = ' '.join(_nome_giusto.split())
+                if _nome_errato == "— choose —" or not _giusto:
+                    st.error("Choose the name and type the correct spelling.")
+                elif _giusto == _nome_errato:
+                    st.error("The two spellings are identical.")
+                else:
+                    # eventuali correzioni precedenti dello stesso nome vengono sostituite
+                    st.session_state['gruppi_alias'] = [
+                        g for g in st.session_state['gruppi_alias']
+                        if not (_nome_errato in g and any(str(n).startswith('→') for n in g))
+                    ]
+                    st.session_state['gruppi_alias'].append([_nome_errato, '→' + _giusto])
+                    salva_alias_giocatori_su_disco(st.session_state['gruppi_alias'], permetti_svuotamento=True)
+                    migra_foto_note_per_alias([_nome_errato], _giusto)
+                    _ana = st.session_state.get('anagrafica_giocatori', {})
+                    if _nome_errato in _ana:
+                        _vecchi = _ana.pop(_nome_errato)
+                        _gia = dict(_ana.get(_giusto, {}))
+                        for _k, _v in _vecchi.items():
+                            if _v and not _gia.get(_k):
+                                _gia[_k] = _v
+                        _ana[_giusto] = _gia
+                        salva_anagrafica_su_disco(_ana)
+                        st.session_state['anagrafica_ver'] = st.session_state.get('anagrafica_ver', 0) + 1
+                    salva_foto_su_disco(st.session_state['foto_giocatori'])
+                    salva_note_su_disco(st.session_state['note_tiratori'])
+                    riapplica_alias_a_tutti_i_dati()
+                    st.success(f"Done: {_nome_errato} → {_giusto}")
+                    st.rerun()
+
         if st.session_state['gruppi_alias']:
             st.markdown("**Existing links**")
             for i, gruppo in enumerate(st.session_state['gruppi_alias']):
                 col_al1, col_al2 = st.columns([5, 1])
-                col_al1.caption(' = '.join(gruppo))
+                col_al1.caption(descrivi_gruppo_alias(gruppo))
                 if col_al2.button("🗑️", key=f"del_alias_{i}", help="Unlink these names (they'll go back to being separate players)"):
                     st.session_state['gruppi_alias'].pop(i)
                     salva_alias_giocatori_su_disco(st.session_state['gruppi_alias'], permetti_svuotamento=True)
