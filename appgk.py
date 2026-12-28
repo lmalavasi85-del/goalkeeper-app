@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -9885,6 +9885,17 @@ def genera_pdf_universal_stats(titolo_report, sezioni):
                     ]))
             elementi.append(_separatore())
 
+        elif sezione['tipo'] == 'mappa_porta_campo':
+            _g_pm, _t_pm, _p_pm = calcola_metriche_tiratori_gruppo(sezione['df'])
+            _blocco_pm = _blocco_porta_tastiera_pdf(sezione['df'], ('goal', 'g'), titolo=None, larghezza_porta_cm=8.5, larghezza_tastiera_cm=14)
+            _blocco_pm.hAlign = 'CENTER'
+            elementi.append(KeepTogether([
+                Paragraph(sezione['titolo'], sezione_stile),
+                Paragraph(f"Shots: {int(_t_pm)}  |  Goals: {int(_g_pm)}  |  Goal %: {_p_pm:.1f}%", stili['Normal']),
+                Spacer(1, 0.2 * cm), _blocco_pm
+            ]))
+            elementi.append(_separatore())
+
         elif sezione['tipo'] == 'figure':
             immagini = [_immagine_da_figura_matplotlib(f, 12, 10) for f in sezione['figs']]
             riga_fig = Table([immagini], colWidths=[12.3 * cm] * len(immagini))
@@ -16259,6 +16270,89 @@ with tab7:
         df_tiratori_universale = pd.concat([m['dati'] for m in partite_tir_filtrate_us], ignore_index=True) \
             if partite_tir_filtrate_us else pd.DataFrame()
 
+        # ============================================================
+        # v129: SHOT MAP UNIVERSALE (campo + porta cliccabili) — tutto il database, con gli stessi filtri
+        # sopra (lega, date, partite a scelta). Cliccando una o più posizioni del campo, la porta mostra
+        # come si distribuiscono i tiri tra i settori T1-T9; senza click mostra il totale.
+        # ============================================================
+        st.markdown("---")
+        st.subheader("🥅 Universal Shot Map — the whole database")
+        st.caption("Field map and goal map built on every shot in the selection above (championship, dates or matches of your "
+                   "choice). Click one or more positions on the field to see how the shots from there are distributed "
+                   "across the goal sectors; click again to deselect, or use the reset button.")
+        _df_um = df_tiratori_universale if not df_tiratori_universale.empty else df_universale
+        if not _df_um.empty and 'Is_Empty_Goal' in _df_um.columns:
+            _df_um = _df_um[~_df_um['Is_Empty_Goal'].fillna(False)]
+        if _df_um.empty or 'TIRO_CLEAN' not in _df_um.columns:
+            st.info("No shots available in this selection.")
+        else:
+            _filtri_um = selettore_filtri_avanzati(_df_um, key_prefix="us_map")
+            _df_um = applica_filtri_avanzati(_df_um, _filtri_um)
+            if _df_um.empty:
+                st.info("No shots match these filters.")
+            else:
+                _n_um = len(_df_um)
+                _es_um = _df_um['RESULT_CLEAN'].astype(str).str.lower().str.strip()
+                _g_um = int(_es_um.isin(['goal', 'g']).sum())
+                _s_um = int(_es_um.isin(['save', 's']).sum())
+                _m_um = int(_es_um.isin(['miss', 'm']).sum())
+                _pu = lambda n: f"{n / _n_um * 100:.0f}%"
+                st.markdown(f"**Total shots: {_n_um}**  —  **Goal %: {_g_um}/{_n_um} = {_pu(_g_um)}**  —  "
+                            f"Goals: **{_g_um}** ({_pu(_g_um)})  —  Saves: **{_s_um}** ({_pu(_s_um)})  —  "
+                            f"Misses: **{_m_um}** ({_pu(_m_um)})")
+                _tot_t_um, _goal_t_um = costruisci_conteggi_tastiera(_df_um)
+                st.session_state['tasto_focus_us_map'] = _tasti_lista(st.session_state.get('tasto_focus_us_map'))
+                _tasti_um = st.session_state['tasto_focus_us_map']
+                if _tasti_um:
+                    _df_porta_um = _df_um[_df_um['TIRO_CLEAN'].apply(_normalizza_zona).isin(_tasti_um)]
+                    _g_sel_um, _t_sel_um, _pct_sel_um = calcola_metriche_tiratori_gruppo(_df_porta_um)
+                    _exp_um = _expected_multi(_tot_t_um, _tasti_um)
+                    _cornice_um = _colore_expected(_pct_sel_um if _t_sel_um > 0 else None, _exp_um)
+                else:
+                    _df_porta_um = _df_um
+                    _cornice_um = None
+                _tot_p_um, _goal_p_um = costruisci_conteggi_porta(_df_porta_um)
+                _img_porta_um = _porta_cacheable(_tot_p_um, _goal_p_um, colore_cornice=_cornice_um)
+                _cpu1, _cpu2 = st.columns([1, 2])
+                with _cpu1:
+                    st.image(_img_porta_um)
+                    if _tasti_um:
+                        _exp_txt_um = f"{_exp_um:.0f}%" if _exp_um is not None else "n/a"
+                        if _t_sel_um > 0:
+                            st.caption(f"Shots from {_txt_tasti(_tasti_um)}: **{_t_sel_um}**  |  Expected Goal %: **{_exp_txt_um}**  |  "
+                                       f"Real: **{_pct_sel_um:.1f}%** ({_g_sel_um}/{_t_sel_um})")
+                        else:
+                            st.caption(f"Expected Goal % for {_txt_tasti(_tasti_um)}: **{_exp_txt_um}**  |  No shots from this position.")
+                    else:
+                        st.caption("Goal map: all shots in the selection.")
+                with _cpu2:
+                    _clic_um = pulsantiera_settori_campo(_tot_t_um, _goal_t_um, _tasti_um, key_prefix="pulsantiera_us_map")
+                    if _clic_um:
+                        st.session_state['tasto_focus_us_map'] = _toggle_tasto(st.session_state['tasto_focus_us_map'], _clic_um)
+                        st.rerun()
+                    if _tasti_um:
+                        if st.button("↺ Reset — show all positions", key="reset_tasto_focus_us_map"):
+                            st.session_state['tasto_focus_us_map'] = []
+                            st.rerun()
+
+                # v129: salvataggio della mappa (così com'è a schermo) per il PDF di Universal Stats
+                if 'mappe_extra_pdf_universal' not in st.session_state:
+                    st.session_state['mappe_extra_pdf_universal'] = {}
+                _titolo_um = f"{modo_filtro_us} — {descrivi_filtri_attivi(None, _tasti_um, _filtri_um)}"
+                pulsante_salva_mappa_pdf(st.session_state['mappe_extra_pdf_universal'], 'universal', _titolo_um,
+                                         _df_porta_um, key="salva_mappa_universal")
+                _salvate_um = st.session_state['mappe_extra_pdf_universal'].get('universal', [])
+                if _salvate_um:
+                    st.markdown(f"**Maps saved for the PDF ({len(_salvate_um)}):**")
+                    for _i_um, _m_um in enumerate(_salvate_um):
+                        _cs1, _cs2 = st.columns([6, 1])
+                        with _cs1:
+                            st.caption(f"{_i_um + 1}. {_m_um['titolo']} — {len(_m_um['df'])} shots")
+                        with _cs2:
+                            if st.button("🗑️ Remove", key=f"rimuovi_mappa_universal_{_i_um}"):
+                                _salvate_um.pop(_i_um)
+                                st.rerun()
+
         # v113: le partite si vincono con la % di parata? Confronto tra le partite vinte dalla squadra col team portieri
         # migliore e quelle vinte dalla squadra col team portieri peggiore (stessi filtri sopra).
         st.markdown("---")
@@ -16680,6 +16774,8 @@ with tab7:
                    "The association logo is always included, and player/goalkeeper photos where available.")
 
         sezioni_pdf_us = []
+        for _m_pdf in st.session_state.get('mappe_extra_pdf_universal', {}).get('universal', []):
+            sezioni_pdf_us.append({'tipo': 'mappa_porta_campo', 'titolo': f"Universal Shot Map — {_m_pdf['titolo']}", 'df': _m_pdf['df']})
         if includi_pdf_all_teams:
             sezioni_pdf_us.append({'tipo': 'torta_tabella', 'titolo': 'All Teams', 'df': df_universale, 'micro': True})
             sezioni_pdf_us.append({'tipo': 'torta_tabella', 'titolo': 'Passive Shots — All Teams',
