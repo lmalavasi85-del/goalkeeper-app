@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -1189,11 +1189,11 @@ APP_VERSION = ("v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasona
     "v90 - 2026-11-06 - Nuova grafica: porta con cornice rossa/bianca e divisori, campo a 23 microsettori simmetrico (schermate, PDF, Seasonal Report) con settori cliccabili. "
     "v89 - 2026-11-06 - Shooting report PDF: foto dei giocatori sempre presenti in \"Shooters by Shot Volume\" (dimensione adattiva), tabelle senza voci (es. Money Time) omesse, tabelle di seguito alla mappa generale per ridurre gli spazi bianchi. Include v88 - Matches Analyzed: tabella modificabile anche senza spunta Includi, base fissa durante la scrittura. (v87) Shooting report, pagina \"Matches Analyzed\" del PDF: nuova spunta \"Edit\": spuntata, la tabella si modifica liberamente a mano (cancellare o scrivere righe, senza che le righe automatiche tornino); tolta, la tabella torna a calcolarsi in automatico. Include v86 - 2026-11-02 - Universal Stats: nuovo grafico \"Shooting vs. Goalkeeping Efficiency Map\" (efficacia al tiro contro efficacia concessa, una squadra per punto, solo squadre con dati tiratori e portieri, filtrabile per lega). Include v85 - 2026-11-02 - Shooting Trend Analysis: sotto il titolo \"Shot Map\" di una squadra compare una riga riassuntiva con tiri totali, % realizzativa, goal, save e miss (con % sul totale) per le partite selezionate. Include v84 - 2026-10-27 - Seasonal Report per squadra: nuova sezione \"Team Overall\" (tutti i portieri insieme) con mappa dei tiri, tabelle micro-zone / macro-zone / macro-settori, Money Time, Home/Away e Passive Play. Il PDF stagionale ora contiene anche tutte le mappe dei tiri (squadra e ogni portiere) e le stesse informazioni mostrate a schermo. Include v83 - 2026-10-26 - Shooting Trend: i filtri macro-zone, macro-sector e micro-settori (porta/campo) ora sono a selezione multipla: scegli più valori insieme (nei micro-settori basta cliccare più tasti; clic di nuovo per togliere). Include v82 - 2026-10-18 - Ranking portieri (Universal Stats e lega): ordine Save %, Efficiency %, Save % senza EG, Efficiency % senza EG, tiri subiti — confronti sui valori mostrati (interi), non sui decimali nascosti. Include v81 - 2026-10-18 - Disambiguate Players: le partite appena caricate (Save & Process, Bulk Zone-Only Import, ripristino backup, categorie separate) ricevono subito i codici (es. Garcia#001) invece che solo al riavvio dell'app. Include v80 - Money Time corretto (scarto prima del tiro tra -5 e +5, anche sulle partite già in memoria). Include v79 - 2026-10-14 - Universal Stats: soglie dei ranking portieri (default 100 tiri subiti) e tiratori (default 20 tiri effettuati) modificabili con qualsiasi valore da 1. Include v78 - 2026-10-13 - Shooters by Shot Volume (app e PDF): colonne \"Shots / (7m)\", \"Goals / (7m)\" e \"Goal % / Goal % no 7m\". Include v77 - 2026-10-13 - Shooting Trend PDF: pagina \"Matches Analyzed\" senza più pagina bianca: logo + partite in pagina 1 (anche su 2 colonne, carattere ridotto); se le partite sono troppe, pagina 1 = solo logo grande e pagina 2 = tutto l'elenco (1-5 colonne). Include v76 - 2026-10-12 - Session groups: un gruppo non presente nell'elenco non viene più cancellato dalle sessioni (le riportava a \"no group\" e lo salvava); i gruppi usati dalle sessioni si ripristinano nell'elenco; salvataggio gruppo con rilettura di controllo e messaggio ✅/⚠️. Include v75 - 2026-10-11 - GK Method Comparison: la lista \"GK Method goalkeepers to include in THIS comparison\" si riempie sempre con tutti gli idonei quando cambi filtro/lega/soglia (anche soglia 1) + pulsante \"Reselect all eligible\". Include v74 - 2026-10-09 - Nuovi grafici: scarto gol + parate (partita singola), parate per situazione di punteggio (vantaggio/parità/svantaggio: torta + storico) nel Seasonal Report e nell'area Portieri, con filtro per date; inclusi nei PDF. Include v73 - 2026-10-05 - Nuova icona GPIA per la scheda del browser e la barra delle app aperte (prima compariva il logo dell'associazione, che resta invece nei PDF e nella schermata iniziale). Include anche la correzione di v72: nell'elenco \"My Shots on Video\" i tiri a porta vuota mostrano \"eg\" invece di \"nan\"")
 st.sidebar.caption(f"🔧 App version: {APP_VERSION}")
-with st.sidebar.expander("🧪 xG model (experimental)"):
+with st.sidebar.expander("🧪 xG model"):
     st.checkbox("Show xG in the app", value=True, key="xg_mostra")
     st.checkbox("Include xG in exported PDFs", value=False, key="xg_nei_pdf",
-                help="Off = no xG value appears in any PDF you export (use this for reports that must not contain the experimental data).")
-    st.caption("xG = expected goals from Sergio Palazzi's model v7. Still experimental: the post-shot part is based on few shots per cell.")
+                help="Off = no xG value appears in any PDF you export. On = the xG lines and columns are added to the PDFs.")
+    st.caption("xG = expected goals from Sergio Palazzi's model v7. The post-shot part is based on few shots per cell.")
 st.sidebar.caption("If you don't see this version, the app hasn't been restarted correctly.")
 
 st.title("🤾‍♂️ Goalkeeper Performance Index Analytics")
@@ -2822,7 +2822,7 @@ def riga_xg(df, ruolo='portiere'):
         goal = int(ok['RESULT_CLEAN'].astype(str).str.lower().str.strip().isin(['goal', 'g']).sum())
         pre, post = float(ok['XG_PRE'].sum()), float(ok['XG_POST'].sum())
         segno, nome = (1, 'Goals prevented') if ruolo == 'portiere' else (-1, 'Goals above xG')
-        return (f"xG (experimental) — shots {len(ok)} of {len(d)} · xG pre {pre:.1f} · xG post {post:.1f} · "
+        return (f"xG — shots {len(ok)} of {len(d)} · xG pre {pre:.1f} · xG post {post:.1f} · "
                 f"{nome} vs pre {segno * (pre - goal):+.1f} · vs post {segno * (post - goal):+.1f}")
     except Exception:
         return None
@@ -2830,7 +2830,7 @@ def riga_xg(df, ruolo='portiere'):
 def mostra_riga_xg(testo):
     """A schermo: la riga xG, se l'interruttore della barra laterale è acceso."""
     if testo and st.session_state.get('xg_mostra', True):
-        st.caption("🧪 " + testo)
+        st.caption("🧪 " + testo + ("  ·  📄 in PDF: yes" if st.session_state.get('xg_nei_pdf', False) else "  ·  📄 in PDF: no"))
 
 def xg_riga_per_pdf(info):
     """Testo xG da aggiungere a un PDF, o None se l'interruttore dei PDF è spento."""
@@ -10160,7 +10160,7 @@ def genera_pdf_universal_stats(titolo_report, sezioni):
 
         elif sezione['tipo'] == 'xg_tabelle':
             elementi.append(Paragraph(sezione['titolo'], sezione_stile))
-            elementi.append(Paragraph("<i>Experimental model by Sergio Palazzi (v7). Values between 0 and 1: 0.34 = 34 goals expected "
+            elementi.append(Paragraph("<i>Model by Sergio Palazzi (v7). Values between 0 and 1: 0.34 = 34 goals expected "
                                       "out of 100 such shots. 'Goals prevented' = expected goals minus real goals "
                                       "(positive = better than average).</i>", stili['Normal']))
             elementi.append(Spacer(1, 0.2 * cm))
@@ -13429,15 +13429,37 @@ with tab2:
             st.subheader("📋 Chronological Shot Sequence")
             st.caption("Data from the Excel file, in chronological order, with the GPI calculated for each shot.")
 
+            _vuota_sq = pd.Series('', index=df_match.index)
+            _eg_sq = df_match['Is_Empty_Goal'].fillna(False).astype(bool) if 'Is_Empty_Goal' in df_match.columns else pd.Series(False, index=df_match.index)
+            _tiratore_sq = (df_match['TIRATORE_ID'] if 'TIRATORE_ID' in df_match.columns else _vuota_sq).fillna('').astype(str)
+            _settore_sq = (df_match['GOAL_SECTOR_CLEAN'] if 'GOAL_SECTOR_CLEAN' in df_match.columns else _vuota_sq).fillna('').astype(str)
             tabella_sequenza = pd.DataFrame({
                 'Timeline': df_match['Tempo_Visuale'].values,
                 'Goalkeeper': df_match['PORTIERE_CLEAN'].values,
+                'Shooter': _tiratore_sq.values,
                 'Shot Type': df_match.apply(lambda r: 'eg' if r.get('Is_Empty_Goal', False) else r['TIRO_CLEAN'], axis=1).values,
+                'Goal sector': _settore_sq.values,
                 'Outcome': df_match['RESULT_CLEAN'].values,
                 'GPI': df_match['GPI_Tiro'].apply(lambda x: f"+{x:g}" if x > 0 else f"{x:g}").values,
                 'Money Time': df_match['Is_Stress_Test'].map({True: 'Yes', False: ''}).values
             })
-            st.dataframe(tabella_sequenza, use_container_width=True, hide_index=True, height=450)
+            # xG per tiro (0,00-1,00; 0,34 = 34 goal ogni 100 tiri simili); vuoto per porte vuote e tiri senza dati
+            _xg_sq = aggiungi_colonne_xg(df_match, miss_a_zero=bool(st.session_state.get('xg_miss_zero', False)))
+            def _fmt_xg_sq(serie):
+                return [('' if (e or pd.isna(v)) else f"{v:.2f}") for v, e in zip(serie.values, _eg_sq.values)]
+            tabella_sequenza_xg = tabella_sequenza.copy()
+            tabella_sequenza_xg['xG pre'] = _fmt_xg_sq(_xg_sq['XG_PRE'])
+            tabella_sequenza_xg['xG post'] = _fmt_xg_sq(_xg_sq['XG_POST'])
+            if st.session_state.get('xg_mostra', True):
+                st.caption("xG per shot: 0.34 means 34 goals expected out of 100 similar shots. "
+                           + ("📄 In the PDF: yes (switch in the sidebar, 🧪 xG model)." if st.session_state.get('xg_nei_pdf', False)
+                              else "📄 In the PDF: no (switch in the sidebar, 🧪 xG model)."))
+                _tabella_sequenza_schermo = tabella_sequenza_xg
+            else:
+                _tabella_sequenza_schermo = tabella_sequenza
+            # la versione per il PDF ha le colonne xG solo se la spunta dei PDF è accesa
+            tabella_sequenza = tabella_sequenza_xg if st.session_state.get('xg_nei_pdf', False) else tabella_sequenza
+            st.dataframe(_tabella_sequenza_schermo, use_container_width=True, hide_index=True, height=450)
 
             # ============================================================
             # SEZIONE: GPI TOTALE PARTITA PER PORTIERE
@@ -16651,7 +16673,7 @@ with tab7:
         # Non entra nei PDF. Stessi filtri della Universal Stats.
         # ============================================================
         st.markdown("---")
-        st.subheader("🧪 xG model — pre-shot and post-shot (experimental, internal use)")
+        st.subheader("🧪 xG model — pre-shot and post-shot (internal use)")
         st.caption("Pre-shot xG: chance of a goal from the shooting position alone (misses count as non-goals). "
                    "Post-shot xG: position + goal sector (T1-T9); a miss without a sector counts 0. Values go from 0 to 1: 0.34 means "
                    "34 goals expected out of 100 such shots. The post-shot part is still based on few shots per cell, "
@@ -17169,8 +17191,8 @@ with tab7:
             if not _dfx_pdf.empty and 'TIRO_CLEAN' in _dfx_pdf.columns:
                 _dfx_pdf = aggiungi_colonne_xg(_dfx_pdf, miss_a_zero=bool(st.session_state.get('xg_miss_zero', False)))
                 _tab_xg_pdf = []
-                for _etich_x, _col_x, _ruolo_x in (("Goalkeepers (xG model, experimental)", 'PORTIERE_ID', 'portiere'),
-                                                   ("Shooters (xG model, experimental)", 'TIRATORE_ID', 'tiratore')):
+                for _etich_x, _col_x, _ruolo_x in (("Goalkeepers (xG model)", 'PORTIERE_ID', 'portiere'),
+                                                   ("Shooters (xG model)", 'TIRATORE_ID', 'tiratore')):
                     _t_x = tabella_xg_per_giocatore(_dfx_pdf, _col_x, _ruolo_x)
                     if not _t_x.empty:
                         _t_x = _t_x[_t_x['Shots'] >= 30].head(25)
