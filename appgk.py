@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v131 - 2026-12-29 - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -1189,6 +1189,11 @@ APP_VERSION = ("v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal 
     "v90 - 2026-11-06 - Nuova grafica: porta con cornice rossa/bianca e divisori, campo a 23 microsettori simmetrico (schermate, PDF, Seasonal Report) con settori cliccabili. "
     "v89 - 2026-11-06 - Shooting report PDF: foto dei giocatori sempre presenti in \"Shooters by Shot Volume\" (dimensione adattiva), tabelle senza voci (es. Money Time) omesse, tabelle di seguito alla mappa generale per ridurre gli spazi bianchi. Include v88 - Matches Analyzed: tabella modificabile anche senza spunta Includi, base fissa durante la scrittura. (v87) Shooting report, pagina \"Matches Analyzed\" del PDF: nuova spunta \"Edit\": spuntata, la tabella si modifica liberamente a mano (cancellare o scrivere righe, senza che le righe automatiche tornino); tolta, la tabella torna a calcolarsi in automatico. Include v86 - 2026-11-02 - Universal Stats: nuovo grafico \"Shooting vs. Goalkeeping Efficiency Map\" (efficacia al tiro contro efficacia concessa, una squadra per punto, solo squadre con dati tiratori e portieri, filtrabile per lega). Include v85 - 2026-11-02 - Shooting Trend Analysis: sotto il titolo \"Shot Map\" di una squadra compare una riga riassuntiva con tiri totali, % realizzativa, goal, save e miss (con % sul totale) per le partite selezionate. Include v84 - 2026-10-27 - Seasonal Report per squadra: nuova sezione \"Team Overall\" (tutti i portieri insieme) con mappa dei tiri, tabelle micro-zone / macro-zone / macro-settori, Money Time, Home/Away e Passive Play. Il PDF stagionale ora contiene anche tutte le mappe dei tiri (squadra e ogni portiere) e le stesse informazioni mostrate a schermo. Include v83 - 2026-10-26 - Shooting Trend: i filtri macro-zone, macro-sector e micro-settori (porta/campo) ora sono a selezione multipla: scegli più valori insieme (nei micro-settori basta cliccare più tasti; clic di nuovo per togliere). Include v82 - 2026-10-18 - Ranking portieri (Universal Stats e lega): ordine Save %, Efficiency %, Save % senza EG, Efficiency % senza EG, tiri subiti — confronti sui valori mostrati (interi), non sui decimali nascosti. Include v81 - 2026-10-18 - Disambiguate Players: le partite appena caricate (Save & Process, Bulk Zone-Only Import, ripristino backup, categorie separate) ricevono subito i codici (es. Garcia#001) invece che solo al riavvio dell'app. Include v80 - Money Time corretto (scarto prima del tiro tra -5 e +5, anche sulle partite già in memoria). Include v79 - 2026-10-14 - Universal Stats: soglie dei ranking portieri (default 100 tiri subiti) e tiratori (default 20 tiri effettuati) modificabili con qualsiasi valore da 1. Include v78 - 2026-10-13 - Shooters by Shot Volume (app e PDF): colonne \"Shots / (7m)\", \"Goals / (7m)\" e \"Goal % / Goal % no 7m\". Include v77 - 2026-10-13 - Shooting Trend PDF: pagina \"Matches Analyzed\" senza più pagina bianca: logo + partite in pagina 1 (anche su 2 colonne, carattere ridotto); se le partite sono troppe, pagina 1 = solo logo grande e pagina 2 = tutto l'elenco (1-5 colonne). Include v76 - 2026-10-12 - Session groups: un gruppo non presente nell'elenco non viene più cancellato dalle sessioni (le riportava a \"no group\" e lo salvava); i gruppi usati dalle sessioni si ripristinano nell'elenco; salvataggio gruppo con rilettura di controllo e messaggio ✅/⚠️. Include v75 - 2026-10-11 - GK Method Comparison: la lista \"GK Method goalkeepers to include in THIS comparison\" si riempie sempre con tutti gli idonei quando cambi filtro/lega/soglia (anche soglia 1) + pulsante \"Reselect all eligible\". Include v74 - 2026-10-09 - Nuovi grafici: scarto gol + parate (partita singola), parate per situazione di punteggio (vantaggio/parità/svantaggio: torta + storico) nel Seasonal Report e nell'area Portieri, con filtro per date; inclusi nei PDF. Include v73 - 2026-10-05 - Nuova icona GPIA per la scheda del browser e la barra delle app aperte (prima compariva il logo dell'associazione, che resta invece nei PDF e nella schermata iniziale). Include anche la correzione di v72: nell'elenco \"My Shots on Video\" i tiri a porta vuota mostrano \"eg\" invece di \"nan\"")
 st.sidebar.caption(f"🔧 App version: {APP_VERSION}")
+with st.sidebar.expander("🧪 xG model (experimental)"):
+    st.checkbox("Show xG in the app", value=True, key="xg_mostra")
+    st.checkbox("Include xG in exported PDFs", value=False, key="xg_nei_pdf",
+                help="Off = no xG value appears in any PDF you export (use this for reports that must not contain the experimental data).")
+    st.caption("xG = expected goals from Sergio Palazzi's model v7. Still experimental: the post-shot part is based on few shots per cell.")
 st.sidebar.caption("If you don't see this version, the app hasn't been restarted correctly.")
 
 st.title("🤾‍♂️ Goalkeeper Performance Index Analytics")
@@ -2567,7 +2572,35 @@ def _pulsantiera_settori_campo_bottoni(conteggi_totali, conteggi_goal, tasto_sel
 # Questo valore resta SEMPRE disponibile in memoria, qualunque sia il profilo attivo
 # selezionato altrove nell'app (vedi 'profili_expected_stato' in session_state).
 # ============================================================
+# v131: dal 29/12/2026 i valori S.P. sono il pre-shot xG di Sergio Palazzi (v7): Expected Save % = (1 - pre-shot xG) x 100.
+# I valori precedenti restano disponibili nel profilo "S.P. Value (old)".
 SP_VALUE_DEFAULT = {
+    'lw1': 44.8,
+    'lw2': 37.4,
+    'rw1': 51.4,
+    'rw2': 36.0,
+    '6m1': 39.2,
+    '6m1,5': 28.3,
+    '6m2': 24.3,
+    '6m2,5': 30.1,
+    '6m3': 31.4,
+    'bt1': 41.2,
+    'bt1,5': 30.4,
+    'bt2': 21.6,
+    'bt2,5': 31.4,
+    'bt3': 44.2,
+    '9m1': 56.9,
+    '9m1,5': 52.7,
+    '9m2': 51.3,
+    '9m2,5': 54.9,
+    '9m3': 64.2,
+    '7m': 29.5,
+    'fb1': 32.2,
+    'fb2': 18.8,
+    'fb3': 29.1,
+}
+
+SP_VALUE_OLD_2025 = {
     'lw1': 46, 'lw2': 39,
     'rw1': 48, 'rw2': 36,
     '6m1': 30, '6m1,5': 30, '6m2': 29, '6m2,5': 24, '6m3': 24,
@@ -2604,6 +2637,204 @@ def ottieni_expected_goal_pct(zona):
     Goal % tiratore = 75%. Restituisce None se il settore non è mappato."""
     save_pct = ottieni_expected_pct(zona)
     return (100 - save_pct) if save_pct is not None else None
+
+# ============================================================
+# v130: MODELLO xG (pre-shot e post-shot) — proposto da Sergio Palazzi, versione 7 (dicembre 2026).
+# Pre-shot xG: probabilità di goal in base al solo microsettore di tiro (i miss contano come tiri
+# non goal, come nel vecchio modello). Post-shot xG: probabilità di goal in base a microsettore +
+# settore di porta (T1-T9; Z1-Z9 nel file di Sergio sono la stessa cosa). Un miss vale 0.
+# Valori tra 0 e 1. Uso interno/sperimentale: il post-shot ha ancora pochi tiri alle spalle.
+# ============================================================
+XG_ETICHETTA_V7 = "Sergio Palazzi v7 (Dec 2026)"
+XG_PRE_V7 = {
+    'lw1': 0.5523,
+    'lw2': 0.6258,
+    'rw1': 0.4863,
+    'rw2': 0.6397,
+    '6m1': 0.6078,
+    '6m1,5': 0.7167,
+    '6m2': 0.7568,
+    '6m2,5': 0.6990,
+    '6m3': 0.6856,
+    '7m': 0.7051,
+    'bt1': 0.5882,
+    'bt1,5': 0.6960,
+    'bt2': 0.7840,
+    'bt2,5': 0.6857,
+    'bt3': 0.5578,
+    '9m1': 0.4309,
+    '9m1,5': 0.4730,
+    '9m2': 0.4871,
+    '9m2,5': 0.4514,
+    '9m3': 0.3580,
+    'fb1': 0.6785,
+    'fb2': 0.8116,
+    'fb3': 0.7092,
+}
+# Post-shot: lista di 9 valori, nell'ordine T1, T2, ... T9
+XG_POST_V7 = {
+    'lw1': [0.3999, 0.5017, 0.5777, 0.2501, 0.1424, 0.3703, 0.8165, 0.4511, 0.6405],
+    'lw2': [0.5297, 0.6277, 0.6795, 0.3231, 0.2429, 0.5165, 0.8101, 0.5132, 0.7171],
+    'rw1': [0.5962, 0.4210, 0.3467, 0.2276, 0.1523, 0.2510, 0.6247, 0.4076, 0.6149],
+    'rw2': [0.6999, 0.6015, 0.6096, 0.3000, 0.3128, 0.3979, 0.7663, 0.6054, 0.7853],
+    '6m1': [0.4779, 0.4420, 0.5271, 0.3670, 0.2903, 0.3111, 0.6934, 0.4615, 0.7107],
+    '6m1,5': [0.6200, 0.6402, 0.7267, 0.5638, 0.5157, 0.5051, 0.8476, 0.6500, 0.8184],
+    '6m2': [0.7348, 0.6702, 0.7614, 0.5455, 0.5909, 0.5232, 0.8985, 0.6976, 0.8732],
+    '6m2,5': [0.6882, 0.6142, 0.6702, 0.4993, 0.4918, 0.4606, 0.7904, 0.6100, 0.8380],
+    '6m3': [0.6015, 0.5606, 0.6312, 0.4621, 0.4087, 0.4006, 0.7845, 0.5806, 0.7956],
+    '7m': [0.7006, 0.6045, 0.7067, 0.4903, 0.2726, 0.4425, 0.8245, 0.5919, 0.8076],
+    'bt1': [0.6014, 0.4638, 0.5485, 0.4622, 0.1887, 0.4743, 0.6999, 0.4958, 0.6645],
+    'bt1,5': [0.7199, 0.5640, 0.6494, 0.6135, 0.2747, 0.5773, 0.8067, 0.6030, 0.8378],
+    'bt2': [0.7766, 0.6718, 0.7259, 0.6547, 0.3970, 0.6937, 0.8815, 0.7142, 0.8710],
+    'bt2,5': [0.7665, 0.5150, 0.6133, 0.5790, 0.3329, 0.5430, 0.8183, 0.6265, 0.7224],
+    'bt3': [0.6362, 0.3707, 0.4551, 0.4626, 0.1712, 0.3770, 0.7176, 0.4638, 0.6473],
+    '9m1': [0.4091, 0.2498, 0.4115, 0.3873, 0.1466, 0.3693, 0.4611, 0.3592, 0.5154],
+    '9m1,5': [0.4239, 0.3176, 0.4866, 0.4363, 0.1516, 0.3827, 0.5659, 0.4015, 0.6146],
+    '9m2': [0.4367, 0.3315, 0.4847, 0.4175, 0.1820, 0.4353, 0.5640, 0.4329, 0.5800],
+    '9m2,5': [0.4677, 0.2520, 0.5016, 0.3720, 0.1192, 0.4498, 0.5188, 0.3823, 0.5063],
+    '9m3': [0.2762, 0.1673, 0.3105, 0.2777, 0.0797, 0.2870, 0.3935, 0.2567, 0.3902],
+    'fb1': [0.5578, 0.4750, 0.6902, 0.3457, 0.1704, 0.4964, 0.8346, 0.7232, 0.7153],
+    'fb2': [0.7653, 0.7205, 0.8121, 0.5614, 0.4192, 0.6918, 0.9373, 0.8710, 0.8497],
+    'fb3': [0.6329, 0.5262, 0.7076, 0.3578, 0.1840, 0.5497, 0.8884, 0.7154, 0.7058],
+}
+
+def _xg_tabella_attiva():
+    """Tabella xG in uso: quella caricata dall'utente (Excel di Sergio) se presente, altrimenti
+    quella incorporata nell'app."""
+    t = st.session_state.get('xg_tabella')
+    if t and t.get('pre') and t.get('post'):
+        return t
+    return {'pre': XG_PRE_V7, 'post': XG_POST_V7, 'etichetta': XG_ETICHETTA_V7}
+
+def leggi_tabella_xg_da_excel(file_obj, nome_file=''):
+    """Legge l'Excel di Sergio (colonne Posizione, Zona_Porta, Pre_xG..., Post_xG...). Restituisce
+    {'pre', 'post', 'etichetta'} oppure solleva ValueError con un messaggio chiaro."""
+    df = pd.read_excel(file_obj)
+    mappa = {str(c).strip().lower(): c for c in df.columns}
+    def _col(*prefissi, contiene='xg'):
+        for k, c in mappa.items():
+            if any(k.startswith(p) for p in prefissi) and contiene in k:
+                return c
+        return None
+    c_pos = next((c for k, c in mappa.items() if k.startswith('posizione') or k.startswith('position')), None)
+    c_zona = next((c for k, c in mappa.items() if k.startswith('zona') or k.startswith('zone')), None)
+    c_pre = _col('pre')
+    c_post = _col('post')
+    if None in (c_pos, c_zona, c_pre, c_post):
+        raise ValueError("Columns not recognised: I need 'Posizione', 'Zona_Porta', 'Pre_xG...' and 'Post_xG...'.")
+    pre, post, vuoti = {}, {}, 0
+    for _, r in df.iterrows():
+        pos = _normalizza_zona(r[c_pos])
+        zona = str(r[c_zona]).strip().upper()
+        if not pos or pos == 'nan' or not re.fullmatch(r'[TZ][1-9]', zona):
+            continue
+        a, b = pd.to_numeric(r[c_pre], errors='coerce'), pd.to_numeric(r[c_post], errors='coerce')
+        if pd.isna(a) or pd.isna(b):
+            vuoti += 1
+            continue
+        pre.setdefault(pos, float(a))
+        post.setdefault(pos, [None] * 9)[int(zona[1]) - 1] = float(b)
+    if vuoti:
+        raise ValueError(f"{vuoti} rows have no calculated value (the file has formulas that were never calculated). "
+                         "Open it in Excel, save it and upload it again.")
+    posizioni_ok = [p for p in post if all(v is not None for v in post[p])]
+    if len(posizioni_ok) < 20:
+        raise ValueError(f"Only {len(posizioni_ok)} positions with all 9 goal sectors found (at least 20 needed).")
+    return {'pre': {p: pre[p] for p in posizioni_ok}, 'post': {p: post[p] for p in posizioni_ok},
+            'etichetta': f"Uploaded file {nome_file}".strip()}
+
+def aggiungi_colonne_xg(df, miss_a_zero=False):
+    """Copia del dataframe con XG_PRE e XG_POST per ogni tiro (valori 0-1). Vuoti (NaN) se manca
+    il microsettore o il settore di porta. Un miss SENZA settore di porta vale 0 (la zona "M" di
+    Sergio). Un miss CON settore di porta usa il valore della sua cella, come nel metodo di
+    Sergio; con miss_a_zero=True, invece, tutti i miss valgono 0."""
+    out = df.copy()
+    if out.empty or 'TIRO_CLEAN' not in out.columns:
+        out['XG_PRE'] = np.nan
+        out['XG_POST'] = np.nan
+        return out
+    tab = _xg_tabella_attiva()
+    pos = out['TIRO_CLEAN'].map(_normalizza_zona)
+    res = out['RESULT_CLEAN'].astype(str).str.lower().str.strip() if 'RESULT_CLEAN' in out.columns else pd.Series('', index=out.index)
+    zona = out['GOAL_SECTOR_CLEAN'].astype(str).str.upper().str.strip() if 'GOAL_SECTOR_CLEAN' in out.columns else pd.Series('', index=out.index)
+    out['XG_PRE'] = pos.map(tab['pre']).astype(float)
+    valori = []
+    for p, r, z in zip(pos, res, zona):
+        if p not in tab['post']:
+            valori.append(np.nan)
+        elif r in ('miss', 'm') and (miss_a_zero or not re.fullmatch(r'T[1-9]', z)):
+            valori.append(0.0)
+        elif re.fullmatch(r'T[1-9]', z):
+            v = tab['post'][p][int(z[1]) - 1]
+            valori.append(np.nan if v is None else v)
+        else:
+            valori.append(np.nan)
+    out['XG_POST'] = valori
+    return out
+
+def tabella_xg_per_giocatore(df_xg, colonna_id, ruolo):
+    """Una riga per giocatore. ruolo 'portiere': 'Goals prevented' = xG atteso - goal reali
+    (positivo = meglio della media). ruolo 'tiratore': 'Goals above xG' = goal reali - xG atteso.
+    Usa solo i tiri con XG_POST valido, così pre e post sono confrontabili."""
+    d = df_xg[df_xg['XG_POST'].notna() & df_xg[colonna_id].notna()].copy()
+    if d.empty:
+        return pd.DataFrame()
+    es = d['RESULT_CLEAN'].astype(str).str.lower().str.strip()
+    d['_g'] = es.isin(['goal', 'g']).astype(int)
+    d['_s'] = es.isin(['save', 's']).astype(int)
+    d['_m'] = es.isin(['miss', 'm']).astype(int)
+    g = d.groupby(colonna_id).agg(Shots=('_g', 'size'), Goals=('_g', 'sum'), Saves=('_s', 'sum'), Misses=('_m', 'sum'),
+                                  xG_pre=('XG_PRE', 'sum'), xG_post=('XG_POST', 'sum')).reset_index()
+    segno = 1 if ruolo == 'portiere' else -1
+    nome = 'Goals prevented' if ruolo == 'portiere' else 'Goals above xG'
+    g[nome + ' vs pre'] = segno * (g['xG_pre'] - g['Goals'])
+    g[nome + ' vs post'] = segno * (g['xG_post'] - g['Goals'])
+    g['xG post / shot'] = g['xG_post'] / g['Shots']
+    g = g.rename(columns={colonna_id: 'Goalkeeper' if ruolo == 'portiere' else 'Shooter',
+                          'xG_pre': 'xG pre (sum)', 'xG_post': 'xG post (sum)'})
+    return g.sort_values('Shots', ascending=False).reset_index(drop=True)
+
+def costruisci_df_xg_base(partite_gk, partite_solo_tiratori):
+    """Tutti i tiri delle partite indicate (lato portieri + partite solo tiratori), con la colonna
+    Match, senza porte vuote."""
+    frammenti = [m['dati'].assign(Match=f"{m['nome']} ({m['data']})") for m in list(partite_gk) + list(partite_solo_tiratori)]
+    df = pd.concat(frammenti, ignore_index=True) if frammenti else pd.DataFrame()
+    if not df.empty and 'Is_Empty_Goal' in df.columns:
+        df = df[~df['Is_Empty_Goal'].fillna(False).astype(bool)]
+    return df
+
+def riga_xg(df, ruolo='portiere'):
+    """Una riga di testo con xG pre/post e differenza rispetto ai goal reali, per un insieme di
+    tiri (un portiere o un tiratore). None se non c'è nulla da mostrare."""
+    try:
+        if df is None or df.empty or 'TIRO_CLEAN' not in df.columns or 'RESULT_CLEAN' not in df.columns:
+            return None
+        d = df
+        if 'Is_Empty_Goal' in d.columns:
+            d = d[~d['Is_Empty_Goal'].fillna(False).astype(bool)]
+        d = aggiungi_colonne_xg(d, miss_a_zero=bool(st.session_state.get('xg_miss_zero', False)))
+        ok = d[d['XG_POST'].notna()]
+        if ok.empty:
+            return None
+        goal = int(ok['RESULT_CLEAN'].astype(str).str.lower().str.strip().isin(['goal', 'g']).sum())
+        pre, post = float(ok['XG_PRE'].sum()), float(ok['XG_POST'].sum())
+        segno, nome = (1, 'Goals prevented') if ruolo == 'portiere' else (-1, 'Goals above xG')
+        return (f"xG (experimental) — shots {len(ok)} of {len(d)} · xG pre {pre:.1f} · xG post {post:.1f} · "
+                f"{nome} vs pre {segno * (pre - goal):+.1f} · vs post {segno * (post - goal):+.1f}")
+    except Exception:
+        return None
+
+def mostra_riga_xg(testo):
+    """A schermo: la riga xG, se l'interruttore della barra laterale è acceso."""
+    if testo and st.session_state.get('xg_mostra', True):
+        st.caption("🧪 " + testo)
+
+def xg_riga_per_pdf(info):
+    """Testo xG da aggiungere a un PDF, o None se l'interruttore dei PDF è spento."""
+    if not st.session_state.get('xg_nei_pdf', False) or not info:
+        return None
+    t = info.get('xg_riga') if isinstance(info, dict) else info
+    return f"<i>{t}</i>" if t else None
 
 def calcola_profilo_expected_da_dati(elenco_partite_gk):
     """Calcola un profilo di Expected Save % settore per settore a partire dai dati REALI di un
@@ -2974,7 +3205,8 @@ def calcola_dettaglio_portiere(df_gk, lista_partite=None):
             'Expected Efficiency %': [], 'GPI': []
         }),
         'tabella_macro': pd.DataFrame(righe_macro) if righe_macro else pd.DataFrame({'Macro-Sector': [], 'GPI': []}),
-        'money_time_riassunto': money_time_riassunto
+        'money_time_riassunto': money_time_riassunto,
+        'xg_riga': riga_xg(df_gk, 'portiere')
     }
 
 def costruisci_grafico_blocchi(df_aggregato, altezza=520):
@@ -5857,6 +6089,9 @@ def genera_pdf_partita(titolo_partita, righe_gpi_totale, tabella_sequenza, dati_
             _testo_metriche_gk_pdf.append(
                 f"Excluding Empty Goals — Save %: {info['pct_no_eg']:.1f}%   |   Efficiency: {info['eff_no_eg']:.1f}%"
             )
+        _xg_p = xg_riga_per_pdf(info)
+        if _xg_p:
+            _testo_metriche_gk_pdf.append(_xg_p)
         elementi.append(intestazione_gk)
         elementi.append(Paragraph("<br/>".join(_testo_metriche_gk_pdf), stili['Normal']))
         elementi.append(Spacer(1, 0.15 * cm))
@@ -6094,6 +6329,9 @@ def genera_pdf_stagione(titolo_report, righe_gpi_stagione, df_storico, dati_port
                  f"Goals Conceded: {info_sq_pdf['gol']}   |   Save %: {info_sq_pdf['pct']:.1f}%   |   Efficiency: {info_sq_pdf['eff']:.1f}%"]
         if round(info_sq_pdf['pct'], 1) != round(info_sq_pdf['pct_no_eg'], 1) or round(info_sq_pdf['eff'], 1) != round(info_sq_pdf['eff_no_eg'], 1):
             _t_sq.append(f"Excluding Empty Goals - Save %: {info_sq_pdf['pct_no_eg']:.1f}%   |   Efficiency: {info_sq_pdf['eff_no_eg']:.1f}%")
+        _xg_p = xg_riga_per_pdf(info_sq_pdf)
+        if _xg_p:
+            _t_sq.append(_xg_p)
         elementi.append(Paragraph("<br/>".join(_t_sq), stili['Normal']))
         elementi.append(Spacer(1, 0.25 * cm))
         blocco_sq = _blocco_porta_tastiera_pdf(df_squadra_generale, ('save', 's'), "Team Shot Map (all shots, all goalkeepers)", 9, 13)
@@ -6149,6 +6387,9 @@ def genera_pdf_stagione(titolo_report, righe_gpi_stagione, df_storico, dati_port
             _testo_metriche_gk_stag_pdf.append(
                 f"Excluding Empty Goals — Save %: {info['pct_no_eg']:.1f}%   |   Efficiency: {info['eff_no_eg']:.1f}%"
             )
+        _xg_p = xg_riga_per_pdf(info)
+        if _xg_p:
+            _testo_metriche_gk_stag_pdf.append(_xg_p)
         elementi.append(KeepTogether([
             intestazione_gk_stag,
             Paragraph("<br/>".join(_testo_metriche_gk_stag_pdf), stili['Normal']),
@@ -8925,8 +9166,22 @@ def _ottieni_worksheet_expected():
         worksheet.append_row(['dati_json'])
     return _WorksheetConRetry(worksheet)
 
+SP_VERSIONE_CORRENTE = 'v7'
+def _migra_sp_value_v7(dati):
+    """Una tantum: porta 'S.P. Value' ai valori di Sergio v7 e conserva quelli vecchi (anche se
+    modificati a mano) nel profilo 'S.P. Value (old)'. Restituisce True se ha cambiato qualcosa."""
+    if dati.get('sp_versione') == SP_VERSIONE_CORRENTE:
+        return False
+    profili = dati.setdefault('profili', {})
+    vecchio = profili.get('S.P. Value')
+    if vecchio and 'S.P. Value (old)' not in profili and vecchio != SP_VALUE_DEFAULT:
+        profili['S.P. Value (old)'] = dict(vecchio)
+    profili['S.P. Value'] = dict(SP_VALUE_DEFAULT)
+    dati['sp_versione'] = SP_VERSIONE_CORRENTE
+    return True
+
 def carica_profili_expected_da_disco():
-    default = {'profili': {'S.P. Value': dict(SP_VALUE_DEFAULT)}, 'attivo': 'S.P. Value'}
+    default = {'profili': {'S.P. Value': dict(SP_VALUE_DEFAULT)}, 'attivo': 'S.P. Value', 'sp_versione': SP_VERSIONE_CORRENTE}
     if _google_sheets_configurato():
         try:
             worksheet = _ottieni_worksheet_expected()
@@ -8937,6 +9192,8 @@ def carica_profili_expected_da_disco():
             dati = json.loads(valori[1][0])
             if 'S.P. Value' not in dati.get('profili', {}):
                 dati['profili']['S.P. Value'] = dict(SP_VALUE_DEFAULT)
+            if _migra_sp_value_v7(dati):
+                salva_profili_expected_su_disco(dati)
             return dati
         except Exception as e:
             st.sidebar.error(f"⚠️ Could not load Expected Values profiles from Google Sheets: {e}")
@@ -8949,6 +9206,8 @@ def carica_profili_expected_da_disco():
                 dati = pickle.load(f)
             if 'S.P. Value' not in dati.get('profili', {}):
                 dati['profili']['S.P. Value'] = dict(SP_VALUE_DEFAULT)
+            if _migra_sp_value_v7(dati):
+                salva_profili_expected_su_disco(dati)
             return dati
         except Exception:
             return default
@@ -9894,6 +10153,18 @@ def genera_pdf_universal_stats(titolo_report, sezioni):
                 Paragraph(f"Shots: {int(_t_pm)}  |  Goals: {int(_g_pm)}  |  Goal %: {_p_pm:.1f}%", stili['Normal']),
                 Spacer(1, 0.2 * cm), _blocco_pm
             ]))
+            elementi.append(_separatore())
+
+        elif sezione['tipo'] == 'xg_tabelle':
+            elementi.append(Paragraph(sezione['titolo'], sezione_stile))
+            elementi.append(Paragraph("<i>Experimental model by Sergio Palazzi (v7). Values between 0 and 1: 0.34 = 34 goals expected "
+                                      "out of 100 such shots. 'Goals prevented' = expected goals minus real goals "
+                                      "(positive = better than average).</i>", stili['Normal']))
+            elementi.append(Spacer(1, 0.2 * cm))
+            for etichetta_xg, df_xg_pdf in sezione['tabelle']:
+                elementi.append(KeepTogether([Paragraph(etichetta_xg, stili['Heading4']),
+                                              _df_to_reportlab_table(df_xg_pdf, font_size=8)]))
+                elementi.append(Spacer(1, 0.25 * cm))
             elementi.append(_separatore())
 
         elif sezione['tipo'] == 'figure':
@@ -12473,7 +12744,8 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
         st.markdown("---")
         st.subheader("🎯 Expected Values (S.P. Value)")
         st.caption("'S.P. Value' is the baseline reference — Sergio Palazzi's video-analysis "
-                   "work — and it always stays available, no matter which profile you switch to "
+                   "work, updated on 29 Dec 2026 to his new model v7 (pre-shot xG); the previous values stay available as "
+                   "'S.P. Value (old)' — and it always stays available, no matter which profile you switch to "
                    "below. You can also compute Expected Save % / Expected Goal % straight from "
                    "the data stored in this app: from everything ('GPIA general data'), from a "
                    "specific championship, a date range, or an ad-hoc group of matches.")
@@ -12502,8 +12774,8 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
             for i, zona in enumerate(SP_VALUE_DEFAULT.keys()):
                 with colonne_sp[i % 3]:
                     nuovi_valori_sp[zona] = st.number_input(
-                        zona, min_value=0, max_value=100,
-                        value=int(round(valori_sp_attuali.get(zona, SP_VALUE_DEFAULT[zona]))),
+                        zona, min_value=0.0, max_value=100.0, step=0.1, format="%.1f",
+                        value=float(valori_sp_attuali.get(zona, SP_VALUE_DEFAULT[zona])),
                         key=f"sp_val_{zona}"
                     )
             if st.button("💾 Save S.P. Value changes"):
@@ -12915,7 +13187,7 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
             # S.P. Value viene sempre mantenuto: azzero solo i profili CALCOLATI dai dati.
             st.session_state['profili_expected_stato'] = {
                 'profili': {'S.P. Value': st.session_state['profili_expected_stato']['profili'].get('S.P. Value', dict(SP_VALUE_DEFAULT))},
-                'attivo': 'S.P. Value'
+                'attivo': 'S.P. Value', 'sp_versione': SP_VERSIONE_CORRENTE
             }
             salva_profili_expected_su_disco(st.session_state['profili_expected_stato'])
             for _file_da_rimuovere in (SEASON_FILE, SHOOTER_SEASON_FILE, SHOOTER_NOTES_FILE, TIRO_PORTIERE_FILE,
@@ -13225,6 +13497,7 @@ with tab2:
                         st.caption(f"Excluding Empty Goals — Save %: {pct_gk_no_eg_h:.1f}% · Efficiency %: {eff_gk_no_eg_h:.1f}%")
 
                     info_dettaglio_gk = calcola_dettaglio_portiere(df_gk)
+                    mostra_riga_xg(info_dettaglio_gk.get('xg_riga'))
                     st.markdown("**Statistics by specific micro-zone** (e.g. 6m1, lw2, 9m2.5 ...)")
                     st.dataframe(applica_colori_expected(info_dettaglio_gk['tabella_settore']), use_container_width=True, hide_index=True)
 
@@ -13898,6 +14171,7 @@ with tab3:
                 if round(info_sq['pct'], 1) != round(info_sq['pct_no_eg'], 1) or round(info_sq['eff'], 1) != round(info_sq['eff_no_eg'], 1):
                     st.caption(f"Excluding Empty Goals — Save %: {info_sq['pct_no_eg']:.1f}% · Efficiency %: {info_sq['eff_no_eg']:.1f}%")
 
+                mostra_riga_xg(info_sq.get('xg_riga'))
                 st.markdown("**Statistics by specific micro-zone (whole team)**")
                 st.dataframe(applica_colori_expected(info_sq['tabella_settore']), use_container_width=True, hide_index=True)
                 st.markdown("**Statistics by macro-zone (whole team)** (LW, RW, 7m, FB, Zone 1...3)")
@@ -13983,6 +14257,7 @@ with tab3:
                     if round(info['pct'], 1) != round(info['pct_no_eg'], 1) or round(info['eff'], 1) != round(info['eff_no_eg'], 1):
                         st.caption(f"Excluding Empty Goals — Save %: {info['pct_no_eg']:.1f}% · Efficiency %: {info['eff_no_eg']:.1f}%")
 
+                    mostra_riga_xg(info.get('xg_riga'))
                     st.markdown("**Statistics by specific micro-zone**")
                     st.dataframe(applica_colori_expected(info['tabella_settore']), use_container_width=True, hide_index=True)
 
@@ -16353,6 +16628,83 @@ with tab7:
                                 _salvate_um.pop(_i_um)
                                 st.rerun()
 
+        # ============================================================
+        # v130: MODELLO xG pre-shot / post-shot (Sergio Palazzi v7) — SPERIMENTALE, uso interno.
+        # Non entra nei PDF. Stessi filtri della Universal Stats.
+        # ============================================================
+        st.markdown("---")
+        st.subheader("🧪 xG model — pre-shot and post-shot (experimental, internal use)")
+        st.caption("Pre-shot xG: chance of a goal from the shooting position alone (misses count as non-goals). "
+                   "Post-shot xG: position + goal sector (T1-T9); a miss without a sector counts 0. Values go from 0 to 1: 0.34 means "
+                   "34 goals expected out of 100 such shots. The post-shot part is still based on few shots per cell, "
+                   "so read single games with caution. Not included in the PDF.")
+        if st.session_state.get('xg_mostra', True):
+            _tab_xg = _xg_tabella_attiva()
+            st.caption(f"Table in use: **{_tab_xg['etichetta']}**")
+            with st.expander("📥 Update the xG table (Excel file from Sergio)"):
+                _up_xg = st.file_uploader("Excel with columns Posizione, Zona_Porta, Pre_xG…, Post_xG…", type=['xlsx'], key="xg_upload_file")
+                _cx1, _cx2 = st.columns(2)
+                with _cx1:
+                    if _up_xg is not None and st.button("✅ Use this table", key="xg_usa_tabella"):
+                        try:
+                            st.session_state['xg_tabella'] = leggi_tabella_xg_da_excel(_up_xg, getattr(_up_xg, 'name', ''))
+                            st.success("Table loaded (valid until you close or reload the page).")
+                            st.rerun()
+                        except Exception as _e_xg:
+                            st.error(f"Could not read the file: {_e_xg}")
+                with _cx2:
+                    if st.session_state.get('xg_tabella') and st.button("↺ Back to the built-in table", key="xg_reset_tabella"):
+                        st.session_state.pop('xg_tabella', None)
+                        st.rerun()
+                st.caption("A table loaded here lasts only for the current session; to make it permanent it has to be built into the app.")
+
+            _df_xg = costruisci_df_xg_base(partite_filtrate_us, partite_tir_solo_tiratori_us)
+            if _df_xg.empty or 'TIRO_CLEAN' not in _df_xg.columns:
+                st.info("No shots available in this selection.")
+            else:
+                _miss0_xg = st.checkbox("Count every miss as 0 expected goals (only shots on target can be goals)", value=False, key="xg_miss_zero",
+                                        help="Off = Sergio's method: a miss tagged with a goal sector (post, crossbar, wide) uses the value of that sector; "
+                                             "a miss without a sector counts 0. On = every miss counts 0.")
+                _df_xg = aggiungi_colonne_xg(_df_xg, miss_a_zero=_miss0_xg)
+                _n_tot_xg = len(_df_xg)
+                _n_ok_xg = int(_df_xg['XG_POST'].notna().sum())
+                st.caption(f"Shots with a complete xG value: {_n_ok_xg} of {_n_tot_xg} "
+                           f"({_n_ok_xg / _n_tot_xg * 100:.0f}%); the others have no position or no goal sector and are left out.")
+                _vista_xg = st.radio("View", ["Goalkeepers", "Shooters", "Shot by shot", "Look-up table"], horizontal=True, key="xg_vista")
+                if _vista_xg in ("Goalkeepers", "Shooters"):
+                    _min_xg = st.number_input("Minimum shots", min_value=1, max_value=500, value=30, step=5, key="xg_min_tiri")
+                    _is_gk_xg = _vista_xg == "Goalkeepers"
+                    _t_xg = tabella_xg_per_giocatore(_df_xg, 'PORTIERE_ID' if _is_gk_xg else 'TIRATORE_ID',
+                                                     'portiere' if _is_gk_xg else 'tiratore')
+                    if not _t_xg.empty:
+                        _t_xg = _t_xg[_t_xg['Shots'] >= _min_xg]
+                    if _t_xg.empty:
+                        st.info("No one reaches the minimum number of shots in this selection.")
+                    else:
+                        _nome_diff = 'Goals prevented' if _is_gk_xg else 'Goals above xG'
+                        st.caption(("Goals prevented = expected goals − real goals: positive means the goalkeeper did better than the average one. "
+                                    if _is_gk_xg else
+                                    "Goals above xG = real goals − expected goals: positive means the shooter scored more than expected. ")
+                                   + "'vs pre' compares with the shooting positions only, 'vs post' also with where the shots went.")
+                        _fmt_xg = {'xG pre (sum)': '{:.1f}', 'xG post (sum)': '{:.1f}', 'xG post / shot': '{:.2f}',
+                                   _nome_diff + ' vs pre': '{:+.1f}', _nome_diff + ' vs post': '{:+.1f}'}
+                        st.dataframe(_t_xg.style.format(_fmt_xg), use_container_width=True, hide_index=True, key="xg_tab_giocatori")
+                elif _vista_xg == "Shot by shot":
+                    _cols_xg = [c for c in ['Match', 'PORTIERE_ID', 'TIRATORE_ID', 'TIRO_CLEAN', 'GOAL_SECTOR_CLEAN', 'RESULT_CLEAN', 'XG_PRE', 'XG_POST'] if c in _df_xg.columns]
+                    _t_shot = _df_xg[_cols_xg].rename(columns={'PORTIERE_ID': 'Goalkeeper', 'TIRATORE_ID': 'Shooter', 'TIRO_CLEAN': 'Position',
+                                                               'GOAL_SECTOR_CLEAN': 'Goal sector', 'RESULT_CLEAN': 'Result',
+                                                               'XG_PRE': 'xG pre', 'XG_POST': 'xG post'})
+                    st.dataframe(_t_shot.style.format({'xG pre': '{:.2f}', 'xG post': '{:.2f}'}, na_rep='—'),
+                                 use_container_width=True, hide_index=True, key="xg_tab_tiri")
+                else:
+                    _pos_xg = st.selectbox("Shooting position", list(_tab_xg['post'].keys()), index=list(_tab_xg['post'].keys()).index('9m2') if '9m2' in _tab_xg['post'] else 0, key="xg_lookup_pos")
+                    st.markdown(f"**Pre-shot xG of {_pos_xg}: {_tab_xg['pre'].get(_pos_xg, float('nan')):.2f}**")
+                    _griglia_xg = [[f"{t}  ·  {_tab_xg['post'][_pos_xg][int(t[1]) - 1]:.2f}" for t in riga_t] for riga_t in ORDINE_PORTA]
+                    st.dataframe(pd.DataFrame(_griglia_xg, columns=['', ' ', '  ']), use_container_width=True, hide_index=True, key="xg_lookup_griglia")
+                    st.caption("Post-shot xG for each goal sector, laid out like the goal (T1-T3 top row, T7-T9 bottom row).")
+        else:
+            st.caption("The xG model is hidden: switch it on from the sidebar (🧪 xG model).")
+
         # v113: le partite si vincono con la % di parata? Confronto tra le partite vinte dalla squadra col team portieri
         # migliore e quelle vinte dalla squadra col team portieri peggiore (stessi filtri sopra).
         st.markdown("---")
@@ -16794,6 +17146,25 @@ with tab7:
         if includi_pdf_gk_rank:
             sezioni_pdf_us.append({'tipo': 'ranking', 'titolo': 'Goalkeeper Rankings', 'df_generale': gen_gk_us, 'sotto_tabelle': sotto_gk_us})
         sezioni_pdf_us.extend(sezioni_pdf_gk_method)
+        if st.session_state.get('xg_nei_pdf', False):
+            _dfx_pdf = costruisci_df_xg_base(partite_filtrate_us, partite_tir_solo_tiratori_us)
+            if not _dfx_pdf.empty and 'TIRO_CLEAN' in _dfx_pdf.columns:
+                _dfx_pdf = aggiungi_colonne_xg(_dfx_pdf, miss_a_zero=bool(st.session_state.get('xg_miss_zero', False)))
+                _tab_xg_pdf = []
+                for _etich_x, _col_x, _ruolo_x in (("Goalkeepers (xG model, experimental)", 'PORTIERE_ID', 'portiere'),
+                                                   ("Shooters (xG model, experimental)", 'TIRATORE_ID', 'tiratore')):
+                    _t_x = tabella_xg_per_giocatore(_dfx_pdf, _col_x, _ruolo_x)
+                    if not _t_x.empty:
+                        _t_x = _t_x[_t_x['Shots'] >= 30].head(25)
+                    if not _t_x.empty:
+                        for _c_x in ['xG pre (sum)', 'xG post (sum)']:
+                            _t_x[_c_x] = _t_x[_c_x].map(lambda v: f"{v:.1f}")
+                        for _c_x in [c for c in _t_x.columns if c.startswith(('Goals prevented', 'Goals above xG'))]:
+                            _t_x[_c_x] = _t_x[_c_x].map(lambda v: f"{v:+.1f}")
+                        _t_x['xG post / shot'] = _t_x['xG post / shot'].map(lambda v: f"{v:.2f}")
+                        _tab_xg_pdf.append((_etich_x + " — at least 30 shots", _t_x))
+                if _tab_xg_pdf:
+                    sezioni_pdf_us.append({'tipo': 'xg_tabelle', 'titolo': 'xG model — pre-shot and post-shot', 'tabelle': _tab_xg_pdf})
         if includi_pdf_shooter_rank:
             sezioni_pdf_us.append({'tipo': 'ranking', 'titolo': 'Shooter Rankings', 'df_generale': gen_tir_us, 'sotto_tabelle': sotto_tir_us})
 
