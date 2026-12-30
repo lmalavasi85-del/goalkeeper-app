@@ -8465,7 +8465,7 @@ def _coord_plotly_punti(df, intero=False):
             righe.append(f"Outcome: {esito}")
             _tempo = r.get('tempo') if isinstance(r.get('tempo'), str) and r.get('tempo') else None
             if _tempo or r.get('minuto'):
-                righe.append(f"Time: {_tempo or str(r['minuto']) + chr(39)}" + (f" · score {r['punteggio']}" if r.get('punteggio') else ''))
+                righe.append(f"Time: {_tempo or str(r['minuto']) + chr(39)}" + (f" · score after the shot {r['punteggio']}" if r.get('punteggio') else ''))
             righe.append(f"Position: x {float(r['x']):.1f} m · y {float(r['y']):+.1f} m")
             testi.append("<br>".join(righe))
         fig.add_trace(go.Scatter(
