@@ -8120,7 +8120,7 @@ def leggi_progetto_vc(contenuto, nome_file=''):
         riga = {
             'tag_id': tag_id, 'start_ms': int(start) if start.isdigit() else None,
             'end_ms': int(end) if end.isdigit() else None,
-            'minuto': minuto, 'punteggio': punteggio,
+            'minuto': minuto, 'tempo': (_tl.split(' - ')[0].strip() if _tl else ''), 'punteggio': punteggio,
             'tiratore': _etichetta(altri[0]) if altri else '',
             'squadra_tiratore': altri[0]['squadra'] if altri else '',
             'portiere': _etichetta(portieri[0]) if portieri else '',
@@ -8214,7 +8214,7 @@ def df_coordinate_da_db(db_coord):
             r['data'] = rec.get('data', '')
             r['partita_chiave'] = chiave
             righe.append(r)
-    colonne = ['partita', 'data', 'partita_chiave', 'tag_id', 'minuto', 'punteggio', 'tiratore', 'squadra_tiratore',
+    colonne = ['partita', 'data', 'partita_chiave', 'tag_id', 'minuto', 'tempo', 'punteggio', 'tiratore', 'squadra_tiratore',
                'portiere', 'squadra_portiere', 'esito', 'porta_vuota', 'microsettore', 'settore_porta',
                'settore_lancio', 'tipo_tiro', 'traiettoria', 'tiro_speciale', 'x', 'y', 'dist', 'ang_asse',
                'apertura', 'cella_x', 'cella_y', 'start_ms', 'end_ms']
@@ -8463,8 +8463,9 @@ def _coord_plotly_punti(df, intero=False):
                 if r.get('portiere'):
                     righe.append(f"Goalkeeper: {r['portiere']}")
             righe.append(f"Outcome: {esito}")
-            if r.get('minuto'):
-                righe.append(f"Minute: {r['minuto']}" + (f" · score {r['punteggio']}" if r.get('punteggio') else ''))
+            _tempo = r.get('tempo') if isinstance(r.get('tempo'), str) and r.get('tempo') else None
+            if _tempo or r.get('minuto'):
+                righe.append(f"Time: {_tempo or str(r['minuto']) + chr(39)}" + (f" · score {r['punteggio']}" if r.get('punteggio') else ''))
             righe.append(f"Position: x {float(r['x']):.1f} m · y {float(r['y']):+.1f} m")
             testi.append("<br>".join(righe))
         fig.add_trace(go.Scatter(
