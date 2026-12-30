@@ -8475,7 +8475,7 @@ def _coord_plotly_punti(df, intero=False):
                      title_text='left  ←  y (m)  →  right', constrain='domain')
     fig.update_yaxes(range=[lunghezza + 0.3, -0.9], zeroline=False, showgrid=False, scaleanchor='x', scaleratio=1,
                      tickvals=[0, 6, 9, 15] if not intero else [0, 10, 20, 30, 40], title_text='x: distance from the goal line (m)')
-    fig.update_layout(height=560 if not intero else 900, margin=dict(l=50, r=10, t=10, b=50), plot_bgcolor='white',
+    fig.update_layout(height=780 if not intero else 1000, margin=dict(l=50, r=10, t=10, b=50), plot_bgcolor='white',
                       legend=dict(orientation='h', yanchor='top', y=-0.12, xanchor='center', x=0.5), hoverlabel=dict(align='left'))
     return fig
 
@@ -8581,13 +8581,13 @@ def sezione_mappa_coordinate_partita(nome, data, prefisso, titolo_partita=''):
     if len(d_n):
         if vista == "Shot points":
             st.caption("Move the mouse over a dot to see shooter, shot type (micro-sector), goal sector, goalkeeper and outcome.")
-            col_m, _ = st.columns([2, 1])
+            col_m, _ = st.columns([5, 1])
             with col_m:
                 st.plotly_chart(_coord_plotly_punti(d_n), use_container_width=True, key=f"{prefisso}_plotly_punti")
         else:
             cella = st.selectbox("Cell size (m)", [1, 2], index=0, key=f"{prefisso}_cella")
             fig = _coord_figura_celle(d_n, cella=cella, modo='count' if vista == "Cells: number of shots" else 'pct', minimo=1)
-            col_m, _ = st.columns([2, 1])
+            col_m, _ = st.columns([5, 1])
             with col_m:
                 st.pyplot(fig, use_container_width=True)
             plt.close(fig)
@@ -8595,7 +8595,7 @@ def sezione_mappa_coordinate_partita(nome, data, prefisso, titolo_partita=''):
             st.caption("With a single match the cells hold very few shots: read the percentages with caution.")
     if len(d_e):
         st.markdown("**Empty goal shots (full court)**")
-        col_e, _ = st.columns([1, 2])
+        col_e, _ = st.columns([3, 2])
         with col_e:
             st.plotly_chart(_coord_plotly_punti(d_e, intero=True), use_container_width=True, key=f"{prefisso}_plotly_eg")
     inc = st.checkbox("Include the shot-location map in the PDF", value=True, key=f"{prefisso}_inc_pdf")
