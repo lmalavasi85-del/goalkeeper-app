@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -7920,6 +7920,591 @@ def aggiorna_singolo_link_youtube(chiave_partita, nuovo_link, link_dict_completo
         st.sidebar.error(f"⚠️ Could not update this match's YouTube link on Google Sheets: {e}")
 
 # ============================================================
+# COORDINATE DEI TIRI (v136) — punto di rilascio esatto della palla, letto dai progetti .vc
+# taggati con VAT. VAT scrive i punti in un commento XML in fondo al progetto:
+#   <!--tagassist:punti {"id tag":[x,y], ..., "t":{"inizio|fine":[x,y]}}-->
+# Sistema di coordinate (NON va mai cambiato, altrimenti i dati vecchi non si confrontano più):
+#   x = distanza dalla linea di porta della porta verso cui si tira (metri, 0-40)
+#   y = scostamento laterale dal centro porta (metri, destra del tiratore positiva)
+# Ogni progetto importato sostituisce quello già presente con lo stesso nome e la stessa data:
+# niente doppioni. Il dato grezzo (x, y) si salva sempre; distanza, angolo e cella si ricalcolano.
+# ============================================================
+COORDINATE_TIRI_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "shot_coordinates.pkl")
+COORD_SISTEMA_TESTO = ("x = distance from the goal line of the goal being shot at (metres, 0 to 40); "
+                       "y = lateral offset from the goal centre (metres, the shooter's right is positive).")
+COORD_COLORI_ESITO = {'goal': '#d64545', 'save': '#2e9e5b', 'miss': '#e0b100'}
+
+
+def _coord_valida(p):
+    try:
+        return isinstance(p, (list, tuple)) and len(p) >= 2 and math.isfinite(float(p[0])) and math.isfinite(float(p[1]))
+    except Exception:
+        return False
+
+
+def geometria_punto_tiro(x, y):
+    """Da (x, y) in metri ricava: distanza dal centro porta, angolo dall'asse della porta
+    (0° = davanti alla porta, 90° = sulla linea di porta), apertura della porta vista dal punto
+    (angolo tra i due pali, pali a ±1,5 m) e la cella da 1 m (cella_x, cella_y)."""
+    x = float(x)
+    y = float(y)
+    dist = math.hypot(x, y)
+    if x > 0:
+        ang_asse = math.degrees(math.atan2(abs(y), x))
+        apertura = abs(math.degrees(math.atan2(y + 1.5, x) - math.atan2(y - 1.5, x)))
+    else:
+        ang_asse, apertura = 90.0, None
+    return {'dist': round(dist, 2), 'ang_asse': round(ang_asse, 1),
+            'apertura': (round(apertura, 1) if apertura is not None else None),
+            'cella_x': int(math.floor(x)), 'cella_y': int(math.floor(y))}
+
+
+def leggi_progetto_vc(contenuto, nome_file=''):
+    """Legge un progetto VideoCoach (.vc, XML) e ne ricava i tiri con le coordinate.
+    'contenuto' = bytes (o testo) del file. Restituisce un dict: nome/data/squadre della partita,
+    conteggi e 'tiri' (SOLO i tiri con un punto). Se il file non ha coordinate, 'tiri' è vuoto."""
+    import xml.etree.ElementTree as ET
+    if isinstance(contenuto, str):
+        dati_bytes = contenuto.encode('utf-8')
+    else:
+        dati_bytes = bytes(contenuto)
+    testo = dati_bytes.decode('utf-8', errors='replace')
+
+    # I commenti XML non passano dal parser: il commento dei punti si legge dal testo grezzo.
+    punti = {}
+    m_punti = re.search(r'<!--tagassist:punti ([\s\S]*?)-->', testo)
+    if m_punti:
+        try:
+            punti = json.loads(m_punti.group(1).replace('&#45;', '-'))
+        except Exception:
+            punti = {}
+    if not isinstance(punti, dict):
+        punti = {}
+    mappa_t = punti.get('t') if isinstance(punti.get('t'), dict) else None
+
+    radice = ET.fromstring(dati_bytes)
+
+    cat = {}
+    for mc in radice.iter('svatMainCategory'):
+        nome_mc = (mc.get('name') or '').strip()
+        for sc in mc.iter('svatSubCategory'):
+            cat[sc.get('id')] = (nome_mc, (sc.get('name') or '').strip())
+
+    squadre, giocatori = {}, {}
+    for t in radice.iter('svatTeam'):
+        squadre[t.get('id')] = (t.get('name') or '').strip()
+        for p in t.iter('svatTeamPlayer'):
+            nome = ' '.join(x for x in [(p.get('name') or '').strip(), (p.get('surname') or '').strip()] if x)
+            giocatori[p.get('id')] = {'squadra': (t.get('name') or '').strip(),
+                                      'numero': (p.get('trikotnumber') or '').strip(),
+                                      'nome': nome,
+                                      'portiere': (p.get('pos') or '').strip().upper() == 'G'}
+
+    def _etichetta(g):
+        return f"#{g['numero']} - {g['nome']}" if g['numero'] else g['nome']
+
+    nome_progetto = (radice.get('name') or '').strip()
+    home = guest = ''
+    nodo_h = radice.find('.//svatHomeTeam')
+    nodo_g = radice.find('.//svatGuestTeam')
+    if nodo_h is not None:
+        home = squadre.get(nodo_h.get('id'), '')
+    if nodo_g is not None:
+        guest = squadre.get(nodo_g.get('id'), '')
+    nodo_data = radice.find('.//svatGameTime')
+    data_xml = (nodo_data.get('date') or '').strip() if nodo_data is not None else ''
+    nodo_ris = radice.find('.//svatResult')
+    risultato = (nodo_ris.get('result') or '').strip() if nodo_ris is not None else ''
+
+    base_nome = nome_progetto or os.path.splitext(os.path.basename(str(nome_file)))[0]
+    nome_partita, data_partita = estrai_nome_e_data_da_nome_file(base_nome + '.vc')
+    if not nome_partita:
+        nome_partita = f"{home}-{guest}" if home and guest else (base_nome or 'Unknown match')
+    data_txt = str(data_partita) if data_partita else data_xml
+    chiave = f"{nome_partita}|{data_txt}"
+
+    tiri = []
+    n_tag = n_tiri = n_eg = 0
+    elenco_tag = list(radice.iter('svatTagElement'))
+    elenco_tag.sort(key=lambda t: int(t.get('startTime') or 0))
+    for tg in elenco_tag:
+        n_tag += 1
+        tag_id = (tg.get('id') or '').strip()
+        start = (tg.get('startTime') or '').strip()
+        end = (tg.get('endTime') or '').strip()
+        esito = None
+        per_cat = {}
+        giocatori_tag = []
+        for sc in tg.iter('svatCategory'):
+            cid = sc.get('id')
+            if cid in giocatori:
+                giocatori_tag.append(giocatori[cid])
+            elif cid in cat:
+                nome_mc, nome_sub = cat[cid]
+                per_cat.setdefault(nome_mc.lower(), []).append(nome_sub)
+        for v in per_cat.get('result', []):
+            if v.lower() in ('goal', 'save', 'miss'):
+                esito = v.lower()
+                break
+        if esito is None:
+            continue  # non è un tiro
+        n_tiri += 1
+
+        throw = per_cat.get('throw sector', [])
+        porta_vuota = any(v.lower() == 'empty goal' for v in throw) or ('empty goal' in per_cat)
+        if porta_vuota:
+            n_eg += 1
+
+        p = None
+        if mappa_t is not None:
+            p = mappa_t.get(f"{start}|{end}")
+        if not _coord_valida(p):
+            p = punti.get(tag_id)
+        if not _coord_valida(p):
+            continue
+        x, y = round(float(p[0]), 2), round(float(p[1]), 2)
+
+        portieri = [g for g in giocatori_tag if g['portiere']]
+        altri = [g for g in giocatori_tag if not g['portiere']]
+        timeline = tg.get('notes') or ''
+        minuto, _tl, _scarto, punteggio = analizza_timeline(timeline)
+
+        riga = {
+            'tag_id': tag_id, 'start_ms': int(start) if start.isdigit() else None,
+            'end_ms': int(end) if end.isdigit() else None,
+            'minuto': minuto, 'punteggio': punteggio,
+            'tiratore': _etichetta(altri[0]) if altri else '',
+            'squadra_tiratore': altri[0]['squadra'] if altri else '',
+            'portiere': _etichetta(portieri[0]) if portieri else '',
+            'squadra_portiere': portieri[0]['squadra'] if portieri else '',
+            'esito': esito,
+            'porta_vuota': bool(porta_vuota),
+            'microsettore': ('' if porta_vuota else ' / '.join(v.lower() for v in per_cat.get('tiro', []))),
+            'settore_porta': ('' if porta_vuota else ' / '.join(per_cat.get('goal sector', []))),
+            'settore_lancio': ' / '.join(throw),
+            'tipo_tiro': ' / '.join(per_cat.get('tipologia di tiro', [])),
+            'traiettoria': ' / '.join(per_cat.get('traiettoria del tiratore', [])),
+            'tiro_speciale': ' / '.join(per_cat.get('tiro 7m/passivo/rim. vel./2a fase', [])),
+            'x': x, 'y': y,
+        }
+        riga.update(geometria_punto_tiro(x, y))
+        tiri.append(riga)
+
+    return {'chiave': chiave, 'nome': nome_partita, 'data': data_txt, 'home': home, 'guest': guest,
+            'risultato': risultato, 'file': os.path.basename(str(nome_file)),
+            'n_tag': n_tag, 'n_tiri': n_tiri, 'n_con_punto': len(tiri), 'n_eg': n_eg,
+            'ha_commento_punti': bool(m_punti), 'tiri': tiri}
+
+
+def df_coordinate_da_db(db_coord):
+    """Tutti i tiri con coordinate di tutte le partite, in un unico DataFrame."""
+    righe = []
+    for chiave, rec in (db_coord or {}).items():
+        for t in rec.get('tiri', []):
+            r = dict(t)
+            r['partita'] = rec.get('nome', '')
+            r['data'] = rec.get('data', '')
+            r['partita_chiave'] = chiave
+            righe.append(r)
+    colonne = ['partita', 'data', 'partita_chiave', 'tag_id', 'minuto', 'punteggio', 'tiratore', 'squadra_tiratore',
+               'portiere', 'squadra_portiere', 'esito', 'porta_vuota', 'microsettore', 'settore_porta',
+               'settore_lancio', 'tipo_tiro', 'traiettoria', 'tiro_speciale', 'x', 'y', 'dist', 'ang_asse',
+               'apertura', 'cella_x', 'cella_y', 'start_ms', 'end_ms']
+    if not righe:
+        return pd.DataFrame(columns=colonne)
+    df = pd.DataFrame(righe)
+    for c in colonne:
+        if c not in df.columns:
+            df[c] = None
+    df['porta_vuota'] = df['porta_vuota'].fillna(False).astype(bool)
+    return df[colonne]
+
+
+# ---------- salvataggio (stesso schema di sicurezza dei link YouTube: copia locale + Google Sheets) ----------
+def _coord_codifica(record):
+    import zlib
+    grezzo = json.dumps(record, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+    return base64.b64encode(zlib.compress(grezzo, 9)).decode('ascii')
+
+
+def _coord_decodifica(testo):
+    import zlib
+    return json.loads(zlib.decompress(base64.b64decode(testo)).decode('utf-8'))
+
+
+@st.cache_resource
+def _ottieni_worksheet_coordinate_tiri():
+    import gspread
+    from google.oauth2.service_account import Credentials
+    credenziali = Credentials.from_service_account_info(dict(st.secrets['gcp_service_account']), scopes=GOOGLE_SHEETS_SCOPES)
+    client = gspread.authorize(credenziali)
+    foglio = client.open_by_key(st.secrets['season_sheet_id'])
+    try:
+        worksheet = foglio.worksheet('ShotCoordinates')
+    except Exception:
+        worksheet = foglio.add_worksheet(title='ShotCoordinates', rows=500, cols=2)
+        worksheet.append_row(['partita_chiave', 'dati'])
+    return _WorksheetConRetry(worksheet)
+
+
+def carica_coordinate_tiri_da_disco():
+    if _google_sheets_configurato():
+        try:
+            worksheet = _ottieni_worksheet_coordinate_tiri()
+            valori = worksheet.get_all_values()
+            if len(valori) <= 1:
+                if os.path.exists(COORDINATE_TIRI_FILE):
+                    try:
+                        with open(COORDINATE_TIRI_FILE, 'rb') as f:
+                            backup = pickle.load(f)
+                        if backup:
+                            st.sidebar.error(
+                                "⚠️ Google Sheets shot coordinates look EMPTY, but a local backup was found — "
+                                "using the backup instead. Please check Google Sheets' Version History "
+                                "on the 'ShotCoordinates' tab to confirm and restore it there too."
+                            )
+                            return backup
+                    except Exception:
+                        pass
+                return {}
+            risultato = {}
+            for r in valori[1:]:
+                if r and r[0] and len(r) > 1 and r[1]:
+                    try:
+                        risultato[r[0]] = _coord_decodifica(r[1])
+                    except Exception:
+                        continue
+            return risultato
+        except Exception:
+            pass
+    if os.path.exists(COORDINATE_TIRI_FILE):
+        try:
+            with open(COORDINATE_TIRI_FILE, 'rb') as f:
+                return pickle.load(f)
+        except Exception:
+            return {}
+    return {}
+
+
+def salva_coordinate_tiri_su_disco(db_coord, permetti_svuotamento=False):
+    """Salvataggio completo (clear + riscrittura). Per aggiungere/togliere una sola partita
+    usare aggiorna_coordinate_partita, che tocca una sola riga."""
+    try:
+        with open(COORDINATE_TIRI_FILE, 'wb') as _f_backup:
+            pickle.dump(db_coord, _f_backup)
+    except Exception:
+        pass
+    if _google_sheets_configurato():
+        try:
+            worksheet = _ottieni_worksheet_coordinate_tiri()
+            righe = [[k, _coord_codifica(v)] for k, v in db_coord.items()]
+            for riga in righe:
+                if len(riga[1]) > 49000:
+                    raise ValueError(f"A match exceeds Google Sheets' cell limit ({len(riga[1])} chars) — aborting before touching the sheet.")
+            _blocca_se_svuotamento_sospetto(worksheet, db_coord, permetti_svuotamento, "match(es) of shot coordinates")
+            worksheet.clear()
+            worksheet.append_row(['partita_chiave', 'dati'])
+            if righe:
+                worksheet.append_rows(righe)
+            return
+        except Exception as e:
+            st.sidebar.error(f"⚠️ Could not save shot coordinates to Google Sheets: {e}")
+            if not db_coord:
+                return
+    with open(COORDINATE_TIRI_FILE, 'wb') as f:
+        pickle.dump(db_coord, f)
+
+
+def aggiorna_coordinate_partita(chiave, record, db_coord):
+    """Aggiunge o sostituisce UNA partita (record) oppure la toglie (record=None). Aggiorna il dict
+    in memoria, la copia locale e, se configurato, solo la riga di quella partita su Google Sheets."""
+    if record is None:
+        db_coord.pop(chiave, None)
+    else:
+        db_coord[chiave] = record
+    try:
+        with open(COORDINATE_TIRI_FILE, 'wb') as _f_backup:
+            pickle.dump(db_coord, _f_backup)
+    except Exception:
+        pass
+    if not _google_sheets_configurato():
+        return
+    try:
+        worksheet = _ottieni_worksheet_coordinate_tiri()
+        colonna_chiavi = worksheet.col_values(1)
+        indici_riga = [i + 1 for i, k in enumerate(colonna_chiavi) if k == chiave]
+        if len(indici_riga) > 1:
+            salva_coordinate_tiri_su_disco(db_coord, permetti_svuotamento=(record is None and not db_coord))
+            return
+        if record is not None:
+            codificato = _coord_codifica(record)
+            if len(codificato) > 49000:
+                raise ValueError(f"This match is too large for one Google Sheets cell ({len(codificato)} chars).")
+            if indici_riga:
+                worksheet.update(f"A{indici_riga[0]}:B{indici_riga[0]}", [[chiave, codificato]])
+            else:
+                worksheet.append_row([chiave, codificato])
+        elif indici_riga:
+            worksheet.delete_rows(indici_riga[0])
+    except Exception as e:
+        st.sidebar.error(f"⚠️ Could not update this match's shot coordinates on Google Sheets: {e}")
+
+
+# ---------- disegno del campo ----------
+def _coord_disegna_campo(ax, intero=False):
+    """Campo con la porta in alto. Orizzontale = y (destra del tiratore positiva), verticale = x
+    (distanza dalla linea di porta). intero=True disegna i 40 m con le due aree."""
+    lunghezza = 40.0 if intero else 16.8
+    col = '#2b3445'
+    ax.add_patch(plt.Rectangle((-10, 0), 20, lunghezza, facecolor='#eef2f8', edgecolor=col, linewidth=1.6, zorder=0))
+
+    def area(rovescia):
+        def X(v):
+            return 40.0 - v if rovescia else v
+        for raggio, stile, lw in ((6.0, '-', 1.6), (9.0, (0, (5, 4)), 1.3)):
+            t = np.linspace(0, math.pi / 2, 80)
+            for lato in (-1, 1):
+                yy = lato * (1.5 + raggio * np.sin(t))
+                xx = raggio * np.cos(t)
+                ok = np.abs(yy) <= 10.0
+                ax.plot(yy[ok], [X(v) for v in xx[ok]], color=col, linewidth=lw, linestyle=stile, zorder=4, alpha=0.6)
+            ax.plot([-1.5, 1.5], [X(raggio), X(raggio)], color=col, linewidth=lw, linestyle=stile, zorder=4, alpha=0.6)
+        ax.plot([-0.5, 0.5], [X(7), X(7)], color=col, linewidth=2.0, zorder=4, alpha=0.6)
+        ax.add_patch(plt.Rectangle((-1.5, X(0) - (0.45 if rovescia else 0)), 3, 0.45,
+                                   facecolor='#c9ced8' if rovescia else '#d9342b', edgecolor='none', zorder=2))
+    area(False)
+    if intero:
+        area(True)
+        ax.plot([-10, 10], [20, 20], color=col, linewidth=1.6, zorder=1)
+    ax.set_xlim(-10.6, 10.6)
+    ax.set_ylim(lunghezza + 0.3, -0.9)
+    ax.set_aspect('equal')
+    ax.set_xticks([-10, -5, 0, 5, 10])
+    ax.set_yticks([0, 6, 9, 15] if not intero else [0, 10, 20, 30, 40])
+    ax.tick_params(labelsize=7, length=2)
+    ax.set_xlabel('left   ←   y (m)   →   right', fontsize=7.5)
+    ax.set_ylabel('x: distance from the goal line (m)', fontsize=7.5)
+    for s in ax.spines.values():
+        s.set_visible(False)
+
+
+def _coord_legenda_esiti(fig):
+    from matplotlib.lines import Line2D
+    maniglie = [Line2D([0], [0], marker='o', linestyle='', markersize=7, markerfacecolor=c, markeredgecolor='white', label=n)
+                for n, c in COORD_COLORI_ESITO.items()]
+    fig.legend(handles=maniglie, loc='lower center', ncol=3, frameon=False, fontsize=8)
+
+
+def _coord_figura_punti(df, intero=False):
+    fig, ax = plt.subplots(figsize=(6.4, 6.6 if not intero else 11.0))
+    _coord_disegna_campo(ax, intero=intero)
+    for esito, colore in COORD_COLORI_ESITO.items():
+        d = df[df['esito'] == esito]
+        if len(d):
+            ax.scatter(d['y'].astype(float), d['x'].astype(float), s=34, c=colore, edgecolors='white', linewidths=0.8, zorder=5)
+    _coord_legenda_esiti(fig)
+    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    return fig
+
+
+def _coord_figura_celle(df, cella=1, modo='count', minimo=3):
+    """Mappa a celle (1 m o 2 m). modo='count' = numero di tiri; modo='pct' = % goal sulle celle con almeno 'minimo' tiri."""
+    fig, ax = plt.subplots(figsize=(6.8, 6.6))
+    _coord_disegna_campo(ax, intero=False)
+    if len(df):
+        d = df.copy()
+        d['cy'] = np.floor((d['y'].astype(float) + 10.0) / cella).astype(int)
+        d['cx'] = np.floor(d['x'].astype(float) / cella).astype(int)
+        g = d.groupby(['cx', 'cy']).agg(n=('esito', 'size'), goal=('esito', lambda s: int((s == 'goal').sum()))).reset_index()
+        cmap = plt.get_cmap('Blues' if modo == 'count' else 'RdYlGn')
+        vmax = max(int(g['n'].max()), 1)
+        for _, r in g.iterrows():
+            x0 = r['cx'] * cella
+            y0 = r['cy'] * cella - 10.0
+            if modo == 'count':
+                colore = cmap(0.15 + 0.85 * r['n'] / vmax)
+                testo = str(int(r['n']))
+            else:
+                if r['n'] >= minimo:
+                    pct = 100.0 * r['goal'] / r['n']
+                    colore = cmap(pct / 100.0)
+                    testo = f"{pct:.0f}"
+                else:
+                    colore, testo = '#d9dde5', ''
+            ax.add_patch(plt.Rectangle((y0, x0), cella, cella, facecolor=colore, edgecolor='white', linewidth=0.6, zorder=3, alpha=0.95))
+            if testo:
+                rgba = matplotlib.colors.to_rgba(colore)
+                luminosita = 0.299 * rgba[0] + 0.587 * rgba[1] + 0.114 * rgba[2]
+                ax.text(y0 + cella / 2, x0 + cella / 2, testo, ha='center', va='center', fontsize=6.5 if cella == 1 else 9,
+                        color='white' if luminosita < 0.45 else '#111', zorder=6)
+    fig.tight_layout()
+    return fig
+
+
+def _coord_tabella_fasce(df, colonna, bordi, etichette):
+    d = df.copy()
+    d['fascia'] = pd.cut(d[colonna].astype(float), bins=bordi, labels=etichette, right=False)
+    righe = []
+    for et in etichette:
+        s = d[d['fascia'] == et]
+        if len(s) == 0:
+            continue
+        g = int((s['esito'] == 'goal').sum())
+        sv = int((s['esito'] == 'save').sum())
+        ms = int((s['esito'] == 'miss').sum())
+        righe.append({'Band': et, 'Shots': len(s), 'Goal': g, 'Save': sv, 'Miss': ms, 'Goal %': round(100.0 * g / len(s), 1)})
+    return pd.DataFrame(righe)
+
+
+def mostra_tab_coordinate():
+    st.header("📍 Shot Coordinates")
+    st.caption("Exact release point of the ball for every shot, read from the VideoCoach projects (.vc) tagged with VAT. "
+               "Only projects tagged with VAT carry coordinates; an Excel file or a .vc without coordinates keeps working "
+               "everywhere else in the app but does not enter this section.")
+    st.caption(COORD_SISTEMA_TESTO)
+    db_coord = st.session_state['coordinate_tiri']
+
+    # ---- 1. Importazione ----
+    st.subheader("📥 Import projects (.vc)")
+    file_vc = st.file_uploader("Drag and drop one or more .vc project files", type=['vc'], accept_multiple_files=True, key="coord_upload")
+    importabili = []
+    if file_vc:
+        righe_anteprima = []
+        for f in file_vc:
+            try:
+                rec = leggi_progetto_vc(f.getvalue(), f.name)
+            except Exception as e:
+                righe_anteprima.append({'File': f.name, 'Match': '', 'Date': '', 'Shots': '', 'With point': '', 'Empty goal': '', 'Status': f"❌ could not read the file ({e})"})
+                continue
+            if rec['n_con_punto'] == 0:
+                stato = "⏭️ no coordinates found — skipped"
+                if not rec['ha_commento_punti']:
+                    stato += " (the project has no VAT point data; if it was saved again with VideoCoach the points may have been removed)"
+            else:
+                presente = db_coord.get(rec['chiave'])
+                if presente is None:
+                    stato = "🆕 new"
+                elif presente.get('tiri') == rec['tiri']:
+                    stato = "✅ already in the database (same data)"
+                else:
+                    stato = "🔄 already in the database — will be replaced"
+                if presente is None or presente.get('tiri') != rec['tiri']:
+                    importabili.append(rec)
+                if rec['n_con_punto'] < rec['n_tiri']:
+                    stato += f" · {rec['n_tiri'] - rec['n_con_punto']} shot(s) without a point are not stored"
+            righe_anteprima.append({'File': f.name, 'Match': rec['nome'], 'Date': rec['data'], 'Shots': rec['n_tiri'],
+                                    'With point': rec['n_con_punto'], 'Empty goal': rec['n_eg'], 'Status': stato})
+        st.dataframe(pd.DataFrame(righe_anteprima), hide_index=True, use_container_width=True)
+        if importabili:
+            if st.button(f"💾 Add {len(importabili)} match(es) to the database", key="coord_importa", type="primary"):
+                for rec in importabili:
+                    aggiorna_coordinate_partita(rec['chiave'], rec, db_coord)
+                st.success(f"Saved {len(importabili)} match(es).")
+                st.rerun()
+
+    # ---- 2. Elenco partite nel database ----
+    st.subheader("🗂️ Matches in the database")
+    if not db_coord:
+        st.info("No shot coordinates yet. Tag matches with VAT, then drop the .vc files above.")
+        return
+    righe_db = [{'Match': r.get('nome', ''), 'Date': r.get('data', ''), 'Shots with a point': len(r.get('tiri', [])),
+                 'Empty goal': sum(1 for t in r.get('tiri', []) if t.get('porta_vuota'))}
+                for r in db_coord.values()]
+    df_db = pd.DataFrame(righe_db).sort_values('Date')
+    st.dataframe(df_db, hide_index=True, use_container_width=True)
+    st.caption(f"{len(db_coord)} match(es) · {int(df_db['Shots with a point'].sum())} shots with a point.")
+    with st.expander("🗑️ Remove a match from the database"):
+        etichette = {f"{r.get('nome', '')} ({r.get('data', '')})": k for k, r in db_coord.items()}
+        scelta_del = st.selectbox("Match:", list(etichette.keys()), key="coord_del_scelta")
+        conferma = st.checkbox("Yes, remove this match (the .vc file is not touched, you can import it again)", key="coord_del_conferma")
+        if st.button("Remove", key="coord_del_btn", disabled=not conferma):
+            aggiorna_coordinate_partita(etichette[scelta_del], None, db_coord)
+            st.rerun()
+
+    df_all = df_coordinate_da_db(db_coord)
+
+    # ---- 3. Filtri ----
+    st.subheader("🔎 Filters")
+    c1, c2, c3 = st.columns(3)
+    sel_partite = c1.multiselect("Match(es)", sorted(df_all['partita_chiave'].unique()), key="coord_f_partite",
+                                 format_func=lambda k: k.replace('|', ' · '))
+    sel_squadre = c2.multiselect("Shooter's team", sorted([x for x in df_all['squadra_tiratore'].dropna().unique() if x]), key="coord_f_squadre")
+    sel_micro = c3.multiselect("Microsector", sorted([x for x in df_all['microsettore'].dropna().unique() if x]), key="coord_f_micro")
+    c4, c5 = st.columns(2)
+    sel_tiratori = c4.multiselect("Shooter", sorted([x for x in df_all['tiratore'].dropna().unique() if x]), key="coord_f_tiratori")
+    sel_portieri = c5.multiselect("Goalkeeper", sorted([x for x in df_all['portiere'].dropna().unique() if x]), key="coord_f_portieri")
+    dfv = df_all
+    if sel_partite:
+        dfv = dfv[dfv['partita_chiave'].isin(sel_partite)]
+    if sel_squadre:
+        dfv = dfv[dfv['squadra_tiratore'].isin(sel_squadre)]
+    if sel_micro:
+        dfv = dfv[dfv['microsettore'].isin(sel_micro)]
+    if sel_tiratori:
+        dfv = dfv[dfv['tiratore'].isin(sel_tiratori)]
+    if sel_portieri:
+        dfv = dfv[dfv['portiere'].isin(sel_portieri)]
+    df_n = dfv[~dfv['porta_vuota']]
+    df_eg = dfv[dfv['porta_vuota']]
+
+    # ---- 4. Tiri normali ----
+    st.subheader("🥅 Shots on a goalkeeper")
+    if df_n.empty:
+        st.info("No shots with these filters.")
+    else:
+        g_tot = int((df_n['esito'] == 'goal').sum())
+        st.caption(f"{len(df_n)} shots · {g_tot} goal · {int((df_n['esito'] == 'save').sum())} save · {int((df_n['esito'] == 'miss').sum())} miss "
+                   f"· goal % = goal / all shots (misses count as shots).")
+        vista = st.radio("View:", ["Shot points", "Cells: number of shots", "Cells: goal %"], horizontal=True, key="coord_vista")
+        if vista == "Shot points":
+            fig = _coord_figura_punti(df_n)
+        else:
+            cc1, cc2 = st.columns(2)
+            cella = cc1.selectbox("Cell size (m)", [1, 2], index=0, key="coord_cella")
+            minimo = 3
+            if vista == "Cells: goal %":
+                minimo = cc2.slider("Minimum shots in a cell to colour it", 1, 30, 3, key="coord_minimo")
+            fig = _coord_figura_celle(df_n, cella=cella, modo='count' if vista == "Cells: number of shots" else 'pct', minimo=minimo)
+        st.pyplot(fig, use_container_width=True)
+        plt.close(fig)
+        if vista == "Cells: goal %":
+            st.caption("Grey cells have fewer shots than the minimum: their percentage would not be reliable yet.")
+
+        st.markdown("**By distance from the goal centre**")
+        bordi = [0, 6, 7, 8, 9, 10, 11, 12, 13, 100]
+        et = ['0-6 m', '6-7 m', '7-8 m', '8-9 m', '9-10 m', '10-11 m', '11-12 m', '12-13 m', '13+ m']
+        t_dist = _coord_tabella_fasce(df_n, 'dist', bordi, et)
+        st.dataframe(t_dist, hide_index=True, use_container_width=True)
+        st.markdown("**By angle from the goal axis** (0° = straight in front of the goal, 90° = on the goal line)")
+        bordi_a = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90.01]
+        et_a = ['0-10°', '10-20°', '20-30°', '30-40°', '40-50°', '50-60°', '60-70°', '70-80°', '80-90°']
+        t_ang = _coord_tabella_fasce(df_n, 'ang_asse', bordi_a, et_a)
+        st.dataframe(t_ang, hide_index=True, use_container_width=True)
+        st.caption("Use these percentages with care until each row has a good number of shots: a few dozen at least.")
+
+    # ---- 5. Porta vuota ----
+    st.subheader("🏃 Empty-goal shots (full court)")
+    if df_eg.empty:
+        st.info("No empty-goal shots with a point yet.")
+    else:
+        g_eg = int((df_eg['esito'] == 'goal').sum())
+        st.caption(f"{len(df_eg)} shots · {g_eg} goal · {int((df_eg['esito'] == 'miss').sum())} miss. "
+                   "Empty-goal shots are kept apart: they do not enter the goalkeeper maps above.")
+        fig = _coord_figura_punti(df_eg, intero=True)
+        st.pyplot(fig, use_container_width=True)
+        plt.close(fig)
+        bordi_e = [0, 15, 20, 25, 30, 35, 41]
+        et_e = ['0-15 m', '15-20 m', '20-25 m', '25-30 m', '30-35 m', '35-40 m']
+        st.dataframe(_coord_tabella_fasce(df_eg, 'x', bordi_e, et_e), hide_index=True, use_container_width=True)
+
+    # ---- 6. CSV ----
+    st.subheader("⬇️ Download")
+    csv = df_all.drop(columns=['partita_chiave']).to_csv(index=False, sep=';', decimal=',').encode('utf-8-sig')
+    st.download_button("Download the whole database (CSV, opens in Excel)", data=csv, file_name="shot_coordinates.csv",
+                       mime="text/csv", key="coord_csv")
+    st.caption("The raw data are x and y; distance, angle and cell are recomputed from them. The .vc projects remain the original source.")
+
+# ============================================================
 # COMPETIZIONE DI RIFERIMENTO PER PARTITA (facoltativa, per la pagina "Matches Analyzed" del PDF
 # Shooting Trend): testo libero — friendly match, European Championship, il nome di un torneo
 # specifico, ecc. Indicizzata per "nome_partita|data" cosi che, una volta inserita per una
@@ -9984,6 +10569,8 @@ if 'link_duelli' not in st.session_state:
     st.session_state['link_duelli'] = _carica_con_timing('head-to-head links', carica_link_duelli_da_disco)
 if 'link_youtube_partite' not in st.session_state:
     st.session_state['link_youtube_partite'] = _carica_con_timing('YouTube links', carica_link_youtube_da_disco)
+if 'coordinate_tiri' not in st.session_state:
+    st.session_state['coordinate_tiri'] = _carica_con_timing('shot coordinates', carica_coordinate_tiri_da_disco)
 if 'competizioni_partite' not in st.session_state:
     st.session_state['competizioni_partite'] = _carica_con_timing('competitions', carica_competizioni_partite_da_disco)
 if 'matches_analyzed_manuali' not in st.session_state:
@@ -12111,7 +12698,7 @@ def figure_confronto_team_portieri(d, figsize=None):
     return f1, f2
 
 
-tab1, tab2, tab3, tab4, tab7, tab6, tab5, tab8 = st.tabs(['📥 Upload Match Sheets', '📊 Single Game Analysis', '🏆 Seasonal Report', '🎯 Shooting Trend Analysis', '🌍 Universal Stats', '🎬 Tag & Go Analysis', '🏋️ Training Sessions', '🎬 YouTube Links'])
+tab1, tab2, tab3, tab4, tab7, tab6, tab5, tab8, tab9 = st.tabs(['📥 Upload Match Sheets', '📊 Single Game Analysis', '🏆 Seasonal Report', '🎯 Shooting Trend Analysis', '🌍 Universal Stats', '🎬 Tag & Go Analysis', '🏋️ Training Sessions', '🎬 YouTube Links', '📍 Shot Coordinates'])
 
 with tab1:
     _t_tab1 = time.time()
@@ -17321,4 +17908,9 @@ with tab8:
             mostra_vista_portiere(portiere_da_vedere, modalita_anteprima=True)
 
 st.sidebar.caption(f"   • YouTube Links: {time.time() - _t_tab8:.1f}s")
+
+with tab9:
+    _t_tab9 = time.time()
+    mostra_tab_coordinate()
+st.sidebar.caption(f"   • Shot Coordinates: {time.time() - _t_tab9:.1f}s")
 st.sidebar.caption(f"⏱️ Full script run: {time.time() - _t_inizio_esecuzione_script:.1f}s")
