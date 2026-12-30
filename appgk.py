@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v137 - 2026-12-30 - Il caricamento delle partite accetta anche il progetto .vc (oltre all'Excel): stessi dati, un passaggio in meno, e le coordinate dei tiri entrano da sole se ci sono. v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -7959,16 +7959,70 @@ def geometria_punto_tiro(x, y):
             'cella_x': int(math.floor(x)), 'cella_y': int(math.floor(y))}
 
 
+def _vc_leggi_struttura(contenuto):
+    """Legge la struttura di un progetto VideoCoach (.vc, XML): categorie, squadre, giocatori e
+    i soli tag veri (quelli del database dei tag, tipo TAG: niente titoli né copie della playlist)."""
+    import xml.etree.ElementTree as ET
+    dati_bytes = contenuto.encode('utf-8') if isinstance(contenuto, str) else bytes(contenuto)
+    testo = dati_bytes.decode('utf-8', errors='replace')
+    radice = ET.fromstring(dati_bytes)
+
+    cat = {}
+    ordine_categorie = []
+    for mc in radice.iter('svatMainCategory'):
+        nome_mc = (mc.get('name') or '').strip()
+        ordine_categorie.append((mc.get('id'), nome_mc))
+        for sc in mc.iter('svatSubCategory'):
+            cat[sc.get('id')] = (nome_mc, (sc.get('name') or '').strip())
+
+    squadre, giocatori = {}, {}
+    for t in radice.iter('svatTeam'):
+        squadre[t.get('id')] = (t.get('name') or '').strip()
+        for p in t.iter('svatTeamPlayer'):
+            nome = ' '.join(x for x in [(p.get('name') or '').strip(), (p.get('surname') or '').strip()] if x)
+            giocatori[p.get('id')] = {'squadra': (t.get('name') or '').strip(), 'squadra_id': t.get('id'),
+                                      'numero': (p.get('trikotnumber') or '').strip(), 'nome': nome,
+                                      'portiere': (p.get('pos') or '').strip().upper() == 'G'}
+
+    nodo_h = radice.find('.//svatHomeTeam')
+    nodo_g = radice.find('.//svatGuestTeam')
+    home_id = nodo_h.get('id') if nodo_h is not None else None
+    guest_id = nodo_g.get('id') if nodo_g is not None else None
+    nodo_data = radice.find('.//svatGameTime')
+    nodo_ris = radice.find('.//svatResult')
+
+    nodo_db = radice.find('svatTagDatabase')
+    if nodo_db is None:
+        nodo_db = radice
+    elenco_tag = [t for t in nodo_db.iter('svatTagElement') if (t.get('type') or 'TAG') == 'TAG']
+    elenco_tag.sort(key=lambda t: int(t.get('startTime') or 0))
+
+    return {'testo': testo, 'radice': radice, 'cat': cat, 'ordine_categorie': ordine_categorie,
+            'squadre': squadre, 'giocatori': giocatori,
+            'home_id': home_id, 'guest_id': guest_id,
+            'home': squadre.get(home_id, ''), 'guest': squadre.get(guest_id, ''),
+            'data_xml': (nodo_data.get('date') or '').strip() if nodo_data is not None else '',
+            'risultato': (nodo_ris.get('result') or '').strip() if nodo_ris is not None else '',
+            'nome_progetto': (radice.get('name') or '').strip(), 'tag': elenco_tag}
+
+
+def _vc_nome_e_data(st_vc, nome_file=''):
+    """(nome_partita, data come testo aaaa-mm-gg, chiave) dal nome del progetto, come GPIA fa dal nome del file."""
+    base_nome = st_vc['nome_progetto'] or os.path.splitext(os.path.basename(str(nome_file)))[0]
+    nome_partita, data_partita = estrai_nome_e_data_da_nome_file(base_nome + '.vc')
+    if not nome_partita:
+        nome_partita = f"{st_vc['home']}-{st_vc['guest']}" if st_vc['home'] and st_vc['guest'] else (base_nome or 'Unknown match')
+    data_txt = str(data_partita) if data_partita else st_vc['data_xml']
+    return nome_partita, data_txt, f"{nome_partita}|{data_txt}", base_nome
+
+
 def leggi_progetto_vc(contenuto, nome_file=''):
     """Legge un progetto VideoCoach (.vc, XML) e ne ricava i tiri con le coordinate.
     'contenuto' = bytes (o testo) del file. Restituisce un dict: nome/data/squadre della partita,
     conteggi e 'tiri' (SOLO i tiri con un punto). Se il file non ha coordinate, 'tiri' è vuoto."""
-    import xml.etree.ElementTree as ET
-    if isinstance(contenuto, str):
-        dati_bytes = contenuto.encode('utf-8')
-    else:
-        dati_bytes = bytes(contenuto)
-    testo = dati_bytes.decode('utf-8', errors='replace')
+    st_vc = _vc_leggi_struttura(contenuto)
+    testo = st_vc['testo']
+    cat, giocatori = st_vc['cat'], st_vc['giocatori']
 
     # I commenti XML non passano dal parser: il commento dei punti si legge dal testo grezzo.
     punti = {}
@@ -7982,52 +8036,14 @@ def leggi_progetto_vc(contenuto, nome_file=''):
         punti = {}
     mappa_t = punti.get('t') if isinstance(punti.get('t'), dict) else None
 
-    radice = ET.fromstring(dati_bytes)
-
-    cat = {}
-    for mc in radice.iter('svatMainCategory'):
-        nome_mc = (mc.get('name') or '').strip()
-        for sc in mc.iter('svatSubCategory'):
-            cat[sc.get('id')] = (nome_mc, (sc.get('name') or '').strip())
-
-    squadre, giocatori = {}, {}
-    for t in radice.iter('svatTeam'):
-        squadre[t.get('id')] = (t.get('name') or '').strip()
-        for p in t.iter('svatTeamPlayer'):
-            nome = ' '.join(x for x in [(p.get('name') or '').strip(), (p.get('surname') or '').strip()] if x)
-            giocatori[p.get('id')] = {'squadra': (t.get('name') or '').strip(),
-                                      'numero': (p.get('trikotnumber') or '').strip(),
-                                      'nome': nome,
-                                      'portiere': (p.get('pos') or '').strip().upper() == 'G'}
-
     def _etichetta(g):
         return f"#{g['numero']} - {g['nome']}" if g['numero'] else g['nome']
 
-    nome_progetto = (radice.get('name') or '').strip()
-    home = guest = ''
-    nodo_h = radice.find('.//svatHomeTeam')
-    nodo_g = radice.find('.//svatGuestTeam')
-    if nodo_h is not None:
-        home = squadre.get(nodo_h.get('id'), '')
-    if nodo_g is not None:
-        guest = squadre.get(nodo_g.get('id'), '')
-    nodo_data = radice.find('.//svatGameTime')
-    data_xml = (nodo_data.get('date') or '').strip() if nodo_data is not None else ''
-    nodo_ris = radice.find('.//svatResult')
-    risultato = (nodo_ris.get('result') or '').strip() if nodo_ris is not None else ''
-
-    base_nome = nome_progetto or os.path.splitext(os.path.basename(str(nome_file)))[0]
-    nome_partita, data_partita = estrai_nome_e_data_da_nome_file(base_nome + '.vc')
-    if not nome_partita:
-        nome_partita = f"{home}-{guest}" if home and guest else (base_nome or 'Unknown match')
-    data_txt = str(data_partita) if data_partita else data_xml
-    chiave = f"{nome_partita}|{data_txt}"
+    nome_partita, data_txt, chiave, _base = _vc_nome_e_data(st_vc, nome_file)
 
     tiri = []
     n_tag = n_tiri = n_eg = 0
-    elenco_tag = list(radice.iter('svatTagElement'))
-    elenco_tag.sort(key=lambda t: int(t.get('startTime') or 0))
-    for tg in elenco_tag:
+    for tg in st_vc['tag']:
         n_tag += 1
         tag_id = (tg.get('id') or '').strip()
         start = (tg.get('startTime') or '').strip()
@@ -8066,8 +8082,7 @@ def leggi_progetto_vc(contenuto, nome_file=''):
 
         portieri = [g for g in giocatori_tag if g['portiere']]
         altri = [g for g in giocatori_tag if not g['portiere']]
-        timeline = tg.get('notes') or ''
-        minuto, _tl, _scarto, punteggio = analizza_timeline(timeline)
+        minuto, _tl, _scarto, punteggio = analizza_timeline(tg.get('notes') or '')
 
         riga = {
             'tag_id': tag_id, 'start_ms': int(start) if start.isdigit() else None,
@@ -8090,10 +8105,70 @@ def leggi_progetto_vc(contenuto, nome_file=''):
         riga.update(geometria_punto_tiro(x, y))
         tiri.append(riga)
 
-    return {'chiave': chiave, 'nome': nome_partita, 'data': data_txt, 'home': home, 'guest': guest,
-            'risultato': risultato, 'file': os.path.basename(str(nome_file)),
+    return {'chiave': chiave, 'nome': nome_partita, 'data': data_txt, 'home': st_vc['home'], 'guest': st_vc['guest'],
+            'risultato': st_vc['risultato'], 'file': os.path.basename(str(nome_file)),
             'n_tag': n_tag, 'n_tiri': n_tiri, 'n_con_punto': len(tiri), 'n_eg': n_eg,
             'ha_commento_punti': bool(m_punti), 'tiri': tiri}
+
+
+def _vc_formatta_orario(ms):
+    """Millisecondi -> 'HH:MM:SS' o 'HH:MM:SS.ffffff', come nelle colonne Start/End time dell'Excel di VideoCoach."""
+    ms = int(ms)
+    ore, resto = divmod(ms, 3600000)
+    minuti, resto = divmod(resto, 60000)
+    secondi, millis = divmod(resto, 1000)
+    base = f"{ore:02d}:{minuti:02d}:{secondi:02d}"
+    return base if millis == 0 else f"{base}.{millis * 1000:06d}"
+
+
+def vc_a_tabella_excel(contenuto, nome_file=''):
+    """Trasforma un progetto .vc nella stessa tabella che VideoCoach esporta in Excel (una riga per
+    tag, una colonna per categoria, HOME/AWAY con il giocatore come «#7 - Cognome», «[G]» per i
+    portieri). Così il resto di GPIA la legge esattamente come un Excel. Restituisce
+    (DataFrame, nome del progetto per riconoscere squadre e data)."""
+    st_vc = _vc_leggi_struttura(contenuto)
+    cat, giocatori = st_vc['cat'], st_vc['giocatori']
+
+    def _etichetta_excel(g):
+        base = f"#{g['numero']} - {g['nome']}" if g['numero'] else g['nome']
+        return base + ' [G]' if g['portiere'] else base
+
+    escluse = {'3000000', '2000000'}   # categorie interne di VideoCoach (Überzahl/Unterzahl, Defensive/Offensive)
+    nomi_per_id = {i: n for i, n in st_vc['ordine_categorie'] if i not in escluse}
+    righe = []
+    colonne_usate = set()
+    for tg in st_vc['tag']:
+        start = (tg.get('startTime') or '').strip()
+        end = (tg.get('endTime') or '').strip()
+        riga = {'Tag-ID': int(tg.get('id')) if (tg.get('id') or '').isdigit() else tg.get('id'),
+                'Start time': _vc_formatta_orario(start) if start.isdigit() else None,
+                'End time': _vc_formatta_orario(end) if end.isdigit() else None,
+                'Duration': _vc_formatta_orario(int(end) - int(start)) if start.isdigit() and end.isdigit() else None,
+                'Notes': tg.get('notes') or None}
+        casa, ospite = [], []
+        valori = {}
+        for sc in tg.iter('svatCategory'):
+            cid = sc.get('id')
+            if cid in giocatori:
+                g = giocatori[cid]
+                (casa if g['squadra_id'] == st_vc['home_id'] else ospite).append(_etichetta_excel(g))
+            elif cid in cat:
+                nome_mc, nome_sub = cat[cid]
+                valori.setdefault(nome_mc.upper(), []).append(nome_sub)
+        riga['HOME'] = '\n'.join(casa) if casa else None
+        riga['AWAY'] = '\n'.join(ospite) if ospite else None
+        for nome_col, subs in valori.items():
+            riga[nome_col] = '\n'.join(sorted(subs, key=lambda v: v.lower()))   # VideoCoach scrive i valori multipli in ordine alfabetico
+            colonne_usate.add(nome_col)
+        righe.append(riga)
+
+    ordine = [n.upper() for i, n in st_vc['ordine_categorie'] if i not in escluse and n.upper() in colonne_usate]
+    colonne = ['Tag-ID', 'Start time', 'End time', 'Duration', 'HOME', 'AWAY'] + ordine + ['Notes']
+    df = pd.DataFrame(righe)
+    for c in colonne:
+        if c not in df.columns:
+            df[c] = None
+    return df[colonne], st_vc['nome_progetto']
 
 
 def df_coordinate_da_db(db_coord):
@@ -12774,24 +12849,44 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
 - A row with **both** cells empty, or with `[G]` on **both** sides, doesn't make sense and gets skipped automatically.
             """)
 
-        fc_uni = st.file_uploader('Drag and drop the unified match file(s) here', type=['xlsx', 'xls'],
+        st.info("📎 You can drop the Excel exported from VideoCoach (.xlsx) **or the VideoCoach project itself (.vc)**. "
+                "A .vc gives exactly the same data as the Excel, with one step less; if the project was tagged with VAT it also "
+                "brings the exact shot coordinates, which are saved in the 📍 Shot Coordinates tab. "
+                "Excel and .vc can be mixed in the same upload.")
+        fc_uni = st.file_uploader('Drag and drop the unified match file(s) here (.xlsx or .vc)', type=['xlsx', 'xls', 'vc'],
                                    accept_multiple_files=True, key="upload_unificato")
 
         if fc_uni:
             pe_gk_uni, pe_tir_uni, pe_h2h_uni, pe_tiro_portiere_uni = [], [], [], []
             pe_categoria_alt_uni = []
+            pe_coord_uni = []
             for idx, f in enumerate(fc_uni):
                 st.markdown(f"**File Configuration: {f.name}**")
-                nome_da_file, data_da_file = estrai_nome_e_data_da_nome_file(f.name)
+                # Un progetto .vc viene trasformato nella stessa tabella dell'Excel di VideoCoach; le squadre e la data
+                # si leggono dal nome del progetto (es. «Croazia-Italia (29-12-2026)»), non dal nome del file scaricato.
+                e_vc_u = f.name.lower().endswith('.vc')
+                nome_riferimento_u = f.name
+                df_raw_vc_u = None
+                rec_coord_u = None
+                if e_vc_u:
+                    try:
+                        df_raw_vc_u, _nome_progetto_u = vc_a_tabella_excel(f.getvalue(), f.name)
+                        if _nome_progetto_u:
+                            nome_riferimento_u = _nome_progetto_u + '.vc'
+                        rec_coord_u = leggi_progetto_vc(f.getvalue(), f.name)
+                    except Exception as e:
+                        st.error(f"Could not read the project {f.name}: {e}")
+                        continue
+                nome_da_file, data_da_file = estrai_nome_e_data_da_nome_file(nome_riferimento_u)
                 col1, col2 = st.columns(2)
                 with col1:
                     nm_u = st.text_input(f'Game Name {idx+1}', value=nome_da_file or f'Game {idx+1}', key=f'un_{idx}')
                 with col2:
                     dt_u = st.date_input(f'Event Date {idx+1}', value=data_da_file or datetime.now(), key=f"ud_{idx}")
-                sq_home_u, sq_away_u = estrai_home_away_da_nome_file(f.name)
+                sq_home_u, sq_away_u = estrai_home_away_da_nome_file(nome_riferimento_u)
                 if not sq_home_u or not sq_away_u:
-                    st.error(f"Could not read the two team names from the file name '{f.name}'. "
-                             f"Rename it as \"TeamHome-TeamAway date.xlsx\" and re-upload.")
+                    st.error(f"Could not read the two team names from the {'project' if e_vc_u else 'file'} name '{nome_riferimento_u}'. "
+                             f"Rename it as \"TeamHome-TeamAway (day-month-year)\" and re-upload.")
                     continue
                 if not data_da_file:
                     st.warning("Could not read the date from the file name — check/set 'Event Date' above.")
@@ -12881,8 +12976,19 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
                     campionati_esclusi_u = [c['nome'] for c in campionati_candidati_u if c['nome'] != scelta_camp_u]
 
                 try:
-                    df_raw_u = pd.read_excel(f)
+                    df_raw_u = df_raw_vc_u if e_vc_u else pd.read_excel(f)
+                    if e_vc_u and ('RESULT' not in df_raw_u.columns or 'TIRO' not in df_raw_u.columns):
+                        raise ValueError("no tagged shots found in this project (no 'Tiro' and 'Result' tags)")
                     df_gk_h, df_gk_a, df_tir_h, df_tir_a, df_h2h_u, df_tiro_portiere_u = elabora_file_unificato(df_raw_u, sq_home_u, sq_away_u)
+                    if e_vc_u and rec_coord_u is not None:
+                        if rec_coord_u['n_con_punto']:
+                            pe_coord_uni.append(rec_coord_u)
+                            st.caption(f"📍 {rec_coord_u['n_con_punto']} of {rec_coord_u['n_tiri']} shots have exact coordinates"
+                                       f"{' (' + str(sum(1 for t in rec_coord_u['tiri'] if t.get('porta_vuota'))) + ' empty goal)' if rec_coord_u['n_eg'] else ''}"
+                                       f" — they will be saved in the Shot Coordinates tab.")
+                        else:
+                            st.caption("📍 No exact coordinates in this project (tagged without VAT, or saved again by VideoCoach): "
+                                       "only the shot data are used.")
                     # I tiri effettuati da una squadra e il portiere avversario che li ha subiti
                     # sono la STESSA fetta di dati vista da due lati — se i tiri di Home sono
                     # parziali, lo è anche il portiere di Away che li ha affrontati, e viceversa.
@@ -12980,6 +13086,13 @@ Concrete example: `Merano-Brixen 23-8-2026.xlsx` → home team **Merano**, away 
                 salva_stagione_tiratori_su_disco(st.session_state['db_tiratori'])
                 salva_h2h_su_disco(st.session_state['db_h2h'])
                 salva_tiro_portiere_su_disco(st.session_state['db_tiro_portiere'])
+                agg_coord = 0
+                for rec_c in pe_coord_uni:
+                    aggiorna_coordinate_partita(rec_c['chiave'], rec_c, st.session_state['coordinate_tiri'])
+                    agg_coord += 1
+                if agg_coord:
+                    st.success(f"📍 Exact coordinates saved for {agg_coord} match(es) (Shot Coordinates tab). "
+                               f"A match already present in the season is left as it is; only its coordinates are added or updated.")
                 if agg_alt:
                     categorie_coinvolte = sorted(set(m['categoria'] for m in pe_categoria_alt_uni))
                     etichetta_categorie = " / ".join(f"**{c}**" for c in categorie_coinvolte)
