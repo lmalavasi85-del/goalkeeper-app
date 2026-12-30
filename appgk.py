@@ -8512,6 +8512,20 @@ def _coord_figura_celle(df, cella=1, modo='count', minimo=3):
         g = d.groupby(['cx', 'cy']).agg(n=('esito', 'size'), goal=('esito', lambda s: int((s == 'goal').sum()))).reset_index()
         cmap = plt.get_cmap('Blues' if modo == 'count' else 'RdYlGn')
         vmax = max(int(g['n'].max()), 1)
+        # barra dei colori (legenda): stessa scala usata per le celle
+        if modo == 'count':
+            _n_lo = 1 if vmax > 1 else 0
+            _cm_leg = matplotlib.colors.LinearSegmentedColormap.from_list(
+                'leg', [cmap(0.15 + 0.85 * (_n_lo + t * (vmax - _n_lo)) / vmax) for t in np.linspace(0, 1, 32)])
+            _sm = plt.cm.ScalarMappable(cmap=_cm_leg, norm=matplotlib.colors.Normalize(vmin=_n_lo, vmax=max(vmax, _n_lo + 1)))
+            _et = "Shots in the cell (darker = more shots)"
+        else:
+            _sm = plt.cm.ScalarMappable(cmap=cmap, norm=matplotlib.colors.Normalize(vmin=0, vmax=100))
+            _et = f"Goal % in the cell (red = low, green = high; grey = fewer than {minimo} shots)"
+        _sm.set_array([])
+        _cb = fig.colorbar(_sm, ax=ax, fraction=0.045, pad=0.02)
+        _cb.set_label(_et, fontsize=7.5)
+        _cb.ax.tick_params(labelsize=7)
         for _, r in g.iterrows():
             x0 = r['cx'] * cella
             y0 = r['cy'] * cella - 10.0
@@ -8614,6 +8628,9 @@ def sezione_mappa_coordinate_partita(nome, data, prefisso, titolo_partita=''):
             plt.close(fig)
         if vista == "Cells: goal %":
             st.caption("With a single match the cells hold very few shots: read the percentages with caution.")
+        if vista != "Shot points":
+            with st.expander("ℹ️ How to read the colours of the cells"):
+                st.markdown(COORD_LEGENDA_COLORI)
     if len(d_e):
         st.markdown("**Empty goal shots (full court)**")
         col_e, _ = st.columns([3, 2])
@@ -8626,6 +8643,13 @@ def sezione_mappa_coordinate_partita(nome, data, prefisso, titolo_partita=''):
     if not inc:
         return None
     return {'df': d, 'celle': inc_celle, 'n_totale': len(df), 'n_senza_eg': n_tot_senza}
+
+
+COORD_LEGENDA_COLORI = ("**How to read the colours.** *Number of shots*: each cell is coloured by how many shots it holds, from light blue (few) "
+                        "to dark blue (the busiest cell of the current selection); the scale adapts to the shots shown, so the same blue "
+                        "can mean different numbers with different filters (see the colour bar). *Goal %*: goals divided by all shots in the "
+                        "cell (misses count as shots), from red (few goals) through yellow (about half) to green (many goals). Grey = the cell has "
+                        "fewer shots than the minimum chosen, so its percentage is not reliable. Cells with no colour have no shots.")
 
 
 def _coord_colore_testo(colore):
@@ -8674,6 +8698,17 @@ def _coord_plotly_celle(df, cella=1, modo='count', minimo=3):
                                  marker=dict(symbol='square', size=30 if cella == 1 else 60, color='black', opacity=0.01),
                                  selected=dict(marker=dict(opacity=0.35, color='black')),
                                  unselected=dict(marker=dict(opacity=0.01)), showlegend=False))
+    # legenda: barra dei colori (traccia invisibile con la stessa scala delle celle)
+    if modo == 'count':
+        _n_lo = 1 if vmax > 1 else 0
+        _scala = [[t, matplotlib.colors.to_hex(cmap(0.15 + 0.85 * (_n_lo + t * (vmax - _n_lo)) / vmax))] for t in np.linspace(0, 1, 11)]
+        _cmin, _cmax, _tit = _n_lo, max(vmax, _n_lo + 1), "Shots in the cell"
+    else:
+        _scala = [[t, matplotlib.colors.to_hex(cmap(t))] for t in np.linspace(0, 1, 11)]
+        _cmin, _cmax, _tit = 0, 100, f"Goal % in the cell<br>(grey: fewer than {minimo} shots)"
+    fig.add_trace(go.Scatter(x=[None], y=[None], mode='markers', hoverinfo='skip', showlegend=False,
+                             marker=dict(colorscale=_scala, cmin=_cmin, cmax=_cmax, color=[_cmin], showscale=True,
+                                         colorbar=dict(title=dict(text=_tit, side='right'), thickness=14, len=0.6, x=1.0, xpad=6))))
     # linee del campo (area dei 6 m e dei 9 m, 7 m, porta) sopra le celle
     for raggio, dash, lw in ((6.0, None, 1.6), (9.0, 'dash', 1.3)):
         t = np.linspace(0, math.pi / 2, 60)
@@ -8820,6 +8855,8 @@ def sezione_universal_celle(partite_selezionate=None):
     fig = _coord_plotly_celle(d, cella=cella, modo='count' if vista == "Number of shots" else 'pct', minimo=minimo)
     st.caption("Click a cell (or draw a rectangle to select several) on the field, then optionally click one or more goal sectors. "
                "Nothing selected = all the shots above.")
+    with st.expander("ℹ️ How to read the colours of the cells"):
+        st.markdown(COORD_LEGENDA_COLORI)
     col_campo, col_porta = st.columns([3, 2])
     selezione = []
     with col_campo:
@@ -9007,6 +9044,9 @@ def mostra_tab_coordinate():
             plt.close(fig)
         if vista == "Cells: goal %":
             st.caption("Grey cells have fewer shots than the minimum: their percentage would not be reliable yet.")
+        if vista != "Shot points":
+            with st.expander("ℹ️ How to read the colours of the cells"):
+                st.markdown(COORD_LEGENDA_COLORI)
 
         st.markdown("**By distance from the goal centre**")
         bordi = [0, 6, 7, 8, 9, 10, 11, 12, 13, 100]
