@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v138 - 2026-12-30 - Single Game Analysis: nuova mappa dei punti esatti di tiro (coordinate VAT) con filtri per squadra e portiere, vista a punti o a celle, EG sul campo intero; inseribile nel PDF della partita (spunta). v137 - 2026-12-30 - Il caricamento delle partite accetta anche il progetto .vc (oltre all'Excel): stessi dati, un passaggio in meno, e le coordinate dei tiri entrano da sole se ci sono. v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v138 - 2026-12-30 - Single Game Analysis: nuova mappa dei punti esatti di tiro (coordinate VAT) con filtri per squadra e portiere; passando il mouse su un pallino compaiono tiratore, microsettore, settore di porta, esito e portiere; celle da 1 m (anche nel PDF); EG sul campo intero; inseribile nel PDF della partita (spunta). v137 - 2026-12-30 - Il caricamento delle partite accetta anche il progetto .vc (oltre all'Excel): stessi dati, un passaggio in meno, e le coordinate dei tiri entrano da sole se ci sono. v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -6085,7 +6085,7 @@ def genera_pdf_partita(titolo_partita, righe_gpi_totale, tabella_sequenza, dati_
         if len(_dn):
             _imm.append(_png_da_figura_pdf(_coord_figura_punti(_dn)))
             if mappa_coordinate.get('celle'):
-                _imm.append(_png_da_figura_pdf(_coord_figura_celle(_dn, cella=2, modo='count')))
+                _imm.append(_png_da_figura_pdf(_coord_figura_celle(_dn, cella=1, modo='count')))
         _intro = (f"{len(_dc)} shots with a recorded release point "
                   f"({int((_dc['esito'] == 'goal').sum())} goal, {int((_dc['esito'] == 'save').sum())} save, "
                   f"{int((_dc['esito'] == 'miss').sum())} miss). x = distance from the goal line, y = lateral offset "
@@ -8415,6 +8415,71 @@ def _coord_figura_punti(df, intero=False):
     return fig
 
 
+def _coord_plotly_punti(df, intero=False):
+    """Mappa interattiva dei punti di tiro (plotly): passando il mouse su un pallino compaiono tiratore, squadra,
+    microsettore, settore di porta, esito, portiere, minuto e posizione. Stesso sistema della versione per il PDF."""
+    lunghezza = 40.0 if intero else 16.8
+    col = '#2b3445'
+    fig = go.Figure()
+
+    def linea(xs, ys, larghezza=1.5, dash=None):
+        fig.add_trace(go.Scatter(x=xs, y=ys, mode='lines', line=dict(color=col, width=larghezza, dash=dash),
+                                 opacity=0.6, hoverinfo='skip', showlegend=False))
+
+    def area(rovescia):
+        def X(v):
+            return 40.0 - v if rovescia else v
+        for raggio, dash, lw in ((6.0, None, 1.6), (9.0, 'dash', 1.3)):
+            t = np.linspace(0, math.pi / 2, 60)
+            for lato in (-1, 1):
+                yy = lato * (1.5 + raggio * np.sin(t))
+                xx = np.array([X(v) for v in raggio * np.cos(t)])
+                ok = np.abs(yy) <= 10.0
+                linea(list(yy[ok]), list(xx[ok]), lw, dash)
+            linea([-1.5, 1.5], [X(raggio), X(raggio)], lw, dash)
+        linea([-0.5, 0.5], [X(7), X(7)], 2.2)
+        fig.add_shape(type='rect', x0=-1.5, x1=1.5, y0=X(0), y1=X(0) + (-0.45 if rovescia else 0.45),
+                      fillcolor='#c9ced8' if rovescia else '#d9342b', line=dict(width=0))
+    fig.add_shape(type='rect', x0=-10, x1=10, y0=0, y1=lunghezza, fillcolor='#eef2f8', line=dict(color=col, width=1.6), layer='below')
+    area(False)
+    if intero:
+        area(True)
+        linea([-10, 10], [20, 20], 1.6)
+    d = df.copy()
+    for esito, colore in COORD_COLORI_ESITO.items():
+        s = d[d['esito'] == esito]
+        if s.empty:
+            continue
+        testi = []
+        for _, r in s.iterrows():
+            righe = [f"<b>{r.get('tiratore') or 'Shooter n/a'}</b>"]
+            if r.get('squadra_tiratore'):
+                righe.append(f"Team: {r['squadra_tiratore']}")
+            if bool(r.get('porta_vuota')):
+                righe.append("Shot type: empty goal")
+            else:
+                righe.append(f"Shot type (micro-sector): {r.get('microsettore') or 'n/a'}")
+                righe.append(f"Goal sector: {r.get('settore_porta') or 'n/a'}")
+                if r.get('portiere'):
+                    righe.append(f"Goalkeeper: {r['portiere']}")
+            righe.append(f"Outcome: {esito}")
+            if r.get('minuto'):
+                righe.append(f"Minute: {r['minuto']}" + (f" · score {r['punteggio']}" if r.get('punteggio') else ''))
+            righe.append(f"Position: x {float(r['x']):.1f} m · y {float(r['y']):+.1f} m")
+            testi.append("<br>".join(righe))
+        fig.add_trace(go.Scatter(
+            x=s['y'].astype(float), y=s['x'].astype(float), mode='markers', name=esito,
+            marker=dict(size=10, color=colore, line=dict(color='white', width=1)),
+            text=testi, hovertemplate="%{text}<extra></extra>"))
+    fig.update_xaxes(range=[-10.6, 10.6], tickvals=[-10, -5, 0, 5, 10], zeroline=False, showgrid=False,
+                     title_text='left  ←  y (m)  →  right', constrain='domain')
+    fig.update_yaxes(range=[lunghezza + 0.3, -0.9], zeroline=False, showgrid=False, scaleanchor='x', scaleratio=1,
+                     tickvals=[0, 6, 9, 15] if not intero else [0, 10, 20, 30, 40], title_text='x: distance from the goal line (m)')
+    fig.update_layout(height=560 if not intero else 900, margin=dict(l=50, r=10, t=10, b=50), plot_bgcolor='white',
+                      legend=dict(orientation='h', yanchor='top', y=-0.12, xanchor='center', x=0.5), hoverlabel=dict(align='left'))
+    return fig
+
+
 def _coord_figura_celle(df, cella=1, modo='count', minimo=3):
     """Mappa a celle (1 m o 2 m). modo='count' = numero di tiri; modo='pct' = % goal sulle celle con almeno 'minimo' tiri."""
     fig, ax = plt.subplots(figsize=(6.8, 6.6))
@@ -8515,27 +8580,28 @@ def sezione_mappa_coordinate_partita(nome, data, prefisso, titolo_partita=''):
     vista = st.radio("View:", ["Shot points", "Cells: number of shots", "Cells: goal %"], horizontal=True, key=f"{prefisso}_vista")
     if len(d_n):
         if vista == "Shot points":
-            fig = _coord_figura_punti(d_n)
+            st.caption("Move the mouse over a dot to see shooter, shot type (micro-sector), goal sector, goalkeeper and outcome.")
+            col_m, _ = st.columns([2, 1])
+            with col_m:
+                st.plotly_chart(_coord_plotly_punti(d_n), use_container_width=True, key=f"{prefisso}_plotly_punti")
         else:
-            cella = st.selectbox("Cell size (m)", [1, 2], index=1, key=f"{prefisso}_cella")
-            fig = _coord_figura_celle(d_n, cella=cella, modo='count' if vista == "Cells: number of shots" else 'pct', minimo=1 if cella == 2 else 1)
-        col_m, _ = st.columns([2, 1])
-        with col_m:
-            st.pyplot(fig, use_container_width=True)
-        plt.close(fig)
+            cella = st.selectbox("Cell size (m)", [1, 2], index=0, key=f"{prefisso}_cella")
+            fig = _coord_figura_celle(d_n, cella=cella, modo='count' if vista == "Cells: number of shots" else 'pct', minimo=1)
+            col_m, _ = st.columns([2, 1])
+            with col_m:
+                st.pyplot(fig, use_container_width=True)
+            plt.close(fig)
         if vista == "Cells: goal %":
             st.caption("With a single match the cells hold very few shots: read the percentages with caution.")
     if len(d_e):
         st.markdown("**Empty goal shots (full court)**")
-        fig_e = _coord_figura_punti(d_e, intero=True)
         col_e, _ = st.columns([1, 2])
         with col_e:
-            st.pyplot(fig_e, use_container_width=True)
-        plt.close(fig_e)
+            st.plotly_chart(_coord_plotly_punti(d_e, intero=True), use_container_width=True, key=f"{prefisso}_plotly_eg")
     inc = st.checkbox("Include the shot-location map in the PDF", value=True, key=f"{prefisso}_inc_pdf")
     inc_celle = False
     if inc and len(d_n):
-        inc_celle = st.checkbox("Also include the map of cells (2 m, number of shots)", value=False, key=f"{prefisso}_inc_celle")
+        inc_celle = st.checkbox("Also include the map of cells (1 m, number of shots)", value=False, key=f"{prefisso}_inc_celle")
     if not inc:
         return None
     return {'df': d, 'celle': inc_celle, 'n_totale': len(df), 'n_senza_eg': n_tot_senza}
@@ -8642,7 +8708,7 @@ def mostra_tab_coordinate():
                    f"· goal % = goal / all shots (misses count as shots).")
         vista = st.radio("View:", ["Shot points", "Cells: number of shots", "Cells: goal %"], horizontal=True, key="coord_vista")
         if vista == "Shot points":
-            fig = _coord_figura_punti(df_n)
+            fig = None
         else:
             cc1, cc2 = st.columns(2)
             cella = cc1.selectbox("Cell size (m)", [1, 2], index=0, key="coord_cella")
@@ -8650,8 +8716,12 @@ def mostra_tab_coordinate():
             if vista == "Cells: goal %":
                 minimo = cc2.slider("Minimum shots in a cell to colour it", 1, 30, 3, key="coord_minimo")
             fig = _coord_figura_celle(df_n, cella=cella, modo='count' if vista == "Cells: number of shots" else 'pct', minimo=minimo)
-        st.pyplot(fig, use_container_width=True)
-        plt.close(fig)
+        if fig is None:
+            st.caption("Move the mouse over a dot to see shooter, shot type (micro-sector), goal sector, goalkeeper and outcome.")
+            st.plotly_chart(_coord_plotly_punti(df_n), use_container_width=True, key="coord_plotly_punti")
+        else:
+            st.pyplot(fig, use_container_width=True)
+            plt.close(fig)
         if vista == "Cells: goal %":
             st.caption("Grey cells have fewer shots than the minimum: their percentage would not be reliable yet.")
 
@@ -8675,9 +8745,7 @@ def mostra_tab_coordinate():
         g_eg = int((df_eg['esito'] == 'goal').sum())
         st.caption(f"{len(df_eg)} shots · {g_eg} goal · {int((df_eg['esito'] == 'miss').sum())} miss. "
                    "Empty-goal shots are kept apart: they do not enter the goalkeeper maps above.")
-        fig = _coord_figura_punti(df_eg, intero=True)
-        st.pyplot(fig, use_container_width=True)
-        plt.close(fig)
+        st.plotly_chart(_coord_plotly_punti(df_eg, intero=True), use_container_width=True, key="coord_plotly_eg")
         bordi_e = [0, 15, 20, 25, 30, 35, 41]
         et_e = ['0-15 m', '15-20 m', '20-25 m', '25-30 m', '30-35 m', '35-40 m']
         st.dataframe(_coord_tabella_fasce(df_eg, 'x', bordi_e, et_e), hide_index=True, use_container_width=True)
