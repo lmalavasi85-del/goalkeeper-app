@@ -1169,7 +1169,7 @@ st.set_page_config(
 # ============================================================
 APP_ACCESS_CODE = "GigiGiambaGenna#1"
 
-APP_VERSION = ("v142 - 2026-12-30 - Single Game Analysis, vista Shooters: nuova sezione «Shot locations — player by player»: i punti esatti di tiro (non le celle) di ogni giocatore o di tutta la squadra, con xG pre-shot, xG post-shot ed expected save (1 − xG) di ogni tiro nella finestra del pallino e in una tabella. v141 - 2026-12-30 - Coordinate VAT per giocatore: Shooting Trend (ogni tiratore) e Seasonal Report (ogni portiere) hanno ora la mappa a celle da 1 o 2 m con i colori, la porta con i 9 settori e xG pre-shot e post-shot; passando il mouse su una cella compaiono tiri, esiti, % reale, xG pre e post e il dettaglio per settore di porta; riga \"basata su N partite VAT su M\"; spunta per inserire la mappa nel PDF (una pagina per giocatore o portiere, senza pagine bianche). Solo partite taggate con VAT dal 29-12-2026. v140 - 2026-12-30 - Universal Stats, mappa a celle: accanto al campo la porta con i 9 settori (stessa grafica dell'app, pulsanti T1-T9); scelta una cella e, a piacere, uno o più settori, il pannello mostra xG pre-shot (posizione) e post-shot (posizione + settore) come miscela tra i nostri dati e il v7 di Sergio, con peso n/(n+30). Single Game e Shot Coordinates: nella finestra del pallino anche xG pre e post del singolo tiro (v7). v139 - 2026-12-30 - Universal Stats: nuova mappa a celle (1 o 2 m) di tutte le partite con coordinate VAT, con filtri per squadra, microsettore e portiere; cliccando una cella (o più celle) si vedono tiri, % di goal e le tabelle per microsettore (con l'xG v7) e per settore di porta. v138 - 2026-12-30 - Single Game Analysis: nuova mappa dei punti esatti di tiro (coordinate VAT) con filtri per squadra e portiere; passando il mouse su un pallino compaiono tiratore, microsettore, settore di porta, esito e portiere; celle da 1 m (anche nel PDF); EG sul campo intero; inseribile nel PDF della partita (spunta). v137 - 2026-12-30 - Il caricamento delle partite accetta anche il progetto .vc (oltre all'Excel): stessi dati, un passaggio in meno, e le coordinate dei tiri entrano da sole se ci sono. v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
+APP_VERSION = ("v144 - 2026-12-30 - Nuova mappa «Shot chart by area» (stile Rux): il campo diviso in aree (fascia di distanza × angolo del microsettore) colorate per % di goal, con goal/tiri, media di riferimento (Ø) e frequenza (F), e sotto le celle da 1 m in grigio; riga con distanza media, inclinazione e centralità; 7 metri e contropiedi esclusi (spunta per includerli). In Universal Stats e, per ogni tiratore e portiere, in Shooting Trend e Seasonal, con spunta per il PDF (pagina propria). v143 - 2026-12-30 - xG da coordinate a gerarchia (proposta di Sergio e Rux): nel pre-shot la cella pesa sul microsettore (v7 corretto con i nostri tiri) e questo sul v7, così con pochi tiri prevale la zona sulla singola posizione; nel post-shot la posizione è l'area (fascia di distanza 0-4, 4-6, poi un metro alla volta fino a 11+ m, per l'angolo del microsettore taggato) incrociata con i settori T1-T9. Pannelli di Universal Stats, Shooting Trend e Seasonal aggiornati. v142 - 2026-12-30 - Single Game Analysis, vista Shooters: nuova sezione «Shot locations — player by player»: i punti esatti di tiro (non le celle) di ogni giocatore o di tutta la squadra, con xG pre-shot, xG post-shot ed expected save (1 − xG) di ogni tiro nella finestra del pallino e in una tabella. v141 - 2026-12-30 - Coordinate VAT per giocatore: Shooting Trend (ogni tiratore) e Seasonal Report (ogni portiere) hanno ora la mappa a celle da 1 o 2 m con i colori, la porta con i 9 settori e xG pre-shot e post-shot; passando il mouse su una cella compaiono tiri, esiti, % reale, xG pre e post e il dettaglio per settore di porta; riga \"basata su N partite VAT su M\"; spunta per inserire la mappa nel PDF (una pagina per giocatore o portiere, senza pagine bianche). Solo partite taggate con VAT dal 29-12-2026. v140 - 2026-12-30 - Universal Stats, mappa a celle: accanto al campo la porta con i 9 settori (stessa grafica dell'app, pulsanti T1-T9); scelta una cella e, a piacere, uno o più settori, il pannello mostra xG pre-shot (posizione) e post-shot (posizione + settore) come miscela tra i nostri dati e il v7 di Sergio, con peso n/(n+30). Single Game e Shot Coordinates: nella finestra del pallino anche xG pre e post del singolo tiro (v7). v139 - 2026-12-30 - Universal Stats: nuova mappa a celle (1 o 2 m) di tutte le partite con coordinate VAT, con filtri per squadra, microsettore e portiere; cliccando una cella (o più celle) si vedono tiri, % di goal e le tabelle per microsettore (con l'xG v7) e per settore di porta. v138 - 2026-12-30 - Single Game Analysis: nuova mappa dei punti esatti di tiro (coordinate VAT) con filtri per squadra e portiere; passando il mouse su un pallino compaiono tiratore, microsettore, settore di porta, esito e portiere; celle da 1 m (anche nel PDF); EG sul campo intero; inseribile nel PDF della partita (spunta). v137 - 2026-12-30 - Il caricamento delle partite accetta anche il progetto .vc (oltre all'Excel): stessi dati, un passaggio in meno, e le coordinate dei tiri entrano da sole se ci sono. v136 - 2026-12-30 - Nuova scheda «Shot Coordinates»: GPIA legge i progetti .vc taggati con VAT e salva il punto esatto di rilascio di ogni tiro (anche gli EG sul campo intero), con mappa a celle da 1 o 2 m, tabelle per distanza e angolo e CSV; ogni partita sostituisce la precedente, niente doppioni. v135 - 2026-12-29 - PDF della partita: la riga xG per portiere ora arriva davvero nel PDF quando la casella è accesa. v134 - 2026-12-29 - Il tiratore compare nella sequenza dei tiri (collegato dai dati head-to-head); casella «Include xG in the PDF» accanto ai pulsanti che generano i PDF. v133 - 2026-12-29 - Single Game, sequenza dei tiri: aggiunti tiratore, settore di porta e xG per tiro (pre e post, due decimali); tolta la scritta «experimental»; indicatore «in PDF: yes/no» accanto all'xG. v132 - 2026-12-29 - xG anche nei totali di Single Game e Seasonal, nello Shooting Trend, in Tag & Go e nei PDF dei tiratori e di Tag & Go (sempre con le due spunte). v131 - 2026-12-29 (correzione errore con celle vuote nel settore di porta) - Valori S.P. aggiornati al modello di Sergio v7 (i vecchi restano nel profilo \"S.P. Value (old)\"); xG sperimentale: interruttori nella barra laterale per mostrarlo e per includerlo (o no) nei PDF; riga xG nelle schede dei portieri (Single Game, Seasonal) e nelle tabelle di Universal Stats. v130 - 2026-12-29 - Universal Stats: nuovo modello xG pre-shot e post-shot di Sergio (sperimentale, uso interno): valore per ogni tiro, tabelle per portieri e tiratori, tabella di consultazione. v129 - 2026-12-28 - Universal Stats: in cima la nuova Universal Shot Map (campo + porta cliccabili) su tutto il database, con i filtri per campionato, date o partite a scelta; le mappe si possono salvare e inserire nel PDF di Universal Stats. v128 - 2026-12-26 - Import roster pack: il pacchetto può contenere anche il logo della squadra (logo.jpg o logo.png), impostato con un segno di spunta. v127 - 2026-12-25 - Shooting Trend, Team: importazione in blocco delle note del coach (tendenze di tiro) da un PDF o .txt, una sezione per giocatore, con anteprima modificabile. v126 - 2026-12-25 - Identify Players: nuova funzione \"Correct a name spelling\" per correggere un nome scritto male (es. Erdogna → Erdogan) ovunque, con foto e dati del profilo. v125 - 2026-12-24 - Import roster: dati dei profili e link clip ora compaiono subito nelle schede dopo l'importazione (prima si vedevano solo le foto). v124 - 2026-12-24 - Shooting Trend, Team: importazione in blocco del roster (scheda, foto, link clip) da un pacchetto preparato con Claude. v123 - 2026-12-01 - Nomi file con lettere straniere (es. \"Wybrzeże Gdańsk-KPR Ostrovia 28-11-2026.xlsx\"): ora riconosciuti. v122 - 2026-11-30 - Seasonal Report: i radar Save % ed Efficiency % (con i filtri scelti) si possono salvare e inserire nel PDF stagionale del portiere. v121 - 2026-11-28 - Mappa del campo a schermo (Single Match e altre sezioni): le scritte dei settori non si spostano più (figura salvata alla stessa risoluzione con cui è disegnata). v120 - 2026-11-23 - Shooting Trend, vista Team: per i giocatori in più squadre si sceglie quali partite alimentano mappe e PDF (solo questa squadra, tutte, una lega, date, a scelta); i totali di squadra non cambiano. v119 - 2026-11-23 - Shooting Trend, vista Giocatore: scelta del perimetro delle partite (tutte le disponibili, una lega, un intervallo di date, partite a scelta) valida anche per il PDF; il giocatore che cambia squadra resta un'unica identità. v118 - 2026-11-22 - Nomi file con cifre nel nome squadra (es. \"H71-Ostrovia 21-11-2026\") ora riconosciuti. v117 - 2026-11-22 - Seasonal Report e Single Game: utilizzo dei portieri (quota dei tiri subiti dalla squadra); PDF partita: grafici di utilizzo e confronto team portieri, nuova impaginazione senza vuoti (grafici elastici, una pagina di statistiche per portiere). v116 - 2026-11-21 - Corretto errore \"DuplicateElementKey\" nei radar (filtro per campionato con più campionati). v115 - 2026-11-21 - Universal Stats: filtro sullo scarto (da -5 a +5 goal) per i grafici \"Does the better goalkeeping team win?\". v114 - 2026-11-18 - Mappa del campo con misura esplicita (uguale in Seasonal e Shooting Report). v113 - 2026-11-18 - Radar portieri (Seasonal Report) e tiratori (Shooting Trend); confronto team portieri (Single Game); vittorie vs % parata/efficacia (Universal Stats). v112 - 2026-11-17 - Training Sessions: i link degli esercizi si ordinano sempre da soli per numero (a schermo, nel salvataggio e nel PDF). v111 - 2026-11-17 - Shooting Trend (Team): torte del volume di tiro per giocatore anche per Money Time e Passive Play (schermo e PDF). v110 - 2026-11-17 - Shooting Trend (vista Team): grafico a torta del volume di tiro per giocatore (a schermo e nel PDF). v109 - 2026-11-15 - classifiche: la % mostrata coincide con quella usata per ordinare (niente doppio arrotondamento). v108 - 2026-11-14 - PDF partita: una pagina per ogni portiere (porta + campo, stesso schema della generale, più grandi); mappa del campo a video con proporzione fissa (non si stira più). v107 - 2026-11-07 - PDF partita: con un solo portiere la mappa generale coincide con la sua (una sola mappa, con la nota); con 2 o più portieri una pagina per la generale e una per i singoli; niente pagina bianca. "
     "v106 - 2026-11-06 - Porta: in ogni riquadro g/s/m (es. 2g 4s 3m) e totale g/s/m sopra la porta, ovunque nell'app e nei PDF. "
     "v105 - 2026-11-06 - Portieri: porta e campo contano tutti i tiri (anche i fuori) come efficienza; didascalia Expected efficiency / Real; cornice verde-gialla-rossa. "
     "v104 - 2026-11-06 - Campo generale: il dato (g/t) sempre sotto la percentuale. "
@@ -8792,32 +8792,104 @@ def _coord_riepilogo_celle(d):
     return n, g, sv, ms, t_micro, t_sett, senza_settore
 
 
-def _coord_valutazione(sel, settori=None, tab=None):
-    """Valori per un gruppo di tiri. Pre-shot: tutti i tiri del gruppo. Post-shot: solo i tiri con settore di porta
-    (e, se indicati, solo quelli nei settori scelti). 'Reale' = goal / tiri; 'v7' = media dei valori di Sergio per quegli
-    stessi tiri; 'finale' = miscela con peso dei nostri dati n/(n+K)."""
+COORD_FASCE_DISTANZA = [(0, 4, "0-4 m"), (4, 6, "4-6 m"), (6, 7, "6-7 m"), (7, 8, "7-8 m"), (8, 9, "8-9 m"),
+                        (9, 10, "9-10 m"), (10, 11, "10-11 m"), (11, 999, "11+ m")]
+
+
+def _coord_fascia_distanza(dist):
+    """Fascia di distanza (dal centro porta) secondo Sergio: fino a 4 m, 4-6 m, poi un metro alla volta fino a 11 m e oltre."""
+    try:
+        v = float(dist)
+    except (TypeError, ValueError):
+        return None
+    if v != v:
+        return None
+    for lo, hi, et in COORD_FASCE_DISTANZA:
+        if lo <= v < hi:
+            return et
+    return None
+
+
+def _coord_angolo_da_micro(micro):
+    """Parte angolare del microsettore taggato: 9m2,5 -> '2,5'; bt1 -> '1'; lw2 -> 'lw2'; 7m -> '7m'. L'angolo si prende dal tag
+    (non dalle coordinate) così posizione e maschera non si contraddicono."""
+    m = str(micro or '').strip().lower()
+    if not m:
+        return None
+    mm = re.fullmatch(r'(?:6m|9m|bt|fb)(\d(?:,5)?)', m)
+    if mm:
+        return mm.group(1)
+    return m   # lw1, lw2, rw1, rw2, 7m
+
+
+def _coord_area(micro, dist):
+    """Area = fascia di distanza x angolo (dal tag). None se manca uno dei due."""
+    f = _coord_fascia_distanza(dist)
+    a = _coord_angolo_da_micro(micro)
+    return f"{f} · {a}" if f and a else None
+
+
+def _coord_universo():
+    """Tutti i tiri con punto (porta vuota esclusa) di tutte le partite: la base per le stime di posizione."""
+    df = df_coordinate_da_db(st.session_state.get('coordinate_tiri') or {})
+    return df[df['x'].notna() & df['y'].notna() & ~df['porta_vuota']].copy()
+
+
+def _coord_stime_micro(universo, tab):
+    """Stima per microsettore = nostra % reale mescolata al v7 con peso n/(n+K): il livello di mezzo tra cella e v7."""
+    stime = {}
+    if universo is None or universo.empty:
+        return stime
+    for micro, sub in universo.groupby('microsettore'):
+        if not micro:
+            continue
+        n = len(sub)
+        reale = float((sub['esito'] == 'goal').sum()) / n
+        v7 = tab['pre'].get(micro)
+        stime[micro] = reale if v7 is None else (n * reale + COORD_PESO_K * v7) / (n + COORD_PESO_K)
+    return stime
+
+
+def _coord_valutazione(sel, settori=None, tab=None, universo=None):
+    """Valori per un gruppo di tiri, a gerarchia. PRE-SHOT: cella (tiri scelti) -> microsettore (nostri dati) -> v7. Il valore finale e'
+    peso x % reale + (1 - peso) x riferimento, peso = n/(n+K); il riferimento e' la stima del microsettore (a sua volta v7 + nostri dati).
+    POST-SHOT: posizione = AREA (fascia di distanza x angolo) dei tiri scelti, incrociata con i settori T1-T9; prima del riferimento v7.
+    Senza 'universo' i nostri dati sono solo quelli del gruppo (come prima)."""
     tab = tab or _xg_tabella_attiva()
     out = {}
     n = len(sel)
     g = int((sel['esito'] == 'goal').sum()) if n else 0
-    ref_pre = sel['microsettore'].map(tab['pre']).astype(float).mean() if n else np.nan
+    stime = _coord_stime_micro(universo, tab)
+    ref_v7 = sel['microsettore'].map(tab['pre']).astype(float).mean() if n else np.nan
+    ref_pre = sel['microsettore'].map(lambda m: stime.get(m, tab['pre'].get(m))).astype(float).mean() if n else np.nan
     reale = g / n if n else np.nan
     w = n / (n + COORD_PESO_K) if n else 0.0
     fin = (w * reale + (1 - w) * ref_pre) if (n and not np.isnan(ref_pre)) else (reale if n else np.nan)
-    out['pre'] = {'n': n, 'g': g, 'reale': reale, 'v7': ref_pre, 'w': w, 'finale': fin}
+    out['pre'] = {'n': n, 'g': g, 'reale': reale, 'v7': ref_v7, 'micro': ref_pre, 'w': w, 'finale': fin}
     con_sett = sel[sel['settore_porta'].astype(str).str.fullmatch(r'T[1-9]')]
     out['senza_settore'] = n - len(con_sett)
+    aree = None
+    if universo is not None and not universo.empty and n:
+        aree = {_coord_area(m, d_) for m, d_ in zip(sel['microsettore'], sel['dist'])}
+        aree.discard(None)
+    if aree:
+        uu = universo[universo['settore_porta'].astype(str).str.fullmatch(r'T[1-9]')]
+        uu = uu[[_coord_area(m, d_) in aree for m, d_ in zip(uu['microsettore'], uu['dist'])]]
+        grp = uu
+    else:
+        grp = con_sett
     if settori:
-        con_sett = con_sett[con_sett['settore_porta'].isin(settori)]
-    n2 = len(con_sett)
-    g2 = int((con_sett['esito'] == 'goal').sum()) if n2 else 0
-    vals = [_coord_xg_tiro(m, t, tab)[1] for m, t in zip(con_sett['microsettore'], con_sett['settore_porta'])]
+        grp = grp[grp['settore_porta'].isin(settori)]
+    n2 = len(grp)
+    g2 = int((grp['esito'] == 'goal').sum()) if n2 else 0
+    vals = [_coord_xg_tiro(m, t, tab)[1] for m, t in zip(grp['microsettore'], grp['settore_porta'])]
     vals = [v for v in vals if v is not None]
     ref_post = float(np.mean(vals)) if vals else np.nan
     reale2 = g2 / n2 if n2 else np.nan
     w2 = n2 / (n2 + COORD_PESO_K) if n2 else 0.0
     fin2 = (w2 * reale2 + (1 - w2) * ref_post) if (n2 and not np.isnan(ref_post)) else (reale2 if n2 else np.nan)
-    out['post'] = {'n': n2, 'g': g2, 'reale': reale2, 'v7': ref_post, 'w': w2, 'finale': fin2}
+    out['post'] = {'n': n2, 'g': g2, 'reale': reale2, 'v7': ref_post, 'w': w2, 'finale': fin2,
+                   'aree': sorted(aree) if aree else []}
     return out
 
 
@@ -8830,14 +8902,14 @@ def _coord_tabella_valutazione(val, con_settore_scelto):
         return f"indicative only ({n} shot{'s' if n != 1 else ''})" if n < COORD_PESO_K else "ok"
     righe = []
     p = val['pre']
-    righe.append({'Level': 'Pre-shot (position)', 'Shots': p['n'], 'Goal': p['g'], 'Real goal %': pc(p['reale']),
-                  'v7 reference': pc(p['v7']), 'Weight of our data': pc(p['w']), 'Final xG': pc(p['finale']),
-                  'Reliability': affidabilita(p['n'])})
+    righe.append({'Level': 'Pre-shot (cell)', 'Shots': p['n'], 'Goal': p['g'], 'Real goal %': pc(p['reale']),
+                  'v7 reference': pc(p['v7']), 'Micro-sector level': pc(p.get('micro', p['v7'])),
+                  'Weight of our data': pc(p['w']), 'Final xG': pc(p['finale']), 'Reliability': affidabilita(p['n'])})
     q = val['post']
-    nome = 'Post-shot (position + goal sector)' if con_settore_scelto else 'Post-shot (all goal sectors)'
+    nome = 'Post-shot (area + goal sector)' if con_settore_scelto else 'Post-shot (area, all goal sectors)'
     righe.append({'Level': nome, 'Shots': q['n'], 'Goal': q['g'], 'Real goal %': pc(q['reale']),
-                  'v7 reference': pc(q['v7']), 'Weight of our data': pc(q['w']), 'Final xG': pc(q['finale']),
-                  'Reliability': affidabilita(q['n'])})
+                  'v7 reference': pc(q['v7']), 'Micro-sector level': '—',
+                  'Weight of our data': pc(q['w']), 'Final xG': pc(q['finale']), 'Reliability': affidabilita(q['n'])})
     return pd.DataFrame(righe)
 
 
@@ -8877,9 +8949,11 @@ def sezione_universal_celle(partite_selezionate=None):
     if d.empty:
         st.info("No shots with these filters.")
         return
-    _pannello_celle(d, 'uc')
+    _pannello_celle(d, 'uc', universo=df_all)
+    st.markdown("**Shot chart by area** (Rux-style: areas by distance band × angle)")
+    sezione_mappa_aree(d, 'uc', universo=df_all)
 
-def _pannello_celle(d, pref, annidato=False):
+def _pannello_celle(d, pref, annidato=False, universo=None):
     """Mappa a celle + porta con i 9 settori + pannello xG pre/post per i tiri 'd' (DataFrame di coordinate senza porta vuota).
     pref = prefisso dei widget (così lo stesso pannello vive in più punti dell'app). annidato=True: niente expander
     (la sezione è già dentro un expander). Restituisce la misura della cella scelta (1 o 2 m)."""
@@ -8954,12 +9028,16 @@ def _pannello_celle(d, pref, annidato=False):
     # ---- pannello ----
     st.markdown("**" + (f"{len(selezione)} cell(s) selected" if selezione else "All the shots above") +
                 (f" · goal sector(s): {', '.join(sorted(settori_sel))}" if settori_sel else "") + "**")
-    val = _coord_valutazione(base, settori_sel or None)
+    val = _coord_valutazione(base, settori_sel or None, universo=universo)
     st.dataframe(_coord_tabella_valutazione(val, bool(settori_sel)), hide_index=True, use_container_width=True)
-    st.caption(f"Final xG = weight × our real goal % + (1 − weight) × v7 reference, with weight = shots / (shots + {COORD_PESO_K}). "
-               "With few shots the weight is tiny and the value stays on Sergio's v7: a single shot practically does not count. "
-               "Pre-shot uses every shot of the cell(s); post-shot uses only shots with a goal sector"
-               + (f" ({val['senza_settore']} shot(s) without a goal sector are left out of the post-shot)." if val['senza_settore'] else "."))
+    st.caption(f"Final xG = weight × real goal % + (1 − weight) × reference, with weight = shots / (shots + {COORD_PESO_K}). "
+               "Pre-shot: the reference is the micro-sector level, which is itself Sergio's v7 corrected by our own shots of that micro-sector "
+               "(cell → micro-sector → v7): with few shots in a cell the micro-sector prevails over the single position. "
+               "Post-shot: the position is the area (distance band × angle taken from the micro-sector tag) of the selected cell(s), "
+               "crossed with the goal sector, so it uses all the shots of those areas, not only those of the cell. "
+               "Post-shot uses only shots with a goal sector"
+               + (f" ({val['senza_settore']} shot(s) of the selection without a goal sector are left out)." if val['senza_settore'] else ".")
+               + (" Areas in the selection: " + ", ".join(val['post']['aree']) + "." if 0 < len(val['post'].get('aree', [])) <= 6 else ""))
     n, g, sv, ms, t_micro, t_sett, senza = _coord_riepilogo_celle(base)
     st.markdown(f"**{n} shots · {g} goal · {sv} save · {ms} miss · goal % = {100.0 * g / max(n, 1):.1f}%** (misses count as shots)")
     st.markdown("**By micro-sector** (xG v7 % = Sergio's pre-shot value for that micro-sector, for comparison)")
@@ -9051,11 +9129,15 @@ def sezione_mappa_celle_persona(ruolo, id_persona, pref, partite_scope=None, n_p
         st.caption(f"Based on {n_part} VAT match(es){tot} in this selection. Coordinates exist only for matches tagged with VAT "
                    f"from {COORD_DATA_INIZIO_IT} onward, so the other matches are not on the map. Empty-goal shots are not included.")
         st.markdown("**" + _coord_riga_riepilogo_persona(d, ruolo) + "**")
-        cella = _pannello_celle(d, pref, annidato=True)
+        universo_p = _coord_universo()
+        cella = _pannello_celle(d, pref, annidato=True, universo=universo_p)
         inc = st.checkbox("Include this map in the PDF", value=False, key=f"{pref}_inc_pdf",
                           help="Adds a page with the cells map, the goal sectors and the xG pre/post values.")
-        if inc:
-            return {'df': d, 'cella': cella, 'ruolo': ruolo, 'nome': id_persona, 'n_partite': n_part, 'n_scope': n_partite_scope}
+        st.markdown("**Shot chart by area**")
+        opz_aree = sezione_mappa_aree(d, pref, universo=universo_p, annidato=True, con_pdf=True)
+        if inc or opz_aree:
+            return {'df': d, 'cella': cella, 'ruolo': ruolo, 'nome': id_persona, 'n_partite': n_part, 'n_scope': n_partite_scope,
+                    'celle_pdf': bool(inc), 'aree_pdf': opz_aree}
     return None
 
 
@@ -9064,6 +9146,8 @@ def _coord_flowables_persona_pdf(info, sezione_stile, stili):
     d = info['df']
     if d is None or d.empty:
         return []
+    if not info.get('celle_pdf', True):
+        return _coord_flowables_aree_pdf(info, sezione_stile, stili)
     cella = info.get('cella', 1)
     ruolo = info.get('ruolo', 'tiratore')
     elementi = [Paragraph(f"Shot Location Map — {info['nome']}", sezione_stile)]
@@ -9081,14 +9165,34 @@ def _coord_flowables_persona_pdf(info, sezione_stile, stili):
     riga.setStyle(TableStyle([('VALIGN', (0, 0), (-1, -1), 'TOP'), ('ALIGN', (0, 0), (-1, -1), 'CENTER')]))
     elementi.append(riga)
     elementi.append(Spacer(1, 0.2 * cm))
-    val = _coord_valutazione(d, None)
+    val = _coord_valutazione(d, None, universo=_coord_universo())
     elementi.append(_df_to_reportlab_table(_coord_tabella_valutazione(val, False), font_size=7))
     elementi.append(Spacer(1, 0.25 * cm))
     elementi.append(Paragraph(
-        f"Final xG = weight × real goal % + (1 − weight) × v7 reference, weight = shots / (shots + {COORD_PESO_K}); "
-        "with few shots the value stays close to the v7 reference. Post-shot uses only shots with a goal sector. "
+        f"Final xG = weight × real goal % + (1 − weight) × reference, weight = shots / (shots + {COORD_PESO_K}). "
+        "Pre-shot reference: micro-sector level (v7 corrected by our own data); post-shot: area (distance band × angle) and goal sector. "
         "Goal map: goal / shots for each sector.", ParagraphStyle('NotaCoordPers', parent=stili['Normal'], fontSize=7.5,
                                                               textColor=colors.HexColor('#555555'))))
+    if info.get('aree_pdf'):
+        elementi.append(PageBreak())
+        elementi.extend(_coord_flowables_aree_pdf(info, sezione_stile, stili))
+    return elementi
+
+
+def _coord_flowables_aree_pdf(info, sezione_stile, stili):
+    op = info.get('aree_pdf')
+    if not op:
+        return []
+    tot = f" out of {info['n_scope']}" if info.get('n_scope') else ""
+    elementi = [Paragraph(f"Shot Chart by Area — {info['nome']}", sezione_stile),
+                Paragraph(f"Based on {info['n_partite']} VAT match(es){tot} in this report (coordinates exist only for matches tagged with VAT, "
+                          f"from {COORD_DATA_INIZIO_IT} onward). " + op['riga'] + ". "
+                          + ("" if op['speciali'] else "7 m and fast breaks are not included. ")
+                          + "Each box: goal/shots and %, Ø = goal % of all VAT shots of that area, F = share of the shots shown. "
+                          "Areas = distance band × angle of the micro-sector; grey squares = 1 m cells (darker = more shots).", stili['Normal']),
+                Spacer(1, 0.2 * cm),
+                _immagine_da_figura_matplotlib(_coord_figura_aree(op['aree'], op['d'], op['minimo']), 17.0, 13.2)]
+    elementi[-1].hAlign = 'CENTER'
     return elementi
 
 
@@ -9158,6 +9262,186 @@ def sezione_punti_tiratori_partita(nome, data, squadra=None, id_giocatore=None, 
         col_e, _ = st.columns([3, 2])
         with col_e:
             st.plotly_chart(_coord_plotly_punti(d_e, intero=True), use_container_width=True, key=f"{pref}_plotly_eg_{scelto}")
+
+
+# ============================================================
+# v144: "Shot chart by area" (stile Rux): le aree (fascia di distanza x angolo del microsettore) colorate per % di goal,
+# con goal/tiri, media di riferimento (Ø) e frequenza (F); sotto, in grigio, le celle da 1 m. 7 metri e contropiedi esclusi di default.
+# ============================================================
+COORD_BOX_L = 3.7   # larghezza (m, asse y) di un riquadro d'area
+COORD_BOX_H = 2.1   # altezza (m, asse x)
+
+
+def _coord_e_speciale(micro):
+    m = str(micro or '').strip().lower()
+    return m == '7m' or m.startswith('fb')
+
+
+def _coord_layout_aree(df, universo=None, includi_speciali=False, minimo=3):
+    """Calcola le aree e la posizione dei riquadri (centroide dei tiri, spostato quanto basta perché non si sovrappongano)."""
+    d = df.copy()
+    if not includi_speciali:
+        d = d[~d['microsettore'].map(_coord_e_speciale)]
+    d['area'] = [_coord_area(m, x) for m, x in zip(d['microsettore'], d['dist'])]
+    d = d[d['area'].notna()]
+    if d.empty:
+        return [], d
+    uni = universo if universo is not None else d
+    uni = uni.copy()
+    if not includi_speciali:
+        uni = uni[~uni['microsettore'].map(_coord_e_speciale)]
+    uni['area'] = [_coord_area(m, x) for m, x in zip(uni['microsettore'], uni['dist'])]
+    media_ref = uni.groupby('area')['esito'].apply(lambda v: float((v == 'goal').mean())).to_dict()
+    tab = _xg_tabella_attiva()
+    totale = len(d)
+    aree = []
+    for nome, sub in d.groupby('area'):
+        n = len(sub)
+        g = int((sub['esito'] == 'goal').sum())
+        pre = sub['microsettore'].map(tab['pre']).astype(float).dropna()
+        post = [v for v in (_coord_xg_tiro(m, t, tab)[1] for m, t in zip(sub['microsettore'], sub['settore_porta'])) if v is not None]
+        aree.append({'area': nome, 'n': n, 'g': g, 'pct': 100.0 * g / n, 'rif': 100.0 * media_ref.get(nome, g / n),
+                     'freq': 100.0 * n / totale, 'cx': float(sub['y'].astype(float).mean()), 'cy': float(sub['x'].astype(float).mean()),
+                     'xg_pre': float(pre.mean()) if len(pre) else None, 'xg_post': float(np.mean(post)) if post else None,
+                     'colorato': n >= minimo})
+    # posizionamento senza sovrapposizioni: le aree con più tiri restano dove sono, le altre si spostano al posto libero più vicino
+    aree.sort(key=lambda a: -a['n'])
+    messi = []
+    w, h = COORD_BOX_L, COORD_BOX_H
+    for a in aree:
+        migliore = None
+        for raggio in np.arange(0.0, 9.0, 0.25):
+            cand = []
+            passi = 1 if raggio == 0 else max(8, int(raggio * 8))
+            for k in range(passi):
+                ang = 2 * math.pi * k / passi
+                px = min(max(a['cx'] + raggio * math.cos(ang), -10.0 + w / 2), 10.0 - w / 2)
+                py = min(max(a['cy'] + raggio * math.sin(ang), 0.2 + h / 2), 16.6 - h / 2)
+                if all(abs(px - q[0]) >= w + 0.05 or abs(py - q[1]) >= h + 0.05 for q in messi):
+                    cand.append((math.hypot(px - a['cx'], py - a['cy']), px, py))
+            if cand:
+                migliore = min(cand)
+                break
+        a['bx'], a['by'] = (migliore[1], migliore[2]) if migliore else (a['cx'], a['cy'])
+        messi.append((a['bx'], a['by']))
+    return aree, d
+
+
+def _coord_riga_forma(d):
+    """Distanza media, inclinazione e centralità (come nella mappa di Rux), dai punti di tiro."""
+    dist = float(d['dist'].astype(float).mean())
+    ang = d['ang_asse'].astype(float)
+    firmato = np.where(d['y'].astype(float) >= 0, ang, -ang)
+    incl = float(np.mean(firmato))
+    lato = "right" if incl > 0 else "left"
+    centr = 90.0 - float(ang.mean())
+    return f"Avg. distance: {dist:.1f} m · Tilt: {abs(incl):.1f}° {lato} · Centrality: {centr:.1f}° (90° = all central, 0° = all on the wings)"
+
+
+def _coord_plotly_aree(aree, d, minimo=3):
+    col = '#2b3445'
+    fig = go.Figure()
+    fig.add_shape(type='rect', x0=-10, x1=10, y0=0, y1=16.8, fillcolor='#eef2f8', line=dict(color=col, width=1.6), layer='below')
+    # celle da 1 m in grigio (frequenza)
+    c = d.assign(_cx=np.floor(d['x'].astype(float)).astype(int), _cy=np.floor(d['y'].astype(float) + 10.0).astype(int))
+    g = c.groupby(['_cx', '_cy']).size().reset_index(name='n')
+    vmax = max(int(g['n'].max()), 1)
+    gr = plt.get_cmap('Greys')
+    for _, r in g.iterrows():
+        fig.add_shape(type='rect', x0=r['_cy'] - 10.0, x1=r['_cy'] - 9.0, y0=r['_cx'], y1=r['_cx'] + 1,
+                      fillcolor=matplotlib.colors.to_hex(gr(0.12 + 0.5 * r['n'] / vmax)), line=dict(color='white', width=0.5), layer='above', opacity=0.8)
+    cm_ = plt.get_cmap('RdYlGn')
+    xs, ys, testi, colori, hover = [], [], [], [], []
+    for a in aree:
+        colore = matplotlib.colors.to_hex(cm_(a['pct'] / 100.0)) if a['colorato'] else '#d9dde5'
+        fig.add_shape(type='rect', x0=a['bx'] - COORD_BOX_L / 2, x1=a['bx'] + COORD_BOX_L / 2,
+                      y0=a['by'] - COORD_BOX_H / 2, y1=a['by'] + COORD_BOX_H / 2, fillcolor=colore,
+                      line=dict(color='#2b3445', width=1), layer='above')
+        xs.append(a['bx'])
+        ys.append(a['by'])
+        testi.append(f"<b>{a['g']}/{a['n']} ({a['pct']:.0f}%)</b><br>Ø {a['rif']:.0f}% · F {a['freq']:.0f}%")
+        colori.append(_coord_colore_testo(colore))
+        hover.append(f"<b>Area {a['area']}</b><br>Shots: {a['n']} · goal: {a['g']} · goal %: {a['pct']:.0f}%<br>"
+                     f"Ø reference (all VAT shots of this area): {a['rif']:.0f}%<br>Frequency: {a['freq']:.0f}% of the shots shown<br>"
+                     + (f"xG pre-shot (v7): {100 * a['xg_pre']:.0f}%<br>" if a['xg_pre'] is not None else "")
+                     + (f"xG post-shot (v7): {100 * a['xg_post']:.0f}%" if a['xg_post'] is not None else "xG post-shot (v7): n/a")
+                     + ("" if a['colorato'] else f"<br><i>fewer than {minimo} shots: not coloured</i>"))
+    fig.add_trace(go.Scatter(x=xs, y=ys, mode='text', text=testi, textfont=dict(size=11, color=colori), hoverinfo='skip', showlegend=False))
+    fig.add_trace(go.Scatter(x=xs, y=ys, mode='markers', text=hover, hovertemplate="%{text}<extra></extra>",
+                             marker=dict(symbol='square', size=60, color='black', opacity=0.01), showlegend=False))
+    fig.add_trace(go.Scatter(x=[None], y=[None], mode='markers', hoverinfo='skip', showlegend=False,
+                             marker=dict(colorscale=[[t, matplotlib.colors.to_hex(cm_(t))] for t in np.linspace(0, 1, 11)], cmin=0, cmax=100,
+                                         color=[0], showscale=True,
+                                         colorbar=dict(title=dict(text=f"Goal % in the area<br>(grey: fewer than {minimo} shots)", side='right'),
+                                                       thickness=14, len=0.6, x=1.0, xpad=6))))
+    for raggio, dash, lw in ((6.0, None, 1.6), (9.0, 'dash', 1.3)):
+        t = np.linspace(0, math.pi / 2, 60)
+        for lato in (-1, 1):
+            yy = lato * (1.5 + raggio * np.sin(t))
+            xx = raggio * np.cos(t)
+            ok = np.abs(yy) <= 10.0
+            fig.add_trace(go.Scatter(x=list(yy[ok]), y=list(xx[ok]), mode='lines', line=dict(color=col, width=lw, dash=dash),
+                                     opacity=0.5, hoverinfo='skip', showlegend=False))
+        fig.add_trace(go.Scatter(x=[-1.5, 1.5], y=[raggio, raggio], mode='lines', line=dict(color=col, width=lw, dash=dash),
+                                 opacity=0.5, hoverinfo='skip', showlegend=False))
+    fig.add_shape(type='rect', x0=-1.5, x1=1.5, y0=0, y1=0.45, fillcolor='#d9342b', line=dict(width=0))
+    fig.update_xaxes(range=[-10.6, 10.6], tickvals=[-10, -5, 0, 5, 10], zeroline=False, showgrid=False,
+                     title_text='left  ←  y (m)  →  right', constrain='domain')
+    fig.update_yaxes(range=[17.1, -0.9], zeroline=False, showgrid=False, scaleanchor='x', scaleratio=1,
+                     tickvals=[0, 6, 9, 15], title_text='x: distance from the goal line (m)')
+    fig.update_layout(height=780, margin=dict(l=50, r=10, t=10, b=50), plot_bgcolor='white', hoverlabel=dict(align='left'), dragmode=False)
+    return fig
+
+
+def _coord_figura_aree(aree, d, minimo=3):
+    """Versione matplotlib (PDF) della mappa a aree."""
+    fig, ax = plt.subplots(figsize=(7.2, 6.8))
+    _coord_disegna_campo(ax, intero=False)
+    c = d.assign(_cx=np.floor(d['x'].astype(float)).astype(int), _cy=np.floor(d['y'].astype(float) + 10.0).astype(int))
+    g = c.groupby(['_cx', '_cy']).size().reset_index(name='n')
+    vmax = max(int(g['n'].max()), 1)
+    gr = plt.get_cmap('Greys')
+    for _, r in g.iterrows():
+        ax.add_patch(plt.Rectangle((r['_cy'] - 10.0, r['_cx']), 1, 1, facecolor=gr(0.12 + 0.5 * r['n'] / vmax), edgecolor='white',
+                                   linewidth=0.4, zorder=3, alpha=0.8))
+    cm_ = plt.get_cmap('RdYlGn')
+    for a in aree:
+        colore = cm_(a['pct'] / 100.0) if a['colorato'] else '#d9dde5'
+        ax.add_patch(plt.Rectangle((a['bx'] - COORD_BOX_L / 2, a['by'] - COORD_BOX_H / 2), COORD_BOX_L, COORD_BOX_H,
+                                   facecolor=colore, edgecolor='#2b3445', linewidth=0.8, zorder=5))
+        ax.text(a['bx'], a['by'] - 0.32, f"{a['g']}/{a['n']} ({a['pct']:.0f}%)", ha='center', va='center', fontsize=6.6,
+                fontweight='bold', color=_coord_colore_testo(colore), zorder=6)
+        ax.text(a['bx'], a['by'] + 0.45, f"Ø {a['rif']:.0f}% · F {a['freq']:.0f}%", ha='center', va='center', fontsize=5.6,
+                color=_coord_colore_testo(colore), zorder=6)
+    _sm = plt.cm.ScalarMappable(cmap=cm_, norm=matplotlib.colors.Normalize(vmin=0, vmax=100))
+    _sm.set_array([])
+    _cb = fig.colorbar(_sm, ax=ax, fraction=0.045, pad=0.02)
+    _cb.set_label(f"Goal % in the area (red = low, green = high; grey = fewer than {minimo} shots)", fontsize=7)
+    _cb.ax.tick_params(labelsize=7)
+    fig.tight_layout()
+    return fig
+
+
+def sezione_mappa_aree(d, pref, universo=None, annidato=False, con_pdf=False, titolo_pdf=None):
+    """Interfaccia della mappa a aree. Restituisce l'opzione per il PDF (dict) se con_pdf e la spunta è attiva."""
+    inc7 = st.checkbox("Include 7 m and fast breaks", value=False, key=f"{pref}_aree_speciali",
+                       help="Left out by default, as in the Rux map: they come from a fixed spot or a one-on-one and would colour the chart.")
+    minimo = st.slider("Minimum shots in an area to colour it", 1, 30, 3, key=f"{pref}_aree_minimo")
+    aree, dd = _coord_layout_aree(d, universo, inc7, minimo)
+    if not aree:
+        st.info("No shots to draw (7 m and fast breaks are left out unless you tick the box).")
+        return None
+    st.markdown("**" + _coord_riga_forma(dd) + "**")
+    st.caption("Each box is an area (distance band × angle of the micro-sector): goal/shots and %, Ø = goal % of all the VAT shots of that area, "
+               "F = share of the shots shown. Behind, in grey, the 1 m cells show where the shots are (darker = more). "
+               + ("" if inc7 else "7 m and fast breaks are not included. ") + "Boxes are moved apart when they would overlap, so they sit near, not exactly on, the shots.")
+    col_m, _ = st.columns([5, 1])
+    with col_m:
+        st.plotly_chart(_coord_plotly_aree(aree, dd, minimo), use_container_width=True, key=f"{pref}_aree_plotly_{int(inc7)}_{minimo}")
+    if con_pdf:
+        if st.checkbox("Include the area chart in the PDF", value=False, key=f"{pref}_aree_inc_pdf"):
+            return {'aree': aree, 'd': dd, 'minimo': minimo, 'riga': _coord_riga_forma(dd), 'speciali': inc7}
+    return None
 
 
 def mostra_tab_coordinate():
